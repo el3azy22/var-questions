@@ -2,7 +2,7 @@
  "league": "دوري أدنوك للمحترفين",
  "season": "2026-2027",
  "source": "TheSportsDB",
- "current": 7,
+ "current": 10,
  "rounds": [
   {
    "round": 1,
@@ -420,7 +420,9 @@
      "home": "wasl",
      "away": "dhafra",
      "ko": "2026-11-28T14:15:00Z",
-     "status": "1H"
+     "status": "FT",
+     "hs": 4,
+     "as": 2
     },
     {
      "id": "2611408",
@@ -1035,5 +1037,5 @@
    ]
   }
  ],
- "updated": "2026-11-28T15:01:04Z"
+ "updated": "2026-11-28T17:00:51Z"
 }
