@@ -2,7 +2,7 @@
  "league": "دوري أدنوك للمحترفين",
  "season": "2026-2027",
  "source": "TheSportsDB",
- "current": 10,
+ "current": 11,
  "rounds": [
   {
    "round": 1,
@@ -657,14 +657,18 @@
      "home": "dhafra",
      "away": "baniyas",
      "ko": "2026-12-05T15:25:00Z",
-     "status": "2H"
+     "status": "FT",
+     "hs": 0,
+     "as": 1
     },
     {
      "id": "2611433",
      "home": "sharjah",
      "away": "khorfakkan",
      "ko": "2026-12-05T15:25:00Z",
-     "status": "2H"
+     "status": "FT",
+     "hs": 2,
+     "as": 2
     }
    ]
   },
@@ -1047,5 +1051,5 @@
    ]
   }
  ],
- "updated": "2026-12-05T17:01:38Z"
+ "updated": "2026-12-05T19:06:05Z"
 }
