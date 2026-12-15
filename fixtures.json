@@ -2,7 +2,7 @@
  "league": "دوري أدنوك للمحترفين",
  "season": "2026-2027",
  "source": "TheSportsDB",
- "current": 11,
+ "current": 12,
  "rounds": [
   {
    "round": 1,
@@ -680,49 +680,63 @@
      "home": "ain",
      "away": "hatta",
      "ko": "2026-12-12T12:45:00Z",
-     "status": "NS"
+     "status": "FT",
+     "hs": 4,
+     "as": 0
     },
     {
      "id": "2611435",
      "home": "baniyas",
      "away": "shabab",
      "ko": "2026-12-12T12:45:00Z",
-     "status": "NS"
+     "status": "FT",
+     "hs": 1,
+     "as": 3
     },
     {
      "id": "2611436",
      "home": "wasl",
      "away": "sharjah",
      "ko": "2026-12-12T15:30:00Z",
-     "status": "NS"
+     "status": "FT",
+     "hs": 1,
+     "as": 1
     },
     {
      "id": "2611437",
      "home": "kalba",
      "away": "wahda",
      "ko": "2026-12-13T12:45:00Z",
-     "status": "NS"
+     "status": "FT",
+     "hs": 2,
+     "as": 0
     },
     {
      "id": "2611438",
      "home": "khorfakkan",
      "away": "ajman",
      "ko": "2026-12-13T12:45:00Z",
-     "status": "NS"
+     "status": "FT",
+     "hs": 4,
+     "as": 5
     },
     {
      "id": "2611439",
      "home": "dhafra",
      "away": "nasr",
      "ko": "2026-12-13T15:30:00Z",
-     "status": "NS"
+     "status": "FT",
+     "hs": 1,
+     "as": 0
     },
     {
      "id": "2611440",
      "home": "united",
      "away": "jazira",
      "ko": "2026-12-13T15:30:00Z",
-     "status": "NS"
+     "status": "FT",
+     "hs": 0,
+     "as": 1
     }
    ]
   },
@@ -1051,5 +1065,5 @@
    ]
   }
  ],
- "updated": "2026-12-05T19:06:05Z"
+ "updated": "2026-12-15T21:42:02Z"
 }
