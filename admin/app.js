@@ -1,7 +1,10 @@
 // لوحة تحكم ڤار: الأسئلة (مسودة ← نشر ← رجوع)، البلاغات، تصحيح المباريات، الأرقام
 import { app as A, auth as AU, db as D, XLSX } from "./vendor.js";
 
-const ADMIN_EMAIL = "ibrahimalhosani2280@gmail.com";
+// بصمة إيميل الأدمن بدل الإيميل نفسه عشان ما ينكشف. هذا للعرض بس، والحماية الفعلية في قواعد Firebase
+const ADMIN_HASH = "c6da7d16e883c16e";
+const h32 = (s) => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; };
+const mailHash = (m) => [`var|${m}`, `${m}|var`].map((x) => h32(x).toString(16).padStart(8, "0")).join("");
 const GH_QUESTIONS = "https://raw.githubusercontent.com/el3azy22/var-questions/main/questions.json";
 const GH_FIXTURES = "https://raw.githubusercontent.com/el3azy22/var-questions/main/fixtures.json";
 const KEEP_HISTORY = 30;
@@ -47,7 +50,7 @@ function ask({ title, body = "", ok = "تمام", danger = false, cancel = "إل
     document.body.appendChild(o);
   });
 }
-const isAdmin = (u) => !!u && u.emailVerified && String(u.email || "").toLowerCase() === ADMIN_EMAIL;
+const isAdmin = (u) => !!u && u.emailVerified && mailHash(String(u.email || "").toLowerCase()) === ADMIN_HASH;
 
 /* ---------- الحالة ---------- */
 const S = { user: null, tab: "q", pub: null, draft: null, history: {}, reports: {}, ureports: {}, messages: {}, fxo: {}, fixtures: null, ghVersion: 0, filter: { s: "", c: "", st: "" }, round: null, unsub: [] };
