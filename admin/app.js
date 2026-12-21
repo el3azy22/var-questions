@@ -50,7 +50,7 @@ function ask({ title, body = "", ok = "تمام", danger = false, cancel = "إل
 const isAdmin = (u) => !!u && u.emailVerified && String(u.email || "").toLowerCase() === ADMIN_EMAIL;
 
 /* ---------- الحالة ---------- */
-const S = { user: null, tab: "q", pub: null, draft: null, history: {}, reports: {}, ureports: {}, fxo: {}, fixtures: null, ghVersion: 0, filter: { s: "", c: "", st: "" }, round: null, unsub: [] };
+const S = { user: null, tab: "q", pub: null, draft: null, history: {}, reports: {}, ureports: {}, messages: {}, fxo: {}, fixtures: null, ghVersion: 0, filter: { s: "", c: "", st: "" }, round: null, unsub: [] };
 const ready = { pub: false, draft: false };
 
 /* ---------- الدخول ---------- */
@@ -96,6 +96,7 @@ function start() {
   on("bank/history", (v) => { S.history = v || {}; render(); });
   on("reports", (v) => { S.reports = v || {}; render(); });
   on("ureports", (v) => { S.ureports = v || {}; render(); });
+  on("messages", (v) => { S.messages = v || {}; render(); });
   on("fxo", (v) => { S.fxo = v || {}; render(); });
   fetch(GH_QUESTIONS + "?t=" + Date.now()).then((r) => r.json()).then((d) => { S.gh = d; S.ghVersion = Number(d.version) || 0; boot(); }).catch(() => { S.gh = null; boot(); });
   fetch(GH_FIXTURES + "?t=" + Date.now()).then((r) => r.json()).then((d) => { S.fixtures = d; if (S.round == null) S.round = d.current || 1; render(); }).catch(() => {});
@@ -171,7 +172,8 @@ function check(q, list, selfId) {
 function render() {
   if (!S.user || !isAdmin(S.user) || !booted) return;
   const d = diff(); const nRep = Object.keys(S.reports).length + Object.keys(S.ureports).length;
-  const tabs = [["q", "الأسئلة"], ["rep", "البلاغات", nRep], ["fx", "المباريات"], ["ver", "النسخ"], ["st", "الأرقام"]];
+  const nMsg = Object.values(S.messages).filter((m) => !m.done).length;
+  const tabs = [["q", "الأسئلة"], ["msg", "الرسايل", nMsg], ["rep", "البلاغات", nRep], ["fx", "المباريات"], ["ver", "النسخ"], ["st", "الأرقام"]];
   $("#root").innerHTML = `
     <div class="tabs">${tabs.map(([k, t, n]) => `<button class="tab ${S.tab === k ? "on" : ""}" data-tab="${k}">${t}${n ? `<span class="n">${n}</span>` : ""}</button>`).join("")}</div>
     <div id="pane"></div>
@@ -181,7 +183,7 @@ function render() {
   $("#publish")?.addEventListener("click", publish);
   $("#discard")?.addEventListener("click", discard);
   const pane = $("#pane");
-  ({ q: paneQuestions, rep: paneReports, fx: paneFixtures, ver: paneVersions, st: paneStats })[S.tab](pane, d);
+  ({ q: paneQuestions, msg: paneMessages, rep: paneReports, fx: paneFixtures, ver: paneVersions, st: paneStats })[S.tab](pane, d);
 }
 
 /* ---------- الأسئلة ---------- */
@@ -525,6 +527,34 @@ function importReview(items, name) {
     if (!(await ask({ title: "تبدّل كل الأسئلة؟", body: `المسودة بتصير ${good.length} سؤال من الملف بس، وكل الأسئلة الثانية بتنشال منها. (النسخة المنشورة ما تتغير إلا لما تنشر)`, ok: "بدّل", danger: true }))) return;
     saveDraft(good.map((i) => i.q), "تبدلت المسودة بأسئلة الملف"); o.remove();
   };
+}
+
+/* ---------- الرسايل (تواصل معنا من داخل اللعبة) ---------- */
+const MSG_KIND = { q: ["اقتراح سؤال", "ed"], idea: ["فكرة للعبة", "new"], bug: ["مشكلة في اللعبة", "del"], other: ["شي ثاني", ""] };
+const replyLink = (r) => {
+  const v = (r || "").trim();
+  if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) return `<a href="mailto:${esc(v)}?subject=${encodeURIComponent("ڤار VAR")}">${esc(v)}</a>`;
+  return esc(v);
+};
+function paneMessages(pane) {
+  const f = S.msgFilter || "";
+  let list = Object.entries(S.messages).map(([k, v]) => ({ k, ...v })).sort((a, b) => (!!a.done - !!b.done) || (b.at || 0) - (a.at || 0));
+  if (f) list = list.filter((m) => m.kind === f);
+  const chips = [["", "الكل"], ...Object.entries(MSG_KIND).map(([k, [t]]) => [k, t])].map(([k, t]) => `<button class="btn sm ${f === k ? "" : "w"}" data-mf="${k}">${t}</button>`).join("");
+  pane.innerHTML = `<div class="glasscard"><b>رسايل اللاعبين</b><div class="muted" style="color:rgba(255,255,255,.75)">توصل من زر «تواصل معنا» في صفحة حسابي</div><div class="row" style="margin-top:8px;flex-wrap:wrap">${chips}</div></div>` +
+    (list.length ? list.map((m) => { const [t, cls] = MSG_KIND[m.kind] || [m.kind, ""]; return `<div class="card" style="${m.done ? "opacity:.55" : ""}">
+    <div class="row" style="justify-content:space-between"><span class="st ${cls}">${esc(t)}</span><span class="muted">${fmtDate(m.at)}</span></div>
+    <div style="margin-top:8px;line-height:1.8;white-space:pre-wrap">${esc(m.text)}</div>
+    <div class="muted" style="margin-top:6px">${m.name ? `من: ${esc(m.name)} · ` : ""}${m.os === "ios" ? "آيفون" : m.os === "android" ? "أندرويد" : "متصفح"}${m.reply ? ` · يبغي رد: ${replyLink(m.reply)}` : ""}</div>
+    <div class="row" style="margin-top:10px">${m.kind === "q" ? `<button class="btn sm" data-mq="${m.k}">حطه سؤال جديد</button>` : ""}${m.done ? "" : `<button class="btn g sm" data-mdone="${m.k}">تم ✓</button>`}<button class="btn r sm" data-mdel="${m.k}">احذف</button></div></div>`; }).join("")
+    : `<div class="glasscard center">ما في رسايل${f ? " من هالنوع" : ""} 👌</div>`);
+  pane.querySelectorAll("[data-mf]").forEach((b) => (b.onclick = () => { S.msgFilter = b.dataset.mf; render(); }));
+  pane.querySelectorAll("[data-mdone]").forEach((b) => (b.onclick = () => D.update(R("messages/" + b.dataset.mdone), { done: true }).then(() => toast("تم ✅")).catch((e) => toast("ما تغيّر: " + (e?.code || e)))));
+  pane.querySelectorAll("[data-mdel]").forEach((b) => (b.onclick = async () => {
+    if (!(await ask({ title: "تحذف الرسالة؟", body: "ما تقدر ترجعها بعدين.", ok: "احذف", danger: true }))) return;
+    D.remove(R("messages/" + b.dataset.mdel)).then(() => toast("انحذفت")).catch((e) => toast("ما انحذفت: " + (e?.code || e)));
+  }));
+  pane.querySelectorAll("[data-mq]").forEach((b) => (b.onclick = () => { const m = S.messages[b.dataset.mq]; S.tab = "q"; render(); editor(null, m.text.slice(0, 300)); }));
 }
 
 /* ---------- البلاغات ---------- */
