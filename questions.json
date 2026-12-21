@@ -1,7 +1,7 @@
 {
- "version": 13,
- "updated": "2026-12-21",
- "source_file": "دفعة 111 سؤال 2026-12-21 (رابطة المحترفين، الاتحاد الآسيوي، IFAB، FIFA، صحف) + الأسئلة السابقة",
+ "version": 14,
+ "updated": "2026-12-22",
+ "source_file": "كل الأسئلة لها مصدر من مواقع رسمية أو صحف معروفة (مراجعة 22 ديسمبر 2026)، ما عدا أسئلة الشعارات",
  "questions": [
   {
    "c": "season",
@@ -121,9 +121,10 @@
     "والتر زينغا",
     "جينارو غاتوزو"
    ],
-   "e": "الإيطالي أندريا بيرلو، ويونايتد يلعب على ملعب ISD في مدينة دبي الرياضية.",
+   "e": "الإيطالي أندريا بيرلو، ويونايتد يلعب مبارياته في الدوري على استاد آل مكتوم.",
    "club": "united",
    "src": [
+    "https://uaeproleague.ae/ar/clubs/united",
     "https://gulfnews.com/sport/andrea-pirlo-guides-united-fc-to-uae-pro-league-promotion-1.500543386"
    ]
   },
@@ -328,7 +329,7 @@
     "الشارقة",
     "شباب الأهلي"
    ],
-   "e": "الوصل ويا المدرب ميلوش ميلويفيتش حقق ثنائية تاريخية.",
+   "e": "الوصل فاز بكأس رئيس الدولة، وعقبها حسم الدوري وحقق الثنائية.",
    "src": [
     "https://www.khaleejtimes.com/football/grand-double-for-al-wasl-as-dubai-club-win-pro-league-title"
    ]
@@ -551,7 +552,7 @@
     "كأس رئيس الدولة",
     "كأس السوبر"
    ],
-   "e": "بطولته الآسيوية 2024 أهلته للنسخة الموسعة بـ32 فريق.",
+   "e": "لقب دوري أبطال آسيا 2023-2024 هو اللي أهله للبطولة.",
    "club": "ain",
    "src": [
     "https://emirates247.com/sports/football/gianni-infantino-congratulates-al-ain-club-on-winning-afc-champions-league-title-qualifying-for-fifa-club-world-cup-2025-2024-05-26-1.732733"
@@ -1497,7 +1498,7 @@
    "e": "الجزيرة شارك بصفته بطل دوري 2020-2021.",
    "club": "jazira",
    "src": [
-    "https://www.fifa.com/en/news/fifa-club-world-cup-al-jazira-as-pirae-preview"
+    "https://uaeproleague.ae/en/news-and-gallery/aljaziraworldcup1"
    ]
   },
   {
@@ -1511,7 +1512,7 @@
    ],
    "e": "الاتحاد الآسيوي رفع العدد إلى 32 نادي.",
    "src": [
-    "https://www.wam.ae/en/article/bzpnrli-afc-champions-league-elite-expand-from-teams"
+    "https://www.malaymail.com/news/sports/2026/04/14/afc-announces-landmark-expansion-of-asian-champions-league-from-24-to-32-teams/216308"
    ]
   },
   {
@@ -2137,7 +2138,7 @@
    "club": "sharjah",
    "ref": "Q0012",
    "src": [
-    "S018"
+    "https://uaeproleague.ae/ar/clubs/sharjah"
    ],
    "period": "لقطة 2026-11-09"
   },
@@ -2154,7 +2155,7 @@
    "club": "sharjah",
    "ref": "Q0013",
    "src": [
-    "S020"
+    "https://www.emaratalyoum.com/sports/local/2017-05-17-1.996380"
    ]
   },
   {
@@ -2170,7 +2171,7 @@
    "club": "ajman",
    "ref": "Q0014",
    "src": [
-    "S021"
+    "https://uaeproleague.ae/ar/clubs/ajman"
    ],
    "period": "لقطة 2026-11-09"
   },
@@ -2187,7 +2188,7 @@
    "club": "ajman",
    "ref": "Q0015",
    "src": [
-    "S023"
+    "https://www.ajmansports.ae/our-president-ar?language=ar"
    ]
   },
   {
@@ -2203,7 +2204,7 @@
    "club": "baniyas",
    "ref": "Q0016",
    "src": [
-    "S024"
+    "https://uaeproleague.ae/ar/clubs/bani-yas"
    ],
    "period": "لقطة 2026-11-09"
   },
@@ -2220,7 +2221,7 @@
    "club": "baniyas",
    "ref": "Q0017",
    "src": [
-    "S026"
+    "https://www.emaratalyoum.com/sports/local/2012-12-05-1.531290"
    ]
   },
   {
@@ -2236,7 +2237,7 @@
    "club": "kalba",
    "ref": "Q0020",
    "src": [
-    "S030"
+    "https://www.uaeproleague.ae/en/clubs/kalba"
    ],
    "period": "لقطة 2026-11-09"
   },
@@ -2253,7 +2254,7 @@
    "club": "kalba",
    "ref": "Q0021",
    "src": [
-    "S064"
+    "https://www.alkhaleej.ae/2026-12-13/رياضة/رياضة-الإمارات/كلباء-يهزم-الوحدة-بثنائية-ويكسر-عقدة-الأرض"
    ]
   },
   {
@@ -2269,7 +2270,7 @@
    "club": "khorfakkan",
    "ref": "Q0022",
    "src": [
-    "S032"
+    "https://uaeproleague.ae/ar/clubs/khorfakkan"
    ],
    "period": "لقطة 2026-11-09"
   },
@@ -2286,7 +2287,7 @@
    "club": "khorfakkan",
    "ref": "Q0023",
    "src": [
-    "S034"
+    "https://www.aletihad.ae/article/35569/2017/%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC-%D8%AA%D9%82%D8%B1%D8%B1-%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1-%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A5%D9%84%D9%89-%D8%AE%D9%88%D8%B1%D9%81%D9%83%D8%A7%D9%86"
    ]
   },
   {
@@ -2302,7 +2303,7 @@
    "club": "hatta",
    "ref": "Q0024",
    "src": [
-    "S035"
+    "https://uaeproleague.ae/ar/clubs/hatta"
    ],
    "period": "لقطة 2026-11-09"
   },
@@ -2319,7 +2320,7 @@
    "club": "hatta",
    "ref": "Q0025",
    "src": [
-    "S065"
+    "https://hattaclub.ae/about.php?lang=ar"
    ]
   },
   {
@@ -2335,7 +2336,8 @@
    "club": "united",
    "ref": "Q0026",
    "src": [
-    "S037"
+    "https://uaeproleague.ae/ar/clubs/united",
+    "https://www.uaeproleague.ae/en/news-and-gallery/adnoc-pro-league-978"
    ],
    "period": "لقطة 2026-11-09"
   },
@@ -2352,7 +2354,7 @@
    "club": "united",
    "ref": "Q0027",
    "src": [
-    "S039"
+    "https://gulfnews.com/sport/promotion-to-pro-league-a-huge-source-of-pride-says-united-fc-president-1.500545760"
    ]
   },
   {
@@ -2367,7 +2369,7 @@
    "e": "دوري أدنوك فيه 14 نادي موسم 2026-2027.",
    "ref": "Q0029",
    "src": [
-    "S040"
+    "https://uaepl.ae/en/news-and-gallery/14-days-to-go-until-the-202627-adnoc-pro-league-kick-off"
    ],
    "period": "2026-2027"
   },
@@ -2401,7 +2403,7 @@
    "club": "jazira",
    "ref": "Q0031",
    "src": [
-    "S053"
+    "https://www.uaeproleague.ae/en/news-and-gallery/golden-boot-legends-the-strikers-who-defined-the-adnoc-pro-league"
    ],
    "period": "2008-2009"
   },
@@ -2417,7 +2419,7 @@
    "e": "أول نسخة 1974-1975 شارك فيها 12 فريق.",
    "ref": "Q0034",
    "src": [
-    "S069"
+    "https://24.ae/article/892842/"
    ],
    "period": "1974-1975"
   },
@@ -2434,7 +2436,7 @@
    "club": "ain",
    "ref": "Q0035",
    "src": [
-    "S054"
+    "https://www.uaeproleague.ae/en/news-and-gallery/golden-boot-legends-the-strikers-who-defined-the-adnoc-pro-league"
    ]
   },
   {
@@ -2450,7 +2452,7 @@
    "club": "ain",
    "ref": "Q0036",
    "src": [
-    "S076"
+    "https://www.the-afc.com/en/club/afc_champions_league/news/dawn_of_a_new_era_a_look_back_at_the_2003_acl_final.html"
    ],
    "period": "2002-2003"
   },
@@ -2467,7 +2469,7 @@
    "club": "ain",
    "ref": "Q0037",
    "src": [
-    "S082"
+    "https://www.albayan.ae/uae/golden-jubilee/2021-01-21-1.4071102"
    ],
    "period": "كأس العالم للأندية 2018"
   },
@@ -2484,7 +2486,7 @@
    "club": "nasr",
    "ref": "Q0038",
    "src": [
-    "S091"
+    "https://www.albayan.ae/uae/golden-jubilee/2021-01-21-1.4071102"
    ],
    "period": "2013-2014"
   },
@@ -2501,7 +2503,7 @@
    "club": "ain",
    "ref": "Q0040",
    "src": [
-    "S138"
+    "https://www.albayan.ae/sports/arab-stadiums/1377192"
    ],
    "period": "2026-2027"
   },
@@ -2518,7 +2520,7 @@
    "club": "ain",
    "ref": "Q0044",
    "src": [
-    "S053"
+    "https://www.uaeproleague.ae/en/news-and-gallery/golden-boot-legends-the-strikers-who-defined-the-adnoc-pro-league"
    ],
    "period": "2009-2010"
   },
@@ -2550,7 +2552,7 @@
    "e": "أول مباراة في البطولة كانت بين الوصل وعجمان.",
    "ref": "Q0047",
    "src": [
-    "S069"
+    "https://24.ae/article/892842/"
    ],
    "period": "1974-1975"
   },
@@ -2567,7 +2569,7 @@
    "club": "jazira",
    "ref": "Q0048",
    "src": [
-    "S054"
+    "https://www.uaeproleague.ae/en/news-and-gallery/golden-boot-legends-the-strikers-who-defined-the-adnoc-pro-league"
    ]
   },
   {
@@ -2583,7 +2585,7 @@
    "club": "ain",
    "ref": "Q0049",
    "src": [
-    "S076"
+    "https://www.the-afc.com/en/club/afc_champions_league/news/dawn_of_a_new_era_a_look_back_at_the_2003_acl_final.html"
    ],
    "period": "2002-2003"
   },
@@ -2600,7 +2602,7 @@
    "club": "ain",
    "ref": "Q0050",
    "src": [
-    "S082"
+    "https://www.the-afc.com/en/club/fifa_club_world_cup/news/al_ain_turn_on_the_style.html"
    ],
    "period": "كأس العالم للأندية 2018"
   },
@@ -2616,7 +2618,7 @@
    "e": "آخر لقب للشباب قبل الاحتراف كان سنة 2008.",
    "ref": "Q0051",
    "src": [
-    "S052"
+    "https://www.albayan.ae/sports/emirates/2018-08-30-1.3345610"
    ]
   },
   {
@@ -2632,7 +2634,7 @@
    "club": "wasl",
    "ref": "Q0052",
    "src": [
-    "S138"
+    "https://www.albayan.ae/sports/arab-stadiums/1377192"
    ],
    "period": "2026-2027"
   },
@@ -2664,7 +2666,7 @@
    "club": "baniyas",
    "ref": "Q0056",
    "src": [
-    "S053"
+    "https://www.uaeproleague.ae/en/news-and-gallery/golden-boot-legends-the-strikers-who-defined-the-adnoc-pro-league"
    ],
    "period": "2010-2011"
   },
@@ -2681,7 +2683,7 @@
    "club": "sharjah",
    "ref": "Q0057",
    "src": [
-    "S020"
+    "https://www.emaratalyoum.com/sports/local/2017-05-17-1.996380"
    ]
   },
   {
@@ -2697,7 +2699,7 @@
    "club": "ajman",
    "ref": "Q0059",
    "src": [
-    "S069"
+    "https://24.ae/article/892842/"
    ],
    "period": "1974-1975"
   },
@@ -2714,7 +2716,7 @@
    "club": "ain",
    "ref": "Q0060",
    "src": [
-    "S054"
+    "https://www.uaeproleague.ae/en/news-and-gallery/golden-boot-legends-the-strikers-who-defined-the-adnoc-pro-league"
    ]
   },
   {
@@ -2730,7 +2732,7 @@
    "club": "ain",
    "ref": "Q0061",
    "src": [
-    "S076"
+    "https://www.the-afc.com/en/club/afc_champions_league/news/dawn_of_a_new_era_a_look_back_at_the_2003_acl_final.html"
    ],
    "period": "2002-2003"
   },
@@ -2747,7 +2749,7 @@
    "club": "ain",
    "ref": "Q0062",
    "src": [
-    "S082"
+    "https://www.the-afc.com/en/club/fifa_club_world_cup/news/al_ain_turn_on_the_style.html"
    ],
    "period": "كأس العالم للأندية 2018"
   },
@@ -2764,7 +2766,7 @@
    "club": "ain",
    "ref": "Q0068",
    "src": [
-    "S053"
+    "https://www.uaeproleague.ae/en/news-and-gallery/golden-boot-legends-the-strikers-who-defined-the-adnoc-pro-league"
    ],
    "period": "2011-2012"
   },
@@ -2781,7 +2783,7 @@
    "club": "sharjah",
    "ref": "Q0069",
    "src": [
-    "S020"
+    "https://www.emaratalyoum.com/sports/local/2017-05-17-1.996380"
    ]
   },
   {
@@ -2796,7 +2798,7 @@
    "e": "علي سعيد سجل أول هدف في البطولة.",
    "ref": "Q0071",
    "src": [
-    "S069"
+    "https://24.ae/article/892842/"
    ],
    "period": "1974-1975"
   },
@@ -2812,7 +2814,7 @@
    "e": "مبخوت تخطى رقم فهد خميس.",
    "ref": "Q0072",
    "src": [
-    "S071"
+    "https://www.thenationalnews.com/sport/2022/02/16/al-jaziras-ali-mabkhout-breaks-uae-goals-record-in-win-over-al-dhafra"
    ],
    "period": "15 فبراير 2022"
   },
@@ -2829,7 +2831,7 @@
    "club": "ain",
    "ref": "Q0073",
    "src": [
-    "S076"
+    "https://www.the-afc.com/en/club/afc_champions_league/news/dawn_of_a_new_era_a_look_back_at_the_2003_acl_final.html"
    ],
    "period": "2002-2003"
   },
@@ -2846,7 +2848,7 @@
    "club": "ain",
    "ref": "Q0074",
    "src": [
-    "S082"
+    "https://inside.fifa.com/news/al-ain-advance-on-penalties-after-six-goal-thriller"
    ],
    "period": "كأس العالم للأندية 2018"
   },
@@ -2863,7 +2865,7 @@
    "club": "wahda",
    "ref": "Q0076",
    "src": [
-    "S138"
+    "https://www.albayan.ae/sports/arab-stadiums/1377192"
    ],
    "period": "2026-2027"
   },
@@ -2880,7 +2882,7 @@
    "club": "ain",
    "ref": "Q0080",
    "src": [
-    "S053"
+    "https://www.uaeproleague.ae/en/news-and-gallery/golden-boot-legends-the-strikers-who-defined-the-adnoc-pro-league"
    ],
    "period": "2012-2013"
   },
@@ -2897,7 +2899,8 @@
    "club": "sharjah",
    "ref": "Q0081",
    "src": [
-    "S020"
+    "https://www.thenationalnews.com/sport/uae-football-shake-up-three-clubs-merge-to-form-shabab-al-ahli-dubai-two-to-form-sharjah-cultural-club-1.46493",
+    "https://www.emaratalyoum.com/sports/local/2017-05-17-1.996380"
    ]
   },
   {
@@ -2913,7 +2916,8 @@
    "club": "nasr",
    "ref": "Q0083",
    "src": [
-    "S069"
+    "https://24.ae/article/892842/",
+    "https://www.albayan.ae/sports/emirates/2021-05-15-1.4164330"
    ],
    "period": "1974-1975"
   },
@@ -2930,7 +2934,8 @@
    "club": "dhafra",
    "ref": "Q0084",
    "src": [
-    "S071"
+    "https://www.youm7.com/story/2022/2/15/%D8%B9%D9%84%D9%89-%D9%85%D8%A8%D8%AE%D9%88%D8%AA-%D9%8A%D9%86%D9%81%D8%B1%D8%AF-%D8%A8%D9%84%D9%82%D8%A8-%D8%A7%D9%84%D9%87%D8%AF%D8%A7%D9%81-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%89-%D9%84%D8%AF%D9%88%D8%B1%D9%89-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%B1%D9%81%D9%8A%D9%86-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%89-%D8%A8%D9%80/5657055",
+    "https://www.thenationalnews.com/sport/2022/02/16/al-jaziras-ali-mabkhout-breaks-uae-goals-record-in-win-over-al-dhafra"
    ],
    "period": "15 فبراير 2022"
   },
@@ -2947,7 +2952,7 @@
    "club": "ain",
    "ref": "Q0085",
    "src": [
-    "S076"
+    "https://www.the-afc.com/en/club/afc_champions_league/news/dawn_of_a_new_era_a_look_back_at_the_2003_acl_final.html"
    ],
    "period": "2002-2003"
   },
@@ -2964,7 +2969,7 @@
    "club": "ain",
    "ref": "Q0086",
    "src": [
-    "S083"
+    "https://www.espn.com/soccer/report/_/gameId/529811"
    ],
    "period": "كأس العالم للأندية 2018"
   },
@@ -2981,7 +2986,8 @@
    "club": "jazira",
    "ref": "Q0088",
    "src": [
-    "S138"
+    "https://www.albayan.ae/sports/arab-stadiums/1377192",
+    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/ps-al-jazira-fsc-uae-1-4-al-ittihad-club-ksa"
    ],
    "period": "2026-2027"
   },
@@ -3015,7 +3021,7 @@
    "club": "ain",
    "ref": "Q0092",
    "src": [
-    "S053"
+    "https://www.uaeproleague.ae/en/news-and-gallery/golden-boot-legends-the-strikers-who-defined-the-adnoc-pro-league"
    ],
    "period": "2013-2014"
   },
@@ -3032,7 +3038,8 @@
    "club": "shabab",
    "ref": "Q0093",
    "src": [
-    "S044"
+    "https://www.thenationalnews.com/sport/uae-football-shake-up-three-clubs-merge-to-form-shabab-al-ahli-dubai-two-to-form-sharjah-cultural-club-1.46493",
+    "https://www.emaratalyoum.com/sports/local/2017-05-17-1.996380"
    ],
    "period": "2017"
   },
@@ -3065,7 +3072,8 @@
    "e": "حسب توثيق وام، ثلاث نسخ ما كملت: 1975-1976 و1977-1978 و2019-2020.",
    "ref": "Q0095",
    "src": [
-    "S047"
+    "https://www.aletihad.ae/article/16827/2005/%D8%A8%D8%B7%D9%80%D9%80%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%83%D9%80%D8%A3%D8%B3--30%D8%B9%D9%80%D9%80%D8%A7%D9%85%D9%80%D8%A7%D9%8B-%D9%85%D9%80%D9%86-%D8%A7%D9%84%D8%A5%D8%AB%D9%80%D8%A7%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D9%80%D8%B9%D9%80%D8%A9",
+    "https://www.albayan.ae/sports/emirates/2021-05-15-1.4164330"
    ]
   },
   {
@@ -3080,7 +3088,8 @@
    "e": "الهدف انسجل على استاد حمدان بن زايد ملعب الظفرة.",
    "ref": "Q0096",
    "src": [
-    "S071"
+    "https://www.youm7.com/story/2022/2/15/%D8%B9%D9%84%D9%89-%D9%85%D8%A8%D8%AE%D9%88%D8%AA-%D9%8A%D9%86%D9%81%D8%B1%D8%AF-%D8%A8%D9%84%D9%82%D8%A8-%D8%A7%D9%84%D9%87%D8%AF%D8%A7%D9%81-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%89-%D9%84%D8%AF%D9%88%D8%B1%D9%89-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%B1%D9%81%D9%8A%D9%86-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%89-%D8%A8%D9%80/5657055",
+    "https://www.uaeproleague.ae/ar/news-and-gallery/aljazirawonaldhafra"
    ],
    "period": "15 فبراير 2022"
   },
@@ -3097,7 +3106,7 @@
    "club": "ain",
    "ref": "Q0097",
    "src": [
-    "S076"
+    "https://www.the-afc.com/en/club/afc_champions_league/news/dawn_of_a_new_era_a_look_back_at_the_2003_acl_final.html"
    ],
    "period": "2002-2003"
   },
@@ -3114,7 +3123,7 @@
    "club": "ain",
    "ref": "Q0098",
    "src": [
-    "S083"
+    "https://www.espn.com/soccer/report/_/gameId/529811"
    ],
    "period": "كأس العالم للأندية 2018"
   },
@@ -3130,7 +3139,7 @@
    "e": "مونديال 1990 كان في إيطاليا.",
    "ref": "Q0101",
    "src": [
-    "S055"
+    "https://www.thenationalnews.com/sport/football/on-this-day-in-1990-uae-debut-at-a-football-world-cup-1.1031085"
    ]
   },
   {
@@ -3163,7 +3172,7 @@
    "club": "jazira",
    "ref": "Q0103",
    "src": [
-    "S053"
+    "https://www.uaeproleague.ae/en/news-and-gallery/golden-boot-legends-the-strikers-who-defined-the-adnoc-pro-league"
    ],
    "period": "2014-2015"
   },
@@ -3228,7 +3237,7 @@
    "club": "ain",
    "ref": "Q0108",
    "src": [
-    "S077"
+    "https://thenationalnews.com/sport/football/2024/05/08/a-look-back-at-al-ains-three-previous-visits-to-the-asian-champions-league-final"
    ],
    "period": "2005"
   },
@@ -3245,7 +3254,7 @@
    "club": "ain",
    "ref": "Q0109",
    "src": [
-    "S083"
+    "https://www.espn.com/soccer/report/_/gameId/529811"
    ],
    "period": "كأس العالم للأندية 2018"
   },
@@ -3261,7 +3270,7 @@
    "e": "لقب 2007 كان في خليجي 18.",
    "ref": "Q0112",
    "src": [
-    "S055"
+    "https://www.albayan.ae/uae/golden-jubilee/2021-01-21-1.4071102"
    ]
   },
   {
@@ -3294,7 +3303,7 @@
    "club": "wahda",
    "ref": "Q0114",
    "src": [
-    "S053"
+    "https://www.uaeproleague.ae/en/news-and-gallery/golden-boot-legends-the-strikers-who-defined-the-adnoc-pro-league"
    ],
    "period": "2015-2016"
   },
@@ -3327,7 +3336,7 @@
    "club": "shabab",
    "ref": "Q0117",
    "src": [
-    "S047"
+    "https://www.albayan.ae/sports/emirates/2021-05-15-1.4164330"
    ]
   },
   {
@@ -3359,7 +3368,7 @@
    "club": "ain",
    "ref": "Q0119",
    "src": [
-    "S078"
+    "https://www.thenationalnews.com/sport/football/2024/05/26/from-toppling-ronaldo-to-ending-al-hilals-record-run-al-ains-route-to-the-acl-title"
    ],
    "period": "2023-2024"
   },
@@ -3376,7 +3385,7 @@
    "club": "ain",
    "ref": "Q0120",
    "src": [
-    "S083"
+    "https://www.espn.com/soccer/report/_/gameId/529811"
    ],
    "period": "كأس العالم للأندية 2018"
   },
@@ -3393,7 +3402,7 @@
    "club": "baniyas",
    "ref": "Q0121",
    "src": [
-    "S024"
+    "https://uaeproleague.ae/ar/clubs/bani-yas"
    ]
   },
   {
@@ -3408,7 +3417,7 @@
    "e": "لقب 2013 كان في خليجي 21.",
    "ref": "Q0122",
    "src": [
-    "S055"
+    "https://www.albayan.ae/uae/golden-jubilee/2021-01-21-1.4071102"
    ]
   },
   {
@@ -3441,7 +3450,7 @@
    "club": "jazira",
    "ref": "Q0124",
    "src": [
-    "S053"
+    "https://www.uaeproleague.ae/en/news-and-gallery/golden-boot-legends-the-strikers-who-defined-the-adnoc-pro-league"
    ],
    "period": "2016-2017"
   },
@@ -3474,7 +3483,8 @@
    "club": "jazira",
    "ref": "Q0128",
    "src": [
-    "S072"
+    "https://www.thenationalnews.com/sport/after-golden-boots-uae-and-al-jaziras-ali-mabkhout-wants-to-travel-to-europe-1.129164",
+    "https://thenationalnews.com/sport/cricket/australia-win-asian-cup-2015-uae-s-ali-mabkhout-claims-golden-boot-1.120895"
    ],
    "period": "كأس آسيا 2015"
   },
@@ -3491,7 +3501,8 @@
    "club": "ain",
    "ref": "Q0130",
    "src": [
-    "S083"
+    "https://www.espn.com/soccer/report/_/gameId/529811",
+    "https://www.the-afc.com/en/club/fifa_club_world_cup/news/al_ain_turn_on_the_style.html"
    ],
    "period": "كأس العالم للأندية 2018"
   },
@@ -3508,7 +3519,7 @@
    "club": "dhafra",
    "ref": "Q0131",
    "src": [
-    "S027"
+    "https://uaeproleague.ae/ar/clubs/al-dhafra"
    ]
   },
   {
@@ -3523,7 +3534,7 @@
    "e": "منتخب الشباب توج آسيوياً سنة 2008.",
    "ref": "Q0132",
    "src": [
-    "S055"
+    "https://www.albayan.ae/uae/golden-jubilee/2021-01-21-1.4071102"
    ]
   },
   {
@@ -3556,7 +3567,7 @@
    "club": "ain",
    "ref": "Q0134",
    "src": [
-    "S053"
+    "https://www.uaeproleague.ae/en/news-and-gallery/golden-boot-legends-the-strikers-who-defined-the-adnoc-pro-league"
    ],
    "period": "2017-2018"
   },
@@ -3573,7 +3584,7 @@
    "club": "wasl",
    "ref": "Q0136",
    "src": [
-    "S048"
+    "https://www.emaratalyoum.com/sports/local/2024-05-17-1.1853122"
    ],
    "period": "2023-2024"
   },
@@ -3606,7 +3617,7 @@
    "club": "ain",
    "ref": "Q0139",
    "src": [
-    "S078"
+    "https://www.thenationalnews.com/sport/football/2024/05/26/from-toppling-ronaldo-to-ending-al-hilals-record-run-al-ains-route-to-the-acl-title"
    ],
    "period": "2023-2024"
   },
@@ -3623,7 +3634,7 @@
    "club": "ain",
    "ref": "Q0140",
    "src": [
-    "S084"
+    "https://www.thenationalnews.com/sport/club-world-cup/real-madrid-claim-record-fourth-fifa-club-world-cup-with-4-1-victory-over-al-ain-1.805453"
    ],
    "period": "كأس العالم للأندية 2018"
   },
@@ -3639,7 +3650,7 @@
    "e": "أولمبياد 2012 كان في لندن.",
    "ref": "Q0142",
    "src": [
-    "S055"
+    "https://www.albayan.ae/uae/golden-jubilee/2021-01-21-1.4071102"
    ]
   },
   {
@@ -3655,7 +3666,7 @@
    "club": "wahda",
    "ref": "Q0144",
    "src": [
-    "S053"
+    "https://www.uaeproleague.ae/en/news-and-gallery/golden-boot-legends-the-strikers-who-defined-the-adnoc-pro-league"
    ],
    "period": "2018-2019"
   },
@@ -3672,7 +3683,7 @@
    "club": "wasl",
    "ref": "Q0145",
    "src": [
-    "S014"
+    "https://www.alwaslsc.ae/history?language=ar"
    ]
   },
   {
@@ -3688,7 +3699,7 @@
    "club": "ain",
    "ref": "Q0147",
    "src": [
-    "S049"
+    "https://www.thenationalnews.com/sport/football/2026/05/23/unstoppable-al-ain-seal-uae-double-with-presidents-cup-win/"
    ],
    "period": "2025-2026"
   },
@@ -3705,7 +3716,7 @@
    "club": "jazira",
    "ref": "Q0150",
    "src": [
-    "S085"
+    "https://www.inside.fifa.com/news/romarinho-fires-al-jazira-forward-2922956"
    ],
    "period": "كأس العالم للأندية 2017"
   },
@@ -3721,7 +3732,7 @@
    "e": "الرابطة انشأت سنة 2008.",
    "ref": "Q0152",
    "src": [
-    "S056"
+    "https://www.uaeproleague.ae/ar/about"
    ]
   },
   {
@@ -3754,7 +3765,7 @@
    "club": "jazira",
    "ref": "Q0154",
    "src": [
-    "S053"
+    "https://www.uaeproleague.ae/en/news-and-gallery/golden-boot-legends-the-strikers-who-defined-the-adnoc-pro-league"
    ],
    "period": "2020-2021"
   },
@@ -3787,7 +3798,7 @@
    "club": "ain",
    "ref": "Q0156",
    "src": [
-    "S049"
+    "https://www.thenationalnews.com/sport/football/2026/05/23/unstoppable-al-ain-seal-uae-double-with-presidents-cup-win/"
    ],
    "period": "2025-2026"
   },
@@ -3821,7 +3832,7 @@
    "club": "jazira",
    "ref": "Q0159",
    "src": [
-    "S085"
+    "https://www.inside.fifa.com/news/romarinho-fires-al-jazira-forward-2922956"
    ],
    "period": "كأس العالم للأندية 2017"
   },
@@ -3855,7 +3866,7 @@
    "club": "ain",
    "ref": "Q0163",
    "src": [
-    "S053"
+    "https://www.uaeproleague.ae/en/news-and-gallery/golden-boot-legends-the-strikers-who-defined-the-adnoc-pro-league"
    ],
    "period": "2021-2022"
   },
@@ -3872,7 +3883,8 @@
    "club": "ain",
    "ref": "Q0165",
    "src": [
-    "S049"
+    "https://www.thenationalnews.com/sport/football/2026/05/23/unstoppable-al-ain-seal-uae-double-with-presidents-cup-win/",
+    "https://www.albayan.ae/sports/uae-stadiums/presidents-cup/1306245"
    ],
    "period": "2025-2026"
   },
@@ -3923,7 +3935,7 @@
    "club": "jazira",
    "ref": "Q0168",
    "src": [
-    "S086"
+    "https://gulfnews.com/sport/football/pachuca-thrash-al-jazira-4-1-to-clinch-third-place-1.2142098"
    ],
    "period": "كأس العالم للأندية 2017"
   },
@@ -3940,7 +3952,7 @@
    "club": "united",
    "ref": "Q0169",
    "src": [
-    "S037"
+    "https://uaeproleague.ae/ar/clubs/united"
    ]
   },
   {
@@ -3973,7 +3985,7 @@
    "club": "ain",
    "ref": "Q0172",
    "src": [
-    "S053"
+    "https://www.uaeproleague.ae/en/news-and-gallery/golden-boot-legends-the-strikers-who-defined-the-adnoc-pro-league"
    ],
    "period": "2022-2023"
   },
@@ -3990,7 +4002,7 @@
    "club": "shabab",
    "ref": "Q0175",
    "src": [
-    "S073"
+    "https://www.the-afc.com/en/club/afc_champions_league/news/afc_champions_league_final_al_ahli_facts__figures.html"
    ],
    "period": "2015"
   },
@@ -4006,7 +4018,7 @@
    "e": "البطولتين تنظمهم رابطة المحترفين.",
    "ref": "Q0178",
    "src": [
-    "S056"
+    "https://www.uaeproleague.ae/ar/about"
    ]
   },
   {
@@ -4022,7 +4034,7 @@
    "club": "wahda",
    "ref": "Q0180",
    "src": [
-    "S053"
+    "https://www.uaeproleague.ae/en/news-and-gallery/golden-boot-legends-the-strikers-who-defined-the-adnoc-pro-league"
    ],
    "period": "2023-2024"
   },
@@ -5927,7 +5939,7 @@
    ],
    "e": "الأهلي (شباب الأهلي الحين) توج بلقب 1975-1976.",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_Pro_League"
+    "https://www.albayan.ae/sports/emirates/2018-08-30-1.3345610"
    ]
   },
   {
@@ -5939,7 +5951,7 @@
    ],
    "e": "بطل موسم 1976-1977 كان العين.",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_Pro_League"
+    "https://www.albayan.ae/sports/emirates/2018-08-30-1.3345610"
    ],
    "club": "ain",
    "kind": "tf"
@@ -6499,7 +6511,8 @@
    ],
    "e": "بني ياس وصيف 2010-2011 و2020-2021.",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_Pro_League"
+    "https://www.albayan.ae/sports/emirates/2018-08-30-1.3345610",
+    "https://www.alkhaleej.ae/2025-08-15/%D8%A7%D9%84%D8%B2%D8%B9%D9%8A%D9%85-%D9%88%D8%A7%D9%84%D9%81%D8%B1%D8%B3%D8%A7%D9%86-%D8%B9%D9%84%D9%89-%D8%B9%D8%B1%D8%B4-%D8%B2%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%B1%D9%81%D9%8A%D9%86-%D8%A8%D9%80-5-%D8%A3%D9%84%D9%82%D8%A7%D8%A8-6042271/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D9%85%D8%AD%D9%84%D9%8A/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9"
    ],
    "club": "baniyas"
   },
@@ -6514,7 +6527,8 @@
    ],
    "e": "أندية دبي عندها 23 لقب، وأبوظبي 22.",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_Pro_League"
+    "https://al-ain.com/article/alain-uae-league-champions",
+    "https://www.albayan.ae/sports/emirates/2018-08-30-1.3345610"
    ]
   },
   {
@@ -6604,7 +6618,8 @@
    ],
    "e": "شباب الأهلي 9، الوصل 8، النصر 3، الشباب 3.",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_Pro_League"
+    "https://al-ain.com/article/alain-uae-league-champions",
+    "https://www.albayan.ae/sports/emirates/2018-08-30-1.3345610"
    ],
    "kind": "num",
    "n": 23,
@@ -6621,9 +6636,10 @@
     "48",
     "45"
    ],
-   "e": "النسخة الـ52، بعد ما انلغى موسمين (1990-1991 و2019-2020).",
+   "e": "النسخة الـ52، لأن موسمي 1990-1991 و2019-2020 ما ينحسبون.",
    "src": [
-    "https://en.wikipedia.org/wiki/2026%E2%80%9327_UAE_Pro_League"
+    "https://www.alkhaleej.ae/2026-08-13/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA%D8%A7%D9%86-%D8%AA%D8%B7%D9%84%D9%82%D8%A7%D9%86-%D8%A5%D8%AB%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9-%D8%A7%D9%84-52-%D9%85%D9%86-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA",
+    "https://www.albayan.ae/sports/emirates/2018-08-30-1.3345610"
    ]
   },
   {
@@ -6637,7 +6653,8 @@
    ],
    "e": "الأهلي (شباب الأهلي الحين) فاز في النهائي على النصر (2-0).",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_President%27s_Cup"
+    "https://www.aletihad.ae/article/16827/2005/%D8%A8%D8%B7%D9%80%D9%80%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%83%D9%80%D8%A3%D8%B3--30%D8%B9%D9%80%D9%80%D8%A7%D9%85%D9%80%D8%A7%D9%8B-%D9%85%D9%80%D9%86-%D8%A7%D9%84%D8%A5%D8%AB%D9%80%D8%A7%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D9%80%D8%B9%D9%80%D8%A9",
+    "https://24.ae/article/892842/"
    ]
   },
   {
@@ -6667,7 +6684,8 @@
    ],
    "e": "الشارقة فاز 1-0 على النصر.",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_President%27s_Cup"
+    "https://www.aletihad.ae/article/16827/2005/%D8%A8%D8%B7%D9%80%D9%80%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%83%D9%80%D8%A3%D8%B3--30%D8%B9%D9%80%D9%80%D8%A7%D9%85%D9%80%D8%A7%D9%8B-%D9%85%D9%80%D9%86-%D8%A7%D9%84%D8%A5%D8%AB%D9%80%D8%A7%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D9%80%D8%B9%D9%80%D8%A9",
+    "https://www.albayan.ae/sports/emirates/2021-05-15-1.4164330"
    ],
    "club": "sharjah"
   },
@@ -6697,7 +6715,8 @@
    ],
    "e": "الشارقة فاز في النهائي على الشعب (2-0).",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_President%27s_Cup"
+    "https://www.aletihad.ae/article/16827/2005/%D8%A8%D8%B7%D9%80%D9%80%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%83%D9%80%D8%A3%D8%B3--30%D8%B9%D9%80%D9%80%D8%A7%D9%85%D9%80%D8%A7%D9%8B-%D9%85%D9%80%D9%86-%D8%A7%D9%84%D8%A5%D8%AB%D9%80%D8%A7%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D9%80%D8%B9%D9%80%D8%A9",
+    "https://www.albayan.ae/sports/emirates/2021-05-15-1.4164330"
    ],
    "club": "sharjah"
   },
@@ -6712,7 +6731,8 @@
    ],
    "e": "الشارقة فاز 2-0 على الوصل.",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_President%27s_Cup"
+    "https://www.aletihad.ae/article/16827/2005/%D8%A8%D8%B7%D9%80%D9%80%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%83%D9%80%D8%A3%D8%B3--30%D8%B9%D9%80%D9%80%D8%A7%D9%85%D9%80%D8%A7%D9%8B-%D9%85%D9%80%D9%86-%D8%A7%D9%84%D8%A5%D8%AB%D9%80%D8%A7%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D9%80%D8%B9%D9%80%D8%A9",
+    "https://www.albayan.ae/sports/emirates/2021-05-15-1.4164330"
    ],
    "club": "sharjah"
   },
@@ -6725,9 +6745,10 @@
     "الوحدة",
     "بني ياس"
    ],
-   "e": "عجمان فاز في النهائي على النصر (0-0 وترجيح 4-1).",
+   "e": "عجمان فاز على النصر بركلات الترجيح 4-1 في النهائي.",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_President%27s_Cup"
+    "https://www.aletihad.ae/article/16827/2005/%D8%A8%D8%B7%D9%80%D9%80%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%83%D9%80%D8%A3%D8%B3--30%D8%B9%D9%80%D9%80%D8%A7%D9%85%D9%80%D8%A7%D9%8B-%D9%85%D9%80%D9%86-%D8%A7%D9%84%D8%A5%D8%AB%D9%80%D8%A7%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D9%80%D8%B9%D9%80%D8%A9",
+    "https://www.albayan.ae/sports/emirates/2021-05-15-1.4164330"
    ],
    "club": "ajman"
   },
@@ -6774,7 +6795,8 @@
    ],
    "e": "الأهلي (شباب الأهلي الحين) فاز في النهائي على الشباب (3-2).",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_President%27s_Cup"
+    "https://www.aletihad.ae/article/16827/2005/%D8%A8%D8%B7%D9%80%D9%80%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%83%D9%80%D8%A3%D8%B3--30%D8%B9%D9%80%D9%80%D8%A7%D9%85%D9%80%D8%A7%D9%8B-%D9%85%D9%80%D9%86-%D8%A7%D9%84%D8%A5%D8%AB%D9%80%D8%A7%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D9%80%D8%B9%D9%80%D8%A9",
+    "https://www.albayan.ae/sports/emirates/2021-05-15-1.4164330"
    ]
   },
   {
@@ -6803,7 +6825,8 @@
    ],
    "e": "الشارقة فاز في النهائي على الوصل (3-0).",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_President%27s_Cup"
+    "https://www.aletihad.ae/article/16827/2005/%D8%A8%D8%B7%D9%80%D9%80%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%83%D9%80%D8%A3%D8%B3--30%D8%B9%D9%80%D9%80%D8%A7%D9%85%D9%80%D8%A7%D9%8B-%D9%85%D9%80%D9%86-%D8%A7%D9%84%D8%A5%D8%AB%D9%80%D8%A7%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D9%80%D8%B9%D9%80%D8%A9",
+    "https://www.albayan.ae/sports/emirates/2021-05-15-1.4164330"
    ],
    "club": "sharjah"
   },
@@ -6833,7 +6856,8 @@
    ],
    "e": "الشارقة فاز في النهائي على العين (0-0 وترجيح 5-4).",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_President%27s_Cup"
+    "https://www.aletihad.ae/article/16827/2005/%D8%A8%D8%B7%D9%80%D9%80%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%83%D9%80%D8%A3%D8%B3--30%D8%B9%D9%80%D9%80%D8%A7%D9%85%D9%80%D8%A7%D9%8B-%D9%85%D9%80%D9%86-%D8%A7%D9%84%D8%A5%D8%AB%D9%80%D8%A7%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D9%80%D8%B9%D9%80%D8%A9",
+    "https://www.albayan.ae/sports/emirates/2021-05-15-1.4164330"
    ],
    "club": "sharjah"
   },
@@ -6848,7 +6872,7 @@
    ],
    "e": "الأهلي (شباب الأهلي الحين) فاز 4-1 على الوحدة.",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_President%27s_Cup"
+    "https://www.albayan.ae/sports/emirates/2021-05-15-1.4164330"
    ]
   },
   {
@@ -6877,7 +6901,8 @@
    ],
    "e": "الشارقة فاز في النهائي على الوصل (3-2).",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_President%27s_Cup"
+    "https://www.aletihad.ae/article/16827/2005/%D8%A8%D8%B7%D9%80%D9%80%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%83%D9%80%D8%A3%D8%B3--30%D8%B9%D9%80%D9%80%D8%A7%D9%85%D9%80%D8%A7%D9%8B-%D9%85%D9%80%D9%86-%D8%A7%D9%84%D8%A5%D8%AB%D9%80%D8%A7%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D9%80%D8%B9%D9%80%D8%A9",
+    "https://www.albayan.ae/sports/emirates/2021-05-15-1.4164330"
    ],
    "club": "sharjah"
   },
@@ -6890,9 +6915,10 @@
     "الشارقة",
     "شباب الأهلي"
    ],
-   "e": "الوحدة فاز في النهائي على الوصل (1-1 وترجيح 8-7).",
+   "e": "الوحدة فاز على الوصل بركلات الترجيح بعد التعادل 1-1 في النهائي.",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_President%27s_Cup"
+    "https://www.aletihad.ae/article/16827/2005/%D8%A8%D8%B7%D9%80%D9%80%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%83%D9%80%D8%A3%D8%B3--30%D8%B9%D9%80%D9%80%D8%A7%D9%85%D9%80%D8%A7%D9%8B-%D9%85%D9%80%D9%86-%D8%A7%D9%84%D8%A5%D8%AB%D9%80%D8%A7%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D9%80%D8%B9%D9%80%D8%A9",
+    "https://www.albayan.ae/sports/emirates/2021-05-15-1.4164330"
    ],
    "club": "wahda"
   },
@@ -6923,7 +6949,8 @@
    ],
    "e": "الأهلي (شباب الأهلي الحين) فاز 3-1 على الجزيرة.",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_President%27s_Cup"
+    "https://www.aletihad.ae/article/16827/2005/%D8%A8%D8%B7%D9%80%D9%80%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%83%D9%80%D8%A3%D8%B3--30%D8%B9%D9%80%D9%80%D8%A7%D9%85%D9%80%D8%A7%D9%8B-%D9%85%D9%80%D9%86-%D8%A7%D9%84%D8%A5%D8%AB%D9%80%D8%A7%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D9%80%D8%B9%D9%80%D8%A9",
+    "https://www.albayan.ae/sports/emirates/2021-05-15-1.4164330"
    ]
   },
   {
@@ -6935,9 +6962,10 @@
     "الجزيرة",
     "الإمارات"
    ],
-   "e": "الشارقة فاز في النهائي على الوحدة (1-1 وترجيح 6-5).",
+   "e": "الشارقة فاز على الوحدة بركلات الترجيح بعد التعادل 1-1 في النهائي.",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_President%27s_Cup"
+    "https://www.aletihad.ae/article/16827/2005/%D8%A8%D8%B7%D9%80%D9%80%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%83%D9%80%D8%A3%D8%B3--30%D8%B9%D9%80%D9%80%D8%A7%D9%85%D9%80%D8%A7%D9%8B-%D9%85%D9%80%D9%86-%D8%A7%D9%84%D8%A5%D8%AB%D9%80%D8%A7%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D9%80%D8%B9%D9%80%D8%A9",
+    "https://www.albayan.ae/sports/emirates/2021-05-15-1.4164330"
    ],
    "club": "sharjah"
   },
@@ -6950,9 +6978,10 @@
     "بني ياس",
     "الإمارات"
    ],
-   "e": "الأهلي (شباب الأهلي الحين) فاز في النهائي على الشعب (2-1).",
+   "e": "الأهلي (شباب الأهلي الحين) فاز على الشعب في النهائي.",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_President%27s_Cup"
+    "https://www.aletihad.ae/article/16827/2005/%D8%A8%D8%B7%D9%80%D9%80%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%83%D9%80%D8%A3%D8%B3--30%D8%B9%D9%80%D9%80%D8%A7%D9%85%D9%80%D8%A7%D9%8B-%D9%85%D9%80%D9%86-%D8%A7%D9%84%D8%A5%D8%AB%D9%80%D8%A7%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D9%80%D8%B9%D9%80%D8%A9",
+    "https://www.albayan.ae/sports/emirates/2021-05-15-1.4164330"
    ]
   },
   {
@@ -6998,7 +7027,7 @@
    ],
    "e": "الأهلي (شباب الأهلي الحين) فاز 2-0 على الوصل.",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_President%27s_Cup"
+    "https://www.albayan.ae/sports/emirates/2021-05-15-1.4164330"
    ]
   },
   {
@@ -7059,7 +7088,7 @@
    ],
    "e": "النصر فاز في النهائي على الأهلي (شباب الأهلي الحين) (1-1 وترجيح 3-0).",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_President%27s_Cup"
+    "https://www.albayan.ae/sports/emirates/2021-05-15-1.4164330"
    ],
    "club": "nasr"
   },
@@ -7074,7 +7103,7 @@
    ],
    "e": "الجزيرة فاز 1-1 وترجيح 6-5 على العين.",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_President%27s_Cup"
+    "https://www.albayan.ae/sports/emirates/2021-05-15-1.4164330"
    ],
    "club": "jazira"
   },
@@ -7121,7 +7150,7 @@
    ],
    "e": "شباب الأهلي فاز 2-1 على الظفرة.",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_President%27s_Cup"
+    "https://www.albayan.ae/sports/emirates/2021-05-15-1.4164330"
    ],
    "club": "shabab"
   },
@@ -7130,13 +7159,14 @@
    "q": "منو فاز بكأس رئيس الدولة موسم 2020-2021؟",
    "a": [
     "شباب الأهلي",
-    "الأهلي (شباب الأهلي الحين)",
+    "العين",
     "الجزيرة",
     "الشعب"
    ],
    "e": "شباب الأهلي فاز في النهائي على النصر (2-1).",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_President%27s_Cup"
+    "https://24.ae/article/892842/",
+    "https://www.albayan.ae/sports/uae-stadiums/presidents-cup/1306245"
    ],
    "club": "shabab"
   },
@@ -7167,7 +7197,8 @@
    ],
    "e": "عجمان فاز بالترجيح 4-1 على النصر في نهائي 1983-1984.",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_President%27s_Cup"
+    "https://www.aletihad.ae/article/16827/2005/%D8%A8%D8%B7%D9%80%D9%80%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%83%D9%80%D8%A3%D8%B3--30%D8%B9%D9%80%D9%80%D8%A7%D9%85%D9%80%D8%A7%D9%8B-%D9%85%D9%80%D9%86-%D8%A7%D9%84%D8%A5%D8%AB%D9%80%D8%A7%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D9%80%D8%B9%D9%80%D8%A9",
+    "https://www.albayan.ae/sports/emirates/2021-05-15-1.4164330"
    ],
    "club": "ajman"
   },
@@ -7182,7 +7213,7 @@
    ],
    "e": "شباب الأهلي فاز 2-1 على الظفرة.",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_President%27s_Cup"
+    "https://www.albayan.ae/sports/emirates/2021-05-15-1.4164330"
    ],
    "club": "dhafra"
   },
@@ -7212,7 +7243,8 @@
    ],
    "e": "شباب الأهلي (والأهلي قبله) عنده 7 ألقاب.",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_Super_Cup"
+    "https://www.emaratalyoum.com/sports/local/ADSFMGC7NFMI5K75R6ZKLZAQ4A/",
+    "https://al-ain.com/article/al-ain-vs-shabab-ahly-match-2027"
    ],
    "club": "shabab"
   },
@@ -7227,22 +7259,23 @@
    ],
    "e": "شباب الأهلي فاز 6-2 على الشارقة.",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_Super_Cup"
+    "https://www.emaratalyoum.com/sports/local/ADSFMGC7NFMI5K75R6ZKLZAQ4A/"
    ],
    "club": "shabab"
   },
   {
    "c": "cups",
-   "q": "الوحدة فاز بالسوبر سنتين ورا بعض. أي سنتين؟",
+   "q": "الوحدة فاز بنسختين ورا بعض من كأس السوبر. أي نسختين؟",
    "a": [
     "2017 و2018",
     "2010 و2011",
     "2002 و2003",
     "2020 و2021"
    ],
-   "e": "غلب الجزيرة 2-0 في 2017، وفاز بالترجيح في 2018.",
+   "e": "غلب الجزيرة 2-0 في نسخة 2017، ورجع فاز بنسخة 2018.",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_Super_Cup"
+    "https://www.emaratalyoum.com/sports/local/2022-01-05-1.1582598",
+    "https://www.emaratalyoum.com/sports/local/ADSFMGC7NFMI5K75R6ZKLZAQ4A/"
    ],
    "club": "wahda"
   },
@@ -7272,7 +7305,8 @@
    ],
    "e": "الإمارات بطل الكأس غلب الوحدة 3-1 في سوبر 2010.",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_Super_Cup"
+    "https://www.aletihad.ae/article/83340/2011/%C2%AB%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A%C2%BB-%D8%A3%D9%82%D8%AF%D9%85-%D9%83%D8%A3%D8%B3-%D9%81%D9%8A-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC-%D9%88%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%81%D9%8A-%D8%BA%D8%B1%D8%A8-%D8%A2%D8%B3%D9%8A%D8%A7",
+    "https://www.emaratalyoum.com/sports/local/ADSFMGC7NFMI5K75R6ZKLZAQ4A/"
    ]
   },
   {
@@ -7301,7 +7335,7 @@
    ],
    "e": "الشارقة غلب العين 2-1 في نهائي 2022-2023.",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_League_Cup"
+    "https://gulfnews.com/sport/uae-sport/sharjah-crowned-adib-cup-champions-1.96058546"
    ],
    "club": "sharjah"
   },
@@ -7314,7 +7348,7 @@
    ],
    "e": "خلصت 0-0 وفاز الوحدة بالترجيح 4-2.",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_League_Cup"
+    "https://www.uaeproleague.ae/en/news-and-gallery/adib-cup-176"
    ],
    "club": "wahda",
    "kind": "tf"
@@ -7330,7 +7364,7 @@
    ],
    "e": "خسرنا 2-0 ضد كولومبيا في بولونيا يوم 9 يونيو 1990.",
    "src": [
-    "https://en.wikipedia.org/wiki/United_Arab_Emirates_national_football_team"
+    "https://www.thenationalnews.com/sport/football/on-this-day-in-1990-uae-debut-at-a-football-world-cup-1.1031085"
    ]
   },
   {
@@ -7342,9 +7376,10 @@
     "برونو ميتسو",
     "مهدي علي"
    ],
-   "e": "زاغالو أهلنا واستقال قبل البطولة، ورجع باريرا يدرب المنتخب في إيطاليا.",
+   "e": "زاغالو أهلنا وترك المنتخب قبل البطولة، ومواطنه باريرا دربه في إيطاليا.",
    "src": [
-    "https://en.wikipedia.org/wiki/United_Arab_Emirates_national_football_team"
+    "https://www.thenationalnews.com/sport/football/2024/01/06/mario-zagallo-giant-of-brazilian-and-gulf-football-dies-aged-92",
+    "https://www.thenationalnews.com/sport/football/maradona-parreira-cannavaro-the-world-cup-winners-with-uae-connections-in-pictures-1.737404"
    ]
   },
   {
@@ -7401,9 +7436,9 @@
     "1992",
     "2017"
    ],
-   "e": "شاركنا في 1997 في السعودية لأن المستضيف كان بطل آسيا.",
+   "e": "شاركنا في نسخة 1997 اللي استضافتها السعودية.",
    "src": [
-    "https://en.wikipedia.org/wiki/United_Arab_Emirates_national_football_team"
+    "https://www.thenationalnews.com/sport/a-look-back-on-the-uae-class-of-1997-at-the-confederations-cup-1.632070"
    ]
   },
   {
@@ -7417,7 +7452,7 @@
    ],
    "e": "الفرنسي برونو ميتسو قاد المنتخب للقب خليجي 18 في أبوظبي.",
    "src": [
-    "https://en.wikipedia.org/wiki/United_Arab_Emirates_national_football_team"
+    "https://www.thenationalnews.com/sport/football/gulf-cup-six-years-of-separation-for-uae-since-2007-triumph"
    ]
   },
   {
@@ -7431,7 +7466,7 @@
    ],
    "e": "المدرب الإماراتي مهدي علي قاد المنتخب للقب خليجي 21 بدون ولا خسارة.",
    "src": [
-    "https://en.wikipedia.org/wiki/United_Arab_Emirates_national_football_team"
+    "https://www.albayan.ae/sports/uae-stadiums/1553809"
    ]
   },
   {
@@ -7445,7 +7480,7 @@
    ],
    "e": "5 انتصارات من 5 مباريات.",
    "src": [
-    "https://en.wikipedia.org/wiki/United_Arab_Emirates_national_football_team"
+    "https://rsssf.org/tablesg/gulf2013.html"
    ],
    "kind": "num",
    "n": 5,
@@ -7464,7 +7499,7 @@
    ],
    "e": "فزنا بالترجيح في ربع النهائي.",
    "src": [
-    "https://en.wikipedia.org/wiki/United_Arab_Emirates_national_football_team"
+    "https://www.the-afc.com/en/more/news/afc_asian_cup_qf_japan_1-1_uae_aet_4-5_on_penalties.html"
    ]
   },
   {
@@ -7505,9 +7540,9 @@
     "السعودية",
     "كوريا الجنوبية"
    ],
-   "e": "فزنا 1-0 على أستراليا لأول مرة في تاريخنا.",
+   "e": "فزنا 1-0 على أستراليا بهدف علي مبخوت.",
    "src": [
-    "https://en.wikipedia.org/wiki/United_Arab_Emirates_national_football_team"
+    "https://www.the-afc.com/en/national/afc_asian_cup/news/quarter-final_uae_1-0_australia.html"
    ]
   },
   {
@@ -7521,7 +7556,7 @@
    ],
    "e": "زاكيروني وصل بالمنتخب لنصف النهائي.",
    "src": [
-    "https://en.wikipedia.org/wiki/United_Arab_Emirates_national_football_team"
+    "https://www.the-afc.com/en/national/afc_asian_cup/news/quarter-final_uae_1-0_australia.html"
    ]
   },
   {
@@ -7606,7 +7641,7 @@
    ],
    "e": "خسرنا 5-1 ضد ألمانيا الغربية في ميلانو.",
    "src": [
-    "https://en.wikipedia.org/wiki/United_Arab_Emirates_national_football_team"
+    "https://www.thenationalnews.com/sport/football/on-this-day-in-1990-uae-debut-at-a-football-world-cup-1.1031085"
    ]
   },
   {
@@ -7618,7 +7653,8 @@
    ],
    "e": "منتخبنا لعب التصفيات بس ما تأهل، ومشاركتنا الوحيدة لين الحين في 1990.",
    "src": [
-    "https://en.wikipedia.org/wiki/United_Arab_Emirates_national_football_team"
+    "https://www.thenationalnews.com/sport/football/2025/11/18/uae-world-cup-dream-over-after-last-gasp-penalty-heartbreak-against-iraq",
+    "https://www.thenationalnews.com/sport/football/maradona-parreira-cannavaro-the-world-cup-winners-with-uae-connections-in-pictures-1.737404"
    ],
    "kind": "tf"
   },
@@ -7644,7 +7680,8 @@
    ],
    "e": "أحسن نتيجة لنا وصيف 1996 على أرضنا.",
    "src": [
-    "https://en.wikipedia.org/wiki/United_Arab_Emirates_national_football_team"
+    "https://www.albayan.ae/uae/golden-jubilee/2021-01-21-1.4071102",
+    "https://gulfnews.com/today-history/december-21-1996-saudi-arabia-wins-asia-cup-1.1949197"
    ],
    "kind": "tf"
   },
@@ -7786,7 +7823,7 @@
    ],
    "e": "بيرلو قاد يونايتد للصعود ويدربه في أول موسم له بين المحترفين.",
    "src": [
-    "https://en.wikipedia.org/wiki/2026%E2%80%9327_UAE_Pro_League"
+    "https://www.uaeproleague.ae/en/fixtures/22e17f76-7604-11f1-b32b-0289588efdb9"
    ],
    "club": "united"
   },
@@ -7833,7 +7870,8 @@
    ],
    "e": "البرازيلي شاموسكا يدرب الوحدة.",
    "src": [
-    "https://en.wikipedia.org/wiki/2026%E2%80%9327_UAE_Pro_League"
+    "https://www.uaeproleague.ae/en/news-and-gallery/14-coaches-set-to-shape-the-202627-adnoc-pro-league-season",
+    "https://www.alkhaleej.ae/2026-12-13/رياضة/رياضة-الإمارات/كلباء-يهزم-الوحدة-بثنائية-ويكسر-عقدة-الأرض"
    ],
    "club": "wahda"
   },
@@ -7848,7 +7886,7 @@
    ],
    "e": "الصربي ميلويفيتش يدرب العميد.",
    "src": [
-    "https://en.wikipedia.org/wiki/2026%E2%80%9327_UAE_Pro_League"
+    "https://www.uaeproleague.ae/en/fixtures/22e17f76-7604-11f1-b32b-0289588efdb9"
    ],
    "club": "nasr"
   },
@@ -7895,7 +7933,7 @@
    ],
    "e": "سيفيروفيتش من محترفي يونايتد.",
    "src": [
-    "https://en.wikipedia.org/wiki/2026%E2%80%9327_UAE_Pro_League"
+    "https://www.uaeproleague.ae/en/fixtures/22e17f76-7604-11f1-b32b-0289588efdb9"
    ],
    "club": "united"
   },
@@ -7910,7 +7948,7 @@
    ],
    "e": "أزمون من محترفي شباب الأهلي.",
    "src": [
-    "https://en.wikipedia.org/wiki/2026%E2%80%9327_UAE_Pro_League"
+    "https://www.albayan.ae/amp/sports/uae-stadiums/adnoc-pro-league/1558717"
    ],
    "club": "shabab"
   },
@@ -7925,7 +7963,7 @@
    ],
    "e": "تاليسكا من محترفي الجزيرة.",
    "src": [
-    "https://en.wikipedia.org/wiki/2026%E2%80%9327_UAE_Pro_League"
+    "https://sports.asharq.com/football/117459/%D8%A8%D8%B9%D8%AF-%D9%85%D8%A7%D9%84%D9%83%D9%88%D9%85-%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9-%D9%8A%D8%B6%D9%85-%D8%AA%D8%A7%D9%84%D9%8A%D8%B3%D9%83%D8%A7-%D9%81%D9%8A-%D8%B5%D9%81%D9%82%D8%A9-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84-%D8%AD%D8%B1/"
    ],
    "club": "jazira"
   },
@@ -7940,7 +7978,7 @@
    ],
    "e": "جياكوماكيس من محترفي العين.",
    "src": [
-    "https://en.wikipedia.org/wiki/2026%E2%80%9327_UAE_Pro_League"
+    "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1548891"
    ],
    "club": "ain"
   },
@@ -7955,7 +7993,7 @@
    ],
    "e": "فابيو ليما كابتن الإمبراطور.",
    "src": [
-    "https://en.wikipedia.org/wiki/2026%E2%80%9327_UAE_Pro_League"
+    "https://www.emaratalyoum.com/sports/local/2026-09-25-1.2086400"
    ],
    "club": "wasl"
   },
@@ -7970,7 +8008,7 @@
    ],
    "e": "الحارس خالد عيسى كابتن الزعيم.",
    "src": [
-    "https://en.wikipedia.org/wiki/2026%E2%80%9327_UAE_Pro_League"
+    "https://www.albayan.ae/sports/uae-stadiums/1568190"
    ],
    "club": "ain"
   },
@@ -8033,7 +8071,9 @@
    ],
    "e": "الوصل وشباب الأهلي والنصر ويونايتد وحتا.",
    "src": [
-    "https://en.wikipedia.org/wiki/2026%E2%80%9327_UAE_Pro_League"
+    "https://uaepl.ae/en/news-and-gallery/14-days-to-go-until-the-202627-adnoc-pro-league-kick-off",
+    "https://uaeproleague.ae/ar/clubs/united",
+    "https://uaeproleague.ae/ar/clubs/hatta"
    ],
    "kind": "num",
    "n": 5,
@@ -8052,7 +8092,8 @@
    ],
    "e": "البطائح ودبا نزلوا، وصعد حتا ويونايتد بدالهم.",
    "src": [
-    "https://en.wikipedia.org/wiki/2026%E2%80%9327_UAE_Pro_League"
+    "https://www.emaratalyoum.com/sports/local/2026-05-17-1.2046691",
+    "https://sharjah24.ae/en/Articles/2026/05/29/Hatta-clinch-First-Division-title-and-return-to-ADNOC-Pro-League"
    ]
   },
   {
@@ -8066,7 +8107,8 @@
    ],
    "e": "الاثنين يلعبون على استاد آل مكتوم.",
    "src": [
-    "https://en.wikipedia.org/wiki/2026%E2%80%9327_UAE_Pro_League"
+    "https://uaeproleague.ae/ar/clubs/united",
+    "https://www.uaeproleague.ae/en/news-and-gallery/adnoc-pro-league-978"
    ],
    "club": "united"
   },
@@ -8081,24 +8123,9 @@
    ],
    "e": "استاد محمد بن زايد يتسع لأكثر من 36 ألف متفرج.",
    "src": [
-    "https://en.wikipedia.org/wiki/2026%E2%80%9327_UAE_Pro_League"
+    "https://uaeproleague.ae/ar/clubs/al-jazira"
    ],
    "club": "jazira"
-  },
-  {
-   "c": "clubs",
-   "q": "أصغر ملعب في دوري أدنوك 2026-2027؟",
-   "a": [
-    "استاد الظفرة",
-    "استاد زعبيل",
-    "استاد خورفكان",
-    "استاد بني ياس"
-   ],
-   "e": "استاد الظفرة يتسع لحوالي 5,020 متفرج.",
-   "src": [
-    "https://en.wikipedia.org/wiki/2026%E2%80%9327_UAE_Pro_League"
-   ],
-   "club": "dhafra"
   },
   {
    "c": "clubs",
@@ -8111,7 +8138,7 @@
    ],
    "e": "الظفرة ملعبه في مدينة زايد بمنطقة الظفرة.",
    "src": [
-    "https://en.wikipedia.org/wiki/2026%E2%80%9327_UAE_Pro_League"
+    "https://uaeproleague.ae/ar/clubs/al-dhafra"
    ],
    "club": "dhafra"
   },
@@ -8126,37 +8153,38 @@
    ],
    "e": "الصربي توفيغجيتش يدرب عجمان.",
    "src": [
-    "https://en.wikipedia.org/wiki/2026%E2%80%9327_UAE_Pro_League"
+    "https://www.uaeproleague.ae/en/news-and-gallery/14-coaches-set-to-shape-the-202627-adnoc-pro-league-season",
+    "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1550753"
    ],
    "club": "ajman"
   },
   {
    "c": "clubs",
-   "q": "منو مدرب بني ياس في موسم 2026-2027؟",
+   "q": "منو مدرب بني ياس الحالي في موسم 2026-2027؟",
    "a": [
     "حسن العبدولي",
     "وليد عبيد",
     "مهدي علي",
     "عبدالعزيز العنبري"
    ],
-   "e": "المدرب الإماراتي حسن العبدولي.",
+   "e": "المدرب الإماراتي حسن العبدولي، واستلم الفريق عقب الروماني دانيال إيسايلا.",
    "src": [
-    "https://en.wikipedia.org/wiki/2026%E2%80%9327_UAE_Pro_League"
+    "https://www.emaratalyoum.com/sports/local/2026-10-22-1.2094884"
    ],
    "club": "baniyas"
   },
   {
    "c": "clubs",
-   "q": "منو مدرب حتا في أول موسم له بين المحترفين 2026-2027؟",
+   "q": "منو مدرب حتا الحالي في موسم 2026-2027؟",
    "a": [
     "وليد عبيد",
     "حسن العبدولي",
     "عبدالمجيد الزرعوني",
     "مهدي علي"
    ],
-   "e": "المدرب الإماراتي وليد عبيد.",
+   "e": "المدرب الإماراتي وليد عبيد، واستلم الفريق في أكتوبر عقب الصربي ألكسندر إيليتش.",
    "src": [
-    "https://en.wikipedia.org/wiki/2026%E2%80%9327_UAE_Pro_League"
+    "https://www.emaratalyoum.com/sports/local/2026-10-22-1.2094884"
    ],
    "club": "hatta"
   },
@@ -8171,22 +8199,23 @@
    ],
    "e": "الإسباني فيكتور سانشيز.",
    "src": [
-    "https://en.wikipedia.org/wiki/2026%E2%80%9327_UAE_Pro_League"
+    "https://www.uaeproleague.ae/en/news-and-gallery/14-coaches-set-to-shape-the-202627-adnoc-pro-league-season",
+    "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1550753"
    ],
    "club": "kalba"
   },
   {
    "c": "clubs",
-   "q": "منو مدرب الظفرة في موسم 2026-2027؟",
+   "q": "منو مدرب الظفرة الحالي في موسم 2026-2027؟",
    "a": [
     "باتريس كارتيرون",
     "فيكتور سانشيز",
     "غوران توفيغجيتش",
     "بيرلو"
    ],
-   "e": "الفرنسي باتريس كارتيرون.",
+   "e": "الفرنسي باتريس كارتيرون، واستلم الفريق في سبتمبر عقب الكرواتي ألين هورفات.",
    "src": [
-    "https://en.wikipedia.org/wiki/2026%E2%80%9327_UAE_Pro_League"
+    "https://www.emaratalyoum.com/sports/local/2026-10-22-1.2094884"
    ],
    "club": "dhafra"
   },
@@ -8202,23 +8231,23 @@
    "e": "انتهت المباراة 2-2، وفاز شباب الأهلي بالترجيح 4-1 على الوصل بطل الثنائية.",
    "club": "shabab",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_Super_Cup"
+    "https://www.annahar.com/sports/179995/شباب-الأهلي-بطلا-لكأس-السوبر-الإماراتي-بركلات-الترجيح"
    ],
    "period": "2024"
   },
   {
    "c": "cups",
-   "q": "الجزيرة فاز بكأس السوبر الإماراتي مرة وحدة بس. في أي سنة؟",
+   "q": "الجزيرة فاز بكأس السوبر الإماراتي مرة وحدة بس. في أي نسخة؟",
    "a": [
     "2021",
     "2017",
     "2012",
     "2016"
    ],
-   "e": "فاز سنة 2021 على شباب الأهلي بالترجيح 5-3 بعد التعادل 1-1.",
+   "e": "فاز بنسخة 2021 على شباب الأهلي بالترجيح 5-3 بعد التعادل 1-1، والمباراة انلعبت في يناير 2022.",
    "club": "jazira",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_Super_Cup"
+    "https://www.albayan.ae/sports/emirates/2022-01-07-1.4341505"
    ],
    "period": "2021"
   },
@@ -8234,7 +8263,7 @@
    "e": "العين بطل الدوري غلب النصر بطل كأس رئيس الدولة 4-2.",
    "club": "ain",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_Super_Cup"
+    "https://www.emaratalyoum.com/sports/local/2015-08-16-1.811922"
    ],
    "period": "2015"
   },
@@ -8250,24 +8279,25 @@
    "e": "انتهت المباراة بالتعادل، وفاز الوحدة باللقب بضربات الترجيح.",
    "club": "wahda",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_Super_Cup"
+    "https://www.emaratalyoum.com/sports/local/2022-01-05-1.1582598",
+    "https://www.emaratalyoum.com/sports/local/ADSFMGC7NFMI5K75R6ZKLZAQ4A/"
    ],
    "period": "2011"
   },
   {
    "c": "cups",
-   "q": "نادي الشعب فاز بكأس السوبر الإماراتي مرة وحدة قبل اندماجه. في أي سنة؟",
+   "q": "نادي الشعب فاز بكأس السوبر الإماراتي مرة وحدة قبل اندماجه. سوبر أي موسم؟",
    "a": [
-    "1993",
-    "1990",
-    "1996",
-    "2002"
+    "1992-1993",
+    "1989-1990",
+    "1995-1996",
+    "2001-2002"
    ],
-   "e": "الشعب غلب العين 2-1 بعد الوقت الإضافي سنة 1993.",
+   "e": "الشعب غلب العين 2-1 بعد الوقت الإضافي في سوبر موسم 1992-1993.",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_Super_Cup"
+    "https://www.aletihad.ae/article/83340/2011/%C2%AB%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A%C2%BB-%D8%A3%D9%82%D8%AF%D9%85-%D9%83%D8%A3%D8%B3-%D9%81%D9%8A-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC-%D9%88%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%81%D9%8A-%D8%BA%D8%B1%D8%A8-%D8%A2%D8%B3%D9%8A%D8%A7"
    ],
-   "period": "1993"
+   "period": "1992-1993"
   },
   {
    "c": "cups",
@@ -8281,7 +8311,7 @@
    "e": "الشارقة وصيف الدوري غلب شباب الأهلي بطل الثنائية 3-2.",
    "club": "sharjah",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_Super_Cup"
+    "https://www.uaeproleague.ae/en/news-and-gallery/emaar-super-cup-35"
    ],
    "period": "2025"
   },
@@ -8296,7 +8326,9 @@
    "e": "صح. أبطال السوبر عبر تاريخه: النصر، الشعب، الشارقة، العين، الأهلي (شباب الأهلي)، الوحدة، الإمارات والجزيرة، والوصل مب منهم.",
    "club": "wasl",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_Super_Cup"
+    "https://www.aletihad.ae/article/83340/2011/%C2%AB%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A%C2%BB-%D8%A3%D9%82%D8%AF%D9%85-%D9%83%D8%A3%D8%B3-%D9%81%D9%8A-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC-%D9%88%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%81%D9%8A-%D8%BA%D8%B1%D8%A8-%D8%A2%D8%B3%D9%8A%D8%A7",
+    "https://www.emaratalyoum.com/sports/local/ADSFMGC7NFMI5K75R6ZKLZAQ4A/",
+    "https://al-ain.com/article/al-ain-vs-shabab-ahly-match-2027"
    ],
    "period": "لين 2026"
   },
@@ -8312,7 +8344,7 @@
    "e": "الجزيرة غلب عجمان 2-0 في النهائي.",
    "club": "jazira",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_League_Cup"
+    "https://www.alanba.com.kw/ar/sport-news/arabic-sports/114622/23-05-2010-%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9-%D8%A8%D8%B7%D9%84-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D8%A7%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A%D8%A9"
    ],
    "period": "2009-2010"
   },
@@ -8328,7 +8360,8 @@
    "e": "الشباب غلب العين 3-2 في نهائي 2010-2011.",
    "club": "shabab",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_League_Cup"
+    "https://al-ain.com/article/al-ain-vs-shabab-al-ahly-uae-league-cup",
+    "https://www.kooora.com/?n=1135544"
    ],
    "period": "2010-2011"
   },
@@ -8344,7 +8377,8 @@
    "e": "التعادل السلبي، وبعدها فاز شباب الأهلي بالترجيح 5-4.",
    "club": "shabab",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_League_Cup"
+    "https://al-ain.com/article/al-ain-vs-shabab-al-ahly-uae-league-cup",
+    "https://www.kooora.com/?n=1135544"
    ],
    "period": "2020-2021"
   },
@@ -8360,7 +8394,8 @@
    "e": "النصر غلب شباب الأهلي 2-1.",
    "club": "nasr",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_League_Cup"
+    "https://al-ain.com/article/al-ain-vs-shabab-al-ahly-uae-league-cup",
+    "https://www.kooora.com/?n=1135544"
    ],
    "period": "2019-2020"
   },
@@ -8376,7 +8411,7 @@
    "e": "الوحدة غلب العين 1-0 في النهائي.",
    "club": "wahda",
    "src": [
-    "https://en.wikipedia.org/wiki/UAE_League_Cup"
+    "https://www.albayan.ae/sports/emirates/2024-05-03-1.4866001"
    ],
    "period": "2023-2024"
   },
@@ -8392,7 +8427,7 @@
    "e": "الشباب فاز فيها 3 مرات: 1992 و2011 و2015.",
    "club": "shabab",
    "src": [
-    "https://en.wikipedia.org/wiki/GFF_Gulf_Club_Champions_League"
+    "https://www.albayan.ae/uae/golden-jubilee/2021-01-21-1.4071102"
    ]
   },
   {
@@ -8407,7 +8442,7 @@
    "e": "بني ياس غلب الخور القطري 3-1 في مجموع المباراتين.",
    "club": "baniyas",
    "src": [
-    "https://en.wikipedia.org/wiki/GFF_Gulf_Club_Champions_League"
+    "https://www.thenationalnews.com/sport/baniyas-get-past-al-khor-to-win-gulf-clubs-championship-1.266146"
    ],
    "period": "2013"
   },
@@ -8423,13 +8458,13 @@
    "e": "تعادلوا في مجموع المباراتين، وفاز الجزيرة على الاتفاق بضربات الترجيح.",
    "club": "jazira",
    "src": [
-    "https://en.wikipedia.org/wiki/GFF_Gulf_Club_Champions_League"
+    "https://rsssf.org/tablesg/gulfclub07.html"
    ],
    "period": "2007"
   },
   {
    "c": "asia",
-   "q": "الوصل فاز ببطولة الأندية الخليجية 2009 على أي فريق؟",
+   "q": "الوصل فاز ببطولة الأندية الخليجية موسم 2009-2010 على أي فريق؟",
    "a": [
     "نادي قطر",
     "السد",
@@ -8439,9 +8474,9 @@
    "e": "تعادلوا 3-3 في المجموع، والوصل فاز بأفضلية الأهداف خارج أرضه.",
    "club": "wasl",
    "src": [
-    "https://en.wikipedia.org/wiki/GFF_Gulf_Club_Champions_League"
+    "https://gulfnews.com/sport/football/al-wasl-emerge-gcc-champions-1.619192"
    ],
-   "period": "2009"
+   "period": "2009-2010"
   },
   {
    "c": "asia",
@@ -8455,7 +8490,7 @@
    "e": "الشباب غلب السيب العماني بالترجيح 4-3 بعد التعادل 1-1.",
    "club": "shabab",
    "src": [
-    "https://en.wikipedia.org/wiki/GFF_Gulf_Club_Champions_League"
+    "https://www.thenationalnews.com/sport/al-shabab-edge-al-seeb-in-penalty-shoot-out-to-win-gcc-clubs-trophy-1.133950"
    ],
    "period": "2015"
   },
@@ -8470,22 +8505,8 @@
    ],
    "e": "الشباب 3، والعين والوصل والجزيرة وبني ياس والنصر مرة لكل واحد.",
    "src": [
-    "https://en.wikipedia.org/wiki/GFF_Gulf_Club_Champions_League"
+    "https://www.albayan.ae/uae/golden-jubilee/2021-01-21-1.4071102"
    ]
-  },
-  {
-   "c": "asia",
-   "kind": "tf",
-   "q": "علي مبخوت كان هداف دوري أبطال الخليج للأندية 2024-2025.",
-   "a": [
-    "صح",
-    "غلط"
-   ],
-   "e": "صح. مبخوت تصدر الهدافين بـ4 أهداف.",
-   "src": [
-    "https://en.wikipedia.org/wiki/GFF_Gulf_Club_Champions_League"
-   ],
-   "period": "2024-2025"
   },
   {
    "c": "asia",
@@ -8499,7 +8520,7 @@
    "e": "جونبوك الكوري فاز 3-2 في مجموع المباراتين.",
    "club": "ain",
    "src": [
-    "https://en.wikipedia.org/wiki/2016_AFC_Champions_League_final"
+    "https://gulfnews.com/sport/football/second-asian-crown-for-jeonbuk-hyundai-1.1935725"
    ],
    "period": "2016"
   },
@@ -8515,7 +8536,7 @@
    "e": "تعادل 1-1، وكان الذهاب في جونجو 2-1 لجونبوك.",
    "club": "ain",
    "src": [
-    "https://en.wikipedia.org/wiki/2016_AFC_Champions_League_final"
+    "https://gulfnews.com/sport/football/second-asian-crown-for-jeonbuk-hyundai-1.1935725"
    ],
    "period": "2016"
   },
@@ -8531,7 +8552,7 @@
    "e": "الكوري لي ميونغ جو سجل التعادل في الدقيقة 34.",
    "club": "ain",
    "src": [
-    "https://en.wikipedia.org/wiki/2016_AFC_Champions_League_final"
+    "https://gulfnews.com/sport/football/second-asian-crown-for-jeonbuk-hyundai-1.1935725"
    ],
    "period": "2016"
   },
@@ -8547,7 +8568,7 @@
    "e": "العين غلب الجيش القطري 5-3 في مجموع المباراتين.",
    "club": "ain",
    "src": [
-    "https://en.wikipedia.org/wiki/2016_AFC_Champions_League_final"
+    "https://saudigazette.com.sa/article/165609"
    ],
    "period": "2016"
   },
