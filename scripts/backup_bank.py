@@ -22,8 +22,9 @@ if not pub or not isinstance(pub.get("questions"), list) or len(pub["questions"]
     print("ما في نسخة منشورة من اللوحة للحين، ما تغير شي"); sys.exit(0)
 
 cur = json.load(open("questions.json", encoding="utf-8"))
-if int(pub.get("version", 0)) <= int(cur.get("version", 0)) and len(cur.get("questions", [])) == len(pub["questions"]):
-    print("النسخة نفسها، ما تغير شي"); sys.exit(0)
+# ما نكتب فوق ملف أحدث: لازم نسخة اللوحة تكون أعلى من نسخة الملف
+if int(pub.get("version", 0)) <= int(cur.get("version", 0)):
+    print("نسخة الملف نفسها أو أحدث من اللوحة، ما تغير شي"); sys.exit(0)
 
 out = {"version": int(pub["version"]), "updated": datetime.date.today().isoformat(), "source_file": "لوحة التحكم",
        "questions": [{k: v for k, v in q.items() if k != "id"} for q in pub["questions"]]}
