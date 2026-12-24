@@ -164,7 +164,7 @@
     if (room.state === "lobby" || (room.state !== "end" && !q)) {
       var ps = list(room.players);
       return '<div class="main lobby" style="align-items:center"><div class="mid">' + logo + '<div class="h2" style="margin-top:.14rem">كود الغرفة</div><div class="code">' + code + '</div><div class="qr" id="qr"></div><div class="soft" style="font-size:.3rem;margin-top:.12rem">صوّر الباركود، أو افتح ڤار واكتب الكود</div></div>'
-        + '<div class="mid"><div class="h1">' + (buzz ? "سباق الجرس" : act ? "بدون كلام" : "تحدي الأسئلة") + '</div><div class="soft h2">' + (+room.n || 0) + (room.n <= 10 ? (act ? " كلمات" : " أسئلة") : act ? " كلمة" : " سؤال") + " · " + (+room.limit || 0) + ' ثانية</div><div class="h2 gold" style="margin-top:.4rem">اللاعبين (' + ps.length + ')</div><div class="chips">'
+        + '<div class="mid"><div class="h1">' + (buzz ? "سباق الجرس" : act ? "ولا حرف" : "تحدي الأسئلة") + '</div><div class="soft h2">' + (+room.n || 0) + (room.n <= 10 ? (act ? " كلمات" : " أسئلة") : act ? " كلمة" : " سؤال") + " · " + (+room.limit || 0) + ' ثانية</div><div class="h2 gold" style="margin-top:.4rem">اللاعبين (' + ps.length + ')</div><div class="chips">'
         + ps.slice(0, 18).map(function (e) { return '<div class="chip"><span class="d" style="background:' + color(e[1]) + '"></span>' + esc(safe(e[1].name)) + "</div>"; }).join("") + '</div><div class="soft" style="font-size:.34rem;margin-top:.4rem">' + (ps.length < 2 ? "ننتظر اللاعبين يدخلون…" : "ننتظر صاحب الغرفة يبدأ…") + "</div></div></div>";
     }
     if (room.state === "q") {
