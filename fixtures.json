@@ -775,14 +775,16 @@
      "home": "nasr",
      "away": "khorfakkan",
      "ko": "2026-12-24T12:50:00Z",
-     "status": "NS"
+     "status": "FT",
+     "hs": 3,
+     "as": 1
     },
     {
      "id": "2611447",
      "home": "sharjah",
      "away": "ain",
      "ko": "2026-12-24T15:35:00Z",
-     "status": "NS"
+     "status": "2H"
     },
     {
      "id": "2611444",
@@ -1071,5 +1073,5 @@
    ]
   }
  ],
- "updated": "2026-12-23T20:00:39Z"
+ "updated": "2026-12-24T17:18:35Z"
 }
