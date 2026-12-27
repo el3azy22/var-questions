@@ -26,8 +26,8 @@ if (EMU) { AU.connectAuthEmulator(auth, "http://127.0.0.1:9099", { disableWarnin
 const R = (p) => D.ref(db, p);
 
 /* ---------- ثوابت التطبيق ---------- */
-const CATS = { season: "الموسم الحالي", history: "تاريخ الدوري", cups: "البطولات المحلية", asia: "مشاركاتنا الخارجية", clubs: "أندية وملاعب", stars: "نجوم وهدافين", crests: "شعارات الأندية", career: "مسيرة لاعب", ref: "قانون وتحكيم", national: "منتخبنا" };
-const CAT_COLOR = { season: "#22B573", history: "#8E5CF0", cups: "#F2A93B", asia: "#EF4A5C", clubs: "#2E86F5", stars: "#F57C3A", crests: "#1FB5B0", career: "#00A7E1", ref: "#E5509F", national: "#C8102E" };
+const CATS = { season: "الموسم الحالي", history: "تاريخ الدوري", cups: "البطولات المحلية", asia: "مشاركاتنا الخارجية", clubs: "أندية وملاعب", stars: "نجوم وهدافين", crests: "شعارات الأندية", career: "مسيرة لاعب", ref: "قانون وتحكيم", national: "منتخبنا", goals: "من سجل الهدف؟", lineups: "التشكيلة الناقصة", riddles: "ألغاز", words: "رتّب الكلمة" };
+const CAT_COLOR = { season: "#22B573", history: "#8E5CF0", cups: "#F2A93B", asia: "#EF4A5C", clubs: "#2E86F5", stars: "#F57C3A", crests: "#1FB5B0", career: "#00A7E1", ref: "#E5509F", national: "#C8102E", goals: "#2B4BB8", lineups: "#0FB5CC", riddles: "#8E5CF0", words: "#F2A93B" };
 const CLUBS = { ain: "العين", shabab: "شباب الأهلي", wasl: "الوصل", jazira: "الجزيرة", wahda: "الوحدة", sharjah: "الشارقة", nasr: "النصر", ajman: "عجمان", kalba: "كلباء", khorfakkan: "خورفكان", baniyas: "بني ياس", dhafra: "الظفرة", hatta: "حتا", united: "يونايتد" };
 const ANS = ["#EF4A5C", "#2E86F5", "#F2A93B", "#22B573"];
 const KINDS = { normal: "اختيار من متعدد", tf: "صح وغلط", order: "رتّب", guess: "خمّن من التلميحات", odd: "الغريب بينهم", num: "قرّب الرقم", score: "توقّع النتيجة", pairs: "وصّل", blur: "شعار مغبّش", adv: "متقدم (مسيرة لاعب / تحكيم)" };
