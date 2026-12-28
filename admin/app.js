@@ -93,10 +93,11 @@ function renderNoAccess() {
 /* ---------- تشغيل ---------- */
 function start() {
   $("#root").innerHTML = `<div class="spin"></div>`;
-  const on = (p, f) => S.unsub.push(D.onValue(R(p), (s) => f(s.val()), (e) => { console.error(p, e); toast("ما قدرنا نقرا " + p + " — تأكد إن قواعد الحماية الجديدة منسوخة في Firebase"); }));
+  const on = (p, f) => S.unsub.push(D.onValue(/^(reports|ureports|messages)$/.test(p) ? D.query(R(p), D.limitToLast(300)) : R(p), (s) => f(s.val()), (e) => { console.error(p, e); toast("ما قدرنا نقرا " + p + " — تأكد إن قواعد الحماية الجديدة منسوخة في Firebase"); }));
   on("bank/published", (v) => { S.pub = v; ready.pub = true; boot(); });
   on("bank/draft", (v) => { S.draft = v; ready.draft = true; boot(); });
   on("bank/history", (v) => { S.history = v || {}; render(); });
+  // آخر 300 بس، عشان لو حد غرّقها بلاغات ورسايل الصفحة تظل تفتح
   on("reports", (v) => { S.reports = v || {}; render(); });
   on("ureports", (v) => { S.ureports = v || {}; render(); });
   on("messages", (v) => { S.messages = v || {}; render(); });
@@ -549,7 +550,7 @@ function paneMessages(pane) {
     <div class="row" style="justify-content:space-between"><span class="st ${cls}">${esc(t)}</span><span class="muted">${fmtDate(m.at)}</span></div>
     <div style="margin-top:8px;line-height:1.8;white-space:pre-wrap">${esc(m.text)}</div>
     <div class="muted" style="margin-top:6px">${m.name ? `من: ${esc(m.name)} · ` : ""}${m.os === "ios" ? "آيفون" : m.os === "android" ? "أندرويد" : "متصفح"}${m.reply ? ` · يبغي رد: ${replyLink(m.reply)}` : ""}</div>
-    <div class="row" style="margin-top:10px">${m.kind === "q" ? `<button class="btn sm" data-mq="${m.k}">حطه سؤال جديد</button>` : ""}${m.done ? "" : `<button class="btn g sm" data-mdone="${m.k}">تم ✓</button>`}<button class="btn r sm" data-mdel="${m.k}">احذف</button></div></div>`; }).join("")
+    <div class="row" style="margin-top:10px">${m.kind === "q" ? `<button class="btn sm" data-mq="${esc(m.k)}">حطه سؤال جديد</button>` : ""}${m.done ? "" : `<button class="btn g sm" data-mdone="${esc(m.k)}">تم ✓</button>`}<button class="btn r sm" data-mdel="${esc(m.k)}">احذف</button></div></div>`; }).join("")
     : `<div class="glasscard center">ما في رسايل${f ? " من هالنوع" : ""} 👌</div>`);
   pane.querySelectorAll("[data-mf]").forEach((b) => (b.onclick = () => { S.msgFilter = b.dataset.mf; render(); }));
   pane.querySelectorAll("[data-mdone]").forEach((b) => (b.onclick = () => D.update(R("messages/" + b.dataset.mdone), { done: true }).then(() => toast("تم ✅")).catch((e) => toast("ما تغيّر: " + (e?.code || e)))));
@@ -561,6 +562,16 @@ function paneMessages(pane) {
 }
 
 /* ---------- البلاغات ---------- */
+/** مفتاح الأسبوع (السبت بتوقيت الإمارات)، نفس weekKey في التطبيق */
+const weekKey = (t) => { const d = new Date(t + 4 * 3600e3); return new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate() - ((d.getUTCDay() + 1) % 7))).toISOString().slice(0, 10); };
+/** يشيل اسم اللاعب من كل مكان يطلع فيه للاعبين الثانيين */
+async function hideName(target) {
+  if (!/^[-\w]{1,128}$/.test(String(target))) throw new Error("رقم اللاعب في البلاغ مب صحيح");
+  for (const t of [Date.now(), Date.now() - 7 * 86400e3]) for (const p of [`fans/${weekKey(t)}/${target}`, `weekly/${weekKey(t)}/p/${target}`]) {
+    if ((await D.get(R(p))).exists()) await D.set(R(p + "/n"), "لاعب");
+  }
+  await D.remove(R("runs/" + target));
+}
 function paneReports(pane) {
   const ul = Object.entries(S.ureports).map(([k, v]) => ({ k, ...v })).sort((a, b) => (b.at || 0) - (a.at || 0));
   const uhtml = ul.length ? `<div class="glasscard"><b>بلاغات عن لاعبين ودوريات (${ul.length})</b><div class="muted" style="color:rgba(255,255,255,.75)">أبل تطلب نرد على البلاغ خلال 24 ساعة</div></div>` + ul.map((r) => `<div class="card">
@@ -569,26 +580,26 @@ function paneReports(pane) {
     <div class="muted">وين: ${esc(r.where)}</div>
     ${r.note ? `<div style="background:var(--soft);border-radius:12px;padding:10px;margin-top:8px">«${esc(r.note)}»</div>` : ""}
     <div class="row" style="margin-top:10px">${r.kind === "league"
-      ? `<button class="btn r sm" data-udelleague="${r.k}">احذف الدوري</button>`
-      : `<button class="btn r sm" data-urename="${r.k}">غيّر اسمه إلى «لاعب»</button>`}<button class="btn g sm" data-udone="${r.k}">ما فيه شي ✓</button></div></div>`).join("") : "";
+      ? `<button class="btn r sm" data-udelleague="${esc(r.k)}">احذف الدوري</button>`
+      : `<button class="btn r sm" data-urename="${esc(r.k)}">غيّر اسمه إلى «لاعب»</button>`}<button class="btn g sm" data-udone="${esc(r.k)}">ما فيه شي ✓</button></div></div>`).join("") : "";
   const list = Object.entries(S.reports).map(([k, v]) => ({ k, ...v })).sort((a, b) => (b.at || 0) - (a.at || 0));
   pane.innerHTML = uhtml + (list.length || ul.length ? (list.length ? `<div class="glasscard"><b>بلاغات عن الأسئلة (${list.length})</b></div>` : "") + list.map((r) => `<div class="card">
     <div class="row" style="justify-content:space-between"><span class="st del">${esc(r.why)}</span><span class="muted">${fmtDate(r.at)}</span></div>
     <div style="font-weight:700;margin-top:8px;line-height:1.7">${esc(r.q)}</div>
     ${r.ans ? `<div class="muted">الجواب في اللعبة: ${esc(r.ans)}</div>` : ""}
     ${r.note ? `<div style="background:var(--soft);border-radius:12px;padding:10px;margin-top:8px">«${esc(r.note)}»</div>` : ""}
-    <div class="row" style="margin-top:10px"><button class="btn sm" data-open="${r.k}">افتح السؤال وعدّله</button><button class="btn g sm" data-done="${r.k}">تم ✓</button></div></div>`).join("")
+    <div class="row" style="margin-top:10px"><button class="btn sm" data-open="${esc(r.k)}">افتح السؤال وعدّله</button><button class="btn g sm" data-done="${esc(r.k)}">تم ✓</button></div></div>`).join("")
     : `<div class="glasscard center">ما في بلاغات 👌</div>`);
   const closeU = (k) => D.remove(R("ureports/" + k));
   pane.querySelectorAll("[data-udone]").forEach((b) => (b.onclick = () => closeU(b.dataset.udone).then(() => toast("انقفل البلاغ")).catch((e) => toast("ما انقفل: " + (e?.code || e)))));
   pane.querySelectorAll("[data-urename]").forEach((b) => (b.onclick = async () => {
     const k = b.dataset.urename, r = S.ureports[k];
-    if (!(await ask({ title: "تغيّر اسمه؟", body: `اسم «${r.name}» بيصير «لاعب» في جدول الدوري. (في غرف الأونلاين الاسم المسيء يتخفى أوتوماتيك)`, ok: "غيّر", danger: true }))) return;
-    try { await D.update(R("users/" + r.target), { name: "لاعب" }); await closeU(k); toast("تغيّر الاسم وانقفل البلاغ ✅"); } catch (e) { toast("ما تغيّر: " + (e?.code || e)); }
+    if (!(await ask({ title: "تغيّر اسمه؟", body: `اسم «${esc(r.name)}» بيصير «لاعب» في دوري الجماهير وتحدي العازي هالأسبوع واللي قبله، وجولته المسجلة بتنمسح. (في غرف الأونلاين الاسم المسيء يتخفى أوتوماتيك)`, ok: "غيّر", danger: true }))) return;
+    try { await hideName(r.target); await closeU(k); toast("تغيّر الاسم وانقفل البلاغ ✅"); } catch (e) { toast("ما تغيّر: " + (e?.code || e)); }
   }));
   pane.querySelectorAll("[data-udelleague]").forEach((b) => (b.onclick = async () => {
     const k = b.dataset.udelleague, r = S.ureports[k];
-    if (!(await ask({ title: "تحذف الدوري؟", body: `دوري «${r.name}» بينحذف لكل المشاركين. توقعاتهم تبقى في الترتيب العام.`, ok: "احذف", danger: true }))) return;
+    if (!(await ask({ title: "تحذف الدوري؟", body: `دوري «${esc(r.name)}» بينحذف لكل المشاركين. توقعاتهم تبقى في الترتيب العام.`, ok: "احذف", danger: true }))) return;
     try { await D.remove(R("leagues/" + r.target)); await closeU(k); toast("انحذف الدوري وانقفل البلاغ ✅"); } catch (e) { toast("ما انحذف: " + (e?.code || e)); }
   }));
   pane.querySelectorAll("[data-done]").forEach((b) => (b.onclick = () => D.remove(R("reports/" + b.dataset.done)).then(() => toast("انقفل البلاغ")).catch((e) => toast("ما انقفل: " + (e?.code || e)))));

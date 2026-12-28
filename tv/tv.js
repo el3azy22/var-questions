@@ -143,7 +143,7 @@
   }
   function top(mid) {
     var tot = count(room.qs);
-    return '<div class="top"><div class="pill">كود الغرفة <b class="gold">' + code + "</b></div>" + mid + '<div class="pill">' + (room.style === "act" ? "كلمة " : "سؤال ") + (room.qi + 1) + " من " + tot + "</div></div>";
+    return '<div class="top"><div class="pill">كود الغرفة <b class="gold">' + code + "</b></div>" + mid + '<div class="pill">' + (room.style === "act" ? "كلمة " : "سؤال ") + ((+room.qi || 0) + 1) + " من " + tot + "</div></div>";
   }
   function answers(q, key) {
     var a = q.a || [], small = a.some(function (t) { return String(t).length > 26; });
