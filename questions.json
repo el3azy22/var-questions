@@ -1,5 +1,5 @@
 {
- "version": 21,
+ "version": 22,
  "updated": "2026-12-28",
  "source_file": "كل الأسئلة لها مصدر من مواقع رسمية أو صحف معروفة (مراجعة 22 ديسمبر 2026)، ما عدا أسئلة الشعارات",
  "questions": [
@@ -13857,6 +13857,4026 @@
    "d": 1,
    "src": [
     "https://www.uaeproleague.ae/ar/clubs/united"
+   ]
+  },
+  {
+   "c": "history",
+   "q": "رتب هالأندية حسب عدد أهدافهم في تاريخ دوري المحترفين (لين بداية موسم 2026-2027)، من الأكثر",
+   "a": [
+    "العين",
+    "الجزيرة",
+    "شباب الأهلي",
+    "الوحدة"
+   ],
+   "e": "العين 926، الجزيرة 905، شباب الأهلي 844، الوحدة 795.",
+   "d": 3,
+   "src": [
+    "https://uaeproleague.ae/en/news-and-gallery/al-ain-lead-the-way-as-pro-leagues-all-time-top-scorers"
+   ],
+   "kind": "order"
+  },
+  {
+   "c": "history",
+   "q": "أي موسم انسجل فيه أكثر عدد أهداف في تاريخ دوري المحترفين (644 هدف)؟",
+   "a": [
+    "2018-2019",
+    "2012-2013",
+    "2023-2024",
+    "2015-2016"
+   ],
+   "e": "موسم 2018-2019 انسجل فيه 644 هدف، وبعده 2012-2013 بـ634.",
+   "d": 3,
+   "src": [
+    "https://uaeproleague.ae/en/news-and-gallery/al-ain-lead-the-way-as-pro-leagues-all-time-top-scorers"
+   ]
+  },
+  {
+   "c": "history",
+   "q": "كم نقطة جمع الجزيرة يوم فاز بالدوري موسم 2016-2017؟",
+   "a": [
+    "68",
+    "50",
+    "78"
+   ],
+   "e": "68 نقطة و22 فوز. العين عادل رقم النقاط في 2025-2026.",
+   "d": 3,
+   "src": [
+    "https://uaeproleague.ae/en/news-and-gallery/adnoc-pro-league-562",
+    "https://www.emaratalyoum.com/sports/local/2026-07-30-1.2069594"
+   ],
+   "kind": "num",
+   "n": 68,
+   "min": 50,
+   "max": 78,
+   "unit": "نقطة",
+   "club": "jazira",
+   "tol": 1
+  },
+  {
+   "c": "history",
+   "q": "العين جمع 68 نقطة في 2025-2026 وعادل الرقم القياسي لبطل الدوري. الرقم كان لمنو؟",
+   "a": [
+    "الجزيرة",
+    "الوصل",
+    "شباب الأهلي",
+    "الوحدة"
+   ],
+   "e": "الجزيرة جمع 68 نقطة في موسم 2016-2017.",
+   "d": 2,
+   "src": [
+    "https://www.emaratalyoum.com/sports/local/2026-07-30-1.2069594",
+    "https://uaeproleague.ae/en/news-and-gallery/adnoc-pro-league-562"
+   ],
+   "club": "ain"
+  },
+  {
+   "c": "history",
+   "q": "الوصل فاز بالدوري موسم 2023-2024 بكم نقطة؟",
+   "a": [
+    "67 نقطة",
+    "63 نقطة",
+    "60 نقطة",
+    "70 نقطة"
+   ],
+   "e": "67 نقطة و21 فوز.",
+   "d": 3,
+   "src": [
+    "https://uaeproleague.ae/en/news-and-gallery/adnoc-pro-league-562"
+   ],
+   "club": "wasl"
+  },
+  {
+   "c": "history",
+   "q": "شباب الأهلي فاز بالدوري موسم 2024-2025 بكم نقطة؟",
+   "a": [
+    "63 نقطة",
+    "68 نقطة",
+    "58 نقطة",
+    "71 نقطة"
+   ],
+   "e": "63 نقطة: 19 فوز و6 تعادلات وخسارة وحدة.",
+   "d": 3,
+   "src": [
+    "https://www.uaeproleague.ae/en/news-and-gallery/adnoc-pro-league-540"
+   ],
+   "club": "shabab"
+  },
+  {
+   "c": "history",
+   "q": "منو سجل الهدف رقم 3000 في دوري المحترفين سنة 2014؟",
+   "a": [
+    "جرافيتي",
+    "أسامواه جيان",
+    "علي مبخوت",
+    "سيباستيان تاجليابو"
+   ],
+   "e": "البرازيلي جرافيتي سجله للأهلي في مايو 2014.",
+   "d": 3,
+   "src": [
+    "https://uaeproleague.ae/en/news-and-gallery/adnoc-pro-league-560"
+   ],
+   "club": "shabab"
+  },
+  {
+   "c": "history",
+   "q": "أول يوم في 2020 انسجل الهدف رقم 6000 في دوري المحترفين. منو سجله؟",
+   "a": [
+    "دودو",
+    "لابا كودجو",
+    "علي مبخوت",
+    "فابيو ليما"
+   ],
+   "e": "البرازيلي دودو، لاعب خورفكان.",
+   "d": 3,
+   "src": [
+    "https://uaeproleague.ae/en/news-and-gallery/adnoc-pro-league-560"
+   ],
+   "club": "khorfakkan"
+  },
+  {
+   "c": "history",
+   "q": "هذول سجلوا أهداف تاريخية في دوري المحترفين (الأول والـ1000 والـ3000 والـ5000). رتبهم من الأقدم",
+   "a": [
+    "أندريه دياز",
+    "إسماعيل بانجورا",
+    "جرافيتي",
+    "حسين الشحات"
+   ],
+   "e": "دياز الأول 2008، بانجورا الـ1000 في 2010، جرافيتي الـ3000 في 2014، الشحات الـ5000 في 2018.",
+   "d": 3,
+   "src": [
+    "https://uaeproleague.ae/en/news-and-gallery/adnoc-pro-league-560"
+   ],
+   "kind": "order"
+  },
+  {
+   "c": "history",
+   "q": "كم بطاقة حمرا طلعت في دوري أدنوك موسم 2025-2026 كله؟",
+   "a": [
+    "62",
+    "20",
+    "100"
+   ],
+   "e": "62 بطاقة حمرا، الأكثر في آخر 6 مواسم.",
+   "d": 3,
+   "src": [
+    "https://www.aletihad.ae/news/الرياضي/4668648/حصاد-دوري-المحترفين----الكرة-الجميلة--تنتصر-في-موسم-الأرقام"
+   ],
+   "kind": "num",
+   "n": 62,
+   "min": 20,
+   "max": 100,
+   "unit": "بطاقة",
+   "tol": 4
+  },
+  {
+   "c": "history",
+   "q": "كم مرة كان شباب الأهلي متصدر في موسم 2024-2025 من أصل 26 جولة؟",
+   "a": [
+    "19",
+    "5",
+    "26"
+   ],
+   "e": "تصدر 19 جولة من 26 وفاز باللقب.",
+   "d": 3,
+   "src": [
+    "https://www.uaeproleague.ae/en/news-and-gallery/adnoc-pro-league-540"
+   ],
+   "kind": "num",
+   "n": 19,
+   "min": 5,
+   "max": 26,
+   "unit": "جولة",
+   "club": "shabab",
+   "tol": 1
+  },
+  {
+   "c": "cups",
+   "q": "نهائي كأس رئيس الدولة 2024 بين الوصل والنصر انلعب على أي ملعب؟",
+   "a": [
+    "استاد هزاع بن زايد",
+    "استاد محمد بن زايد",
+    "استاد آل نهيان",
+    "استاد مدينة زايد"
+   ],
+   "e": "انلعب في العين، والوصل فاز 4‑0.",
+   "d": 2,
+   "src": [
+    "https://gulftoday.ae/sport/2024/05/17/al-wasl-thump-al-nasr-to-clinch-third-president-cup-crown"
+   ]
+  },
+  {
+   "c": "cups",
+   "q": "كم لقب صار عند شباب الأهلي في كأس رئيس الدولة بعد نهائي 2025؟",
+   "a": [
+    "11 لقب",
+    "9 ألقاب",
+    "8 ألقاب",
+    "13 لقب"
+   ],
+   "e": "فاز على الشارقة في النهائي وصار عنده 11 لقب.",
+   "d": 2,
+   "src": [
+    "https://www.gulftoday.ae/sport/2025/05/09/shabab-al-ahli-win-uae-presidents-cup"
+   ],
+   "club": "shabab"
+  },
+  {
+   "c": "cups",
+   "q": "منو سجل هدف الشارقة في نهائي كأس رئيس الدولة 2025 ضد شباب الأهلي؟",
+   "a": [
+    "ماركوس ميلوني",
+    "كايو لوكاس",
+    "فراس بالعربي",
+    "عثمان كمارا"
+   ],
+   "e": "ميلوني سجل في الدقيقة 14، بس شباب الأهلي رد وفاز 2‑1.",
+   "d": 3,
+   "src": [
+    "https://www.gulftoday.ae/sport/2025/05/09/shabab-al-ahli-win-uae-presidents-cup"
+   ],
+   "club": "sharjah"
+  },
+  {
+   "c": "cups",
+   "q": "نهائي كأس رئيس الدولة 2025 على استاد محمد بن زايد:",
+   "a": [
+    "2 - 1",
+    "نتيجة ثانية"
+   ],
+   "e": "الشارقة تقدم، وشباب الأهلي قلب النتيجة 2‑1.",
+   "d": 2,
+   "src": [
+    "https://www.gulftoday.ae/sport/2025/05/09/shabab-al-ahli-win-uae-presidents-cup"
+   ],
+   "kind": "score",
+   "teams": [
+    "شباب الأهلي",
+    "الشارقة"
+   ],
+   "s": [
+    2,
+    1
+   ],
+   "club": "shabab"
+  },
+  {
+   "c": "cups",
+   "q": "شباب الأهلي فاز بكم بطولة في موسم 2024-2025؟",
+   "a": [
+    "4 بطولات",
+    "بطولة وحدة",
+    "بطولتين",
+    "6 بطولات"
+   ],
+   "e": "الدوري وكأس رئيس الدولة والسوبر والسوبر الإماراتي القطري.",
+   "d": 2,
+   "src": [
+    "https://www.gulftoday.ae/sport/2025/05/09/shabab-al-ahli-win-uae-presidents-cup"
+   ],
+   "club": "shabab"
+  },
+  {
+   "c": "cups",
+   "q": "وصّل كل بطل بنسخة كأس رئيس الدولة اللي فاز فيها",
+   "a": [
+    "شوف التوصيل الصح فوق",
+    "توصيل ثاني"
+   ],
+   "e": "الشارقة 2023، الوصل 2024، شباب الأهلي 2025، العين 2026.",
+   "d": 2,
+   "src": [
+    "https://gulftoday.ae/sport/2024/05/17/al-wasl-thump-al-nasr-to-clinch-third-president-cup-crown",
+    "https://www.gulftoday.ae/sport/2025/05/09/shabab-al-ahli-win-uae-presidents-cup",
+    "https://gulfnews.com/sport/al-ain-thrash-al-jazira-to-lift-presidents-cup-sealing-domestic-double-1.500550448"
+   ],
+   "kind": "pairs",
+   "pairs": [
+    [
+     "الشارقة",
+     "2023"
+    ],
+    [
+     "الوصل",
+     "2024"
+    ],
+    [
+     "شباب الأهلي",
+     "2025"
+    ],
+    [
+     "العين",
+     "2026"
+    ]
+   ]
+  },
+  {
+   "c": "cups",
+   "q": "لين ديسمبر 2025، منو أكثر لاعب فاز بكأس السوبر الإماراتي في عصر الاحتراف (6 ألقاب)؟",
+   "a": [
+    "وليد عباس",
+    "إسماعيل مطر",
+    "علي مبخوت",
+    "خالد عيسى"
+   ],
+   "e": "وليد عباس عنده 6 ألقاب سوبر.",
+   "d": 3,
+   "src": [
+    "https://www.uaeproleague.ae/en/news-and-gallery/emaar-super-cup-30"
+   ]
+  },
+  {
+   "c": "cups",
+   "q": "لين ديسمبر 2025، منو أكثر لاعب شارك في مباريات السوبر الإماراتي (7 مباريات)؟",
+   "a": [
+    "عبدالعزيز هيكل",
+    "ماجد ناصر",
+    "وليد عباس",
+    "إسماعيل مطر"
+   ],
+   "e": "هيكل لعب 7، وماجد ناصر ووليد عباس 6 لكل واحد.",
+   "d": 3,
+   "src": [
+    "https://www.uaeproleague.ae/en/news-and-gallery/emaar-super-cup-30"
+   ]
+  },
+  {
+   "c": "cups",
+   "q": "لين ديسمبر 2025، منو أصغر لاعب سجل في كأس السوبر الإماراتي؟",
+   "a": [
+    "ماتيوس ليما",
+    "راشد محمد",
+    "أحمد خليل",
+    "حارب عبدالله"
+   ],
+   "e": "سجل لشباب الأهلي في نسخة 2023 وعمره 19 سنة.",
+   "d": 3,
+   "src": [
+    "https://www.uaeproleague.ae/en/news-and-gallery/emaar-super-cup-30"
+   ],
+   "club": "shabab"
+  },
+  {
+   "c": "cups",
+   "q": "نهائي كأس رئيس الدولة 2013 انسجل فيه 7 أهداف.",
+   "a": [
+    "صح",
+    "غلط"
+   ],
+   "e": "الأهلي فاز 4‑3 على الشباب.",
+   "d": 2,
+   "src": [
+    "https://gulfnews.com/sport/football/al-ahli-has-the-last-laugh-in-battle-of-dubai-rivals-1.1189802"
+   ],
+   "kind": "tf"
+  },
+  {
+   "c": "cups",
+   "q": "في نهائي كأس رئيس الدولة 2026، الجزيرة تقدم أول والعين قلب النتيجة.",
+   "a": [
+    "صح",
+    "غلط"
+   ],
+   "e": "فقير سجل للجزيرة أول، وعقبها العين سجل أربعة.",
+   "d": 2,
+   "src": [
+    "https://gulfnews.com/sport/al-ain-thrash-al-jazira-to-lift-presidents-cup-sealing-domestic-double-1.500550448"
+   ],
+   "kind": "tf",
+   "club": "ain"
+  },
+  {
+   "c": "cups",
+   "q": "منو سجل هدفين للشباب في نهائي كأس رئيس الدولة 2013 ضد الأهلي؟",
+   "a": [
+    "إدغار برونو",
+    "جرافيتي",
+    "لويس خيمينيز",
+    "عدنان حسين"
+   ],
+   "e": "إدغار برونو سجل هدفين، بس الأهلي فاز 4‑3.",
+   "d": 3,
+   "src": [
+    "https://gulfnews.com/sport/football/al-ahli-has-the-last-laugh-in-battle-of-dubai-rivals-1.1189802"
+   ]
+  },
+  {
+   "c": "national",
+   "q": "أول مباراة رسمية في تاريخ منتخبنا سنة 1972 كانت ضد منو؟",
+   "a": [
+    "قطر",
+    "السعودية",
+    "الكويت",
+    "البحرين"
+   ],
+   "e": "منتخبنا فاز 1‑0 على قطر في كأس الخليج الثانية.",
+   "d": 2,
+   "src": [
+    "https://gulfnews.com/uae/uae-a-force-to-reckon-with-in-gulf-cup-arena-1.375424",
+    "https://www.thenationalnews.com/sport/uaes-top-25-greatest-football-players-ranked-part-3-1.88672"
+   ]
+  },
+  {
+   "c": "national",
+   "q": "منو سجل أول هدف في تاريخ منتخب الإمارات (1972)؟",
+   "a": [
+    "سهيل سالم",
+    "عدنان الطلياني",
+    "أحمد عيسى",
+    "فهد خميس"
+   ],
+   "e": "سهيل سالم، لاعب النصر، سجل ضد قطر في كأس الخليج.",
+   "d": 3,
+   "src": [
+    "https://gulfnews.com/uae/uae-a-force-to-reckon-with-in-gulf-cup-arena-1.375424",
+    "https://www.thenationalnews.com/sport/uaes-top-25-greatest-football-players-ranked-part-3-1.88672"
+   ]
+  },
+  {
+   "c": "national",
+   "q": "منو كان كابتن منتخبنا في أول مباراة دولية له في مارس 1972؟",
+   "a": [
+    "أحمد عيسى",
+    "سالم بوشنين",
+    "سهيل سالم",
+    "جمعة غريب"
+   ],
+   "e": "أحمد عيسى قاد المنتخب في أول مباراة.",
+   "d": 3,
+   "src": [
+    "https://www.thenationalnews.com/sport/uaes-top-25-greatest-football-players-ranked-part-3-1.88672"
+   ]
+  },
+  {
+   "c": "national",
+   "q": "منتخبنا طلع بأي مركز في أول مشاركة له في كأس الخليج سنة 1972؟",
+   "a": [
+    "الثالث",
+    "الأول",
+    "الثاني",
+    "الأخير"
+   ],
+   "e": "أخذ المركز الثالث من أول مشاركة.",
+   "d": 2,
+   "src": [
+    "https://gulfnews.com/uae/uae-a-force-to-reckon-with-in-gulf-cup-arena-1.375424",
+    "https://www.thenationalnews.com/sport/uaes-top-25-greatest-football-players-ranked-part-3-1.88672"
+   ]
+  },
+  {
+   "c": "national",
+   "q": "أول فوز لمنتخبنا على الكويت في كأس الخليج كان في أي سنة؟",
+   "a": [
+    "1984",
+    "1972",
+    "1990",
+    "1998"
+   ],
+   "e": "فاز 2‑0 في كأس الخليج السابعة في عمان.",
+   "d": 3,
+   "src": [
+    "https://gulfnews.com/uae/uae-a-force-to-reckon-with-in-gulf-cup-arena-1.375424"
+   ]
+  },
+  {
+   "c": "national",
+   "q": "منتخبنا كان وصيف كأس الخليج لأول مرة في أي سنة؟",
+   "a": [
+    "1986",
+    "1976",
+    "1979",
+    "1972"
+   ],
+   "e": "في النسخة الثامنة في البحرين.",
+   "d": 3,
+   "src": [
+    "https://gulfnews.com/uae/uae-a-force-to-reckon-with-in-gulf-cup-arena-1.375424"
+   ]
+  },
+  {
+   "c": "national",
+   "q": "منو أول مدرب إماراتي يدرب منتخبنا الأول، في كأس الخليج 1976؟",
+   "a": [
+    "جمعة غريب",
+    "مهدي علي",
+    "عبدالله مسفر",
+    "بدر صالح"
+   ],
+   "e": "استلم الفريق بعد ما المدرب تاديتش تعب في البطولة.",
+   "d": 3,
+   "src": [
+    "https://gulfnews.com/uae/uae-a-force-to-reckon-with-in-gulf-cup-arena-1.375424"
+   ]
+  },
+  {
+   "c": "national",
+   "q": "منتخبنا طلع رابع في كأس آسيا 1992. البطولة كانت في أي دولة؟",
+   "a": [
+    "اليابان",
+    "قطر",
+    "لبنان",
+    "الصين"
+   ],
+   "e": "انلعبت في هيروشيما.",
+   "d": 2,
+   "src": [
+    "https://gulfnews.com/uae/uae-a-force-to-reckon-with-in-gulf-cup-arena-1.375424"
+   ]
+  },
+  {
+   "c": "national",
+   "q": "منو سجل ركلة الترجيح الأخيرة لمنتخبنا ضد اليابان في كأس آسيا 2015؟",
+   "a": [
+    "إسماعيل أحمد",
+    "عمر عبدالرحمن «عموري»",
+    "علي مبخوت",
+    "أحمد خليل"
+   ],
+   "e": "إسماعيل أحمد سجلها وتأهلنا 5‑4.",
+   "d": 2,
+   "src": [
+    "https://www.thenationalnews.com/sport/football/uae-great-sporting-moments-no10-omar-abdulrahman-s-panenka-penalty-helps-uae-shock-japan-at-asian-cup-1.1047328",
+    "https://www.the-afc.com/en/more/news/afc_asian_cup_qf_japan_1-1_uae_aet_4-5_on_penalties.html"
+   ]
+  },
+  {
+   "c": "national",
+   "q": "عموري سجل ركلة ترجيح «بانينكا» في كأس آسيا 2015 ضد أي منتخب؟",
+   "a": [
+    "اليابان",
+    "العراق",
+    "أستراليا",
+    "إيران"
+   ],
+   "e": "لعبها بهدوء عقب ما هوندا ضيع ركلته.",
+   "d": 1,
+   "src": [
+    "https://www.thenationalnews.com/sport/football/uae-great-sporting-moments-no10-omar-abdulrahman-s-panenka-penalty-helps-uae-shock-japan-at-asian-cup-1.1047328"
+   ]
+  },
+  {
+   "c": "national",
+   "q": "أي نجمين من اليابان ضيعوا ركلاتهم ضد منتخبنا في كأس آسيا 2015؟",
+   "a": [
+    "هوندا وكاغاوا",
+    "ناغاتومو وإندو",
+    "أوكازاكي وهاسيبي",
+    "كاغاوا وشيباساكي"
+   ],
+   "e": "هوندا ضيع أول، وكاغاوا سدد في القائم.",
+   "d": 2,
+   "src": [
+    "https://www.thenationalnews.com/sport/football/uae-great-sporting-moments-no10-omar-abdulrahman-s-panenka-penalty-helps-uae-shock-japan-at-asian-cup-1.1047328",
+    "https://www.the-afc.com/en/more/news/afc_asian_cup_qf_japan_1-1_uae_aet_4-5_on_penalties.html"
+   ]
+  },
+  {
+   "c": "national",
+   "q": "منو سجل ركلة الترجيح الحاسمة لمنتخبنا ضد الجزائر في كأس العرب 2025؟",
+   "a": [
+    "ريتشارد أكونور",
+    "يحيى الغساني",
+    "برونو أوليفيرا",
+    "نيكولاس خيمينيز"
+   ],
+   "e": "سجلها وفاز منتخبنا 7‑6 بالترجيح.",
+   "d": 3,
+   "src": [
+    "https://www.thenationalnews.com/sport/football/2025/12/13/arab-cup-2025-uae-face-morocco-in-semi-finals-after-shoot-out-win-over-algeria",
+    "https://www.fotmob.com/es/matches/uae-vs-algeria/17mux0"
+   ]
+  },
+  {
+   "c": "national",
+   "q": "أي حارس صد ركلة ترجيح للجزائر وأهّل منتخبنا لنصف نهائي كأس العرب 2025؟",
+   "a": [
+    "حمد المقبالي",
+    "خالد عيسى",
+    "علي خصيف",
+    "عادل الحوسني"
+   ],
+   "e": "المقبالي صد ركلة محمد خاسف في الترجيح.",
+   "d": 2,
+   "src": [
+    "https://www.thenationalnews.com/sport/football/2025/12/13/arab-cup-2025-uae-face-morocco-in-semi-finals-after-shoot-out-win-over-algeria"
+   ]
+  },
+  {
+   "c": "national",
+   "q": "زلاتكو داليتش، مدرب منتخبنا، وصل ويا كرواتيا لأي مركز في مونديال 2018؟",
+   "a": [
+    "الوصيف",
+    "البطل",
+    "الثالث",
+    "الرابع"
+   ],
+   "e": "كرواتيا خسرت النهائي قدام فرنسا، وفي 2022 طلعت ثالث.",
+   "d": 1,
+   "src": [
+    "https://gulfnews.com/sport/how-uae-have-struck-gold-with-zlatko-dalic-appointment-1.500639644"
+   ]
+  },
+  {
+   "c": "national",
+   "q": "زلاتكو داليتش وصل ويا كرواتيا لأي مركز في مونديال 2022؟",
+   "a": [
+    "الثالث",
+    "البطل",
+    "الوصيف",
+    "الرابع"
+   ],
+   "e": "المركز الثالث، بعد الوصافة في 2018.",
+   "d": 2,
+   "src": [
+    "https://gulfnews.com/sport/how-uae-have-struck-gold-with-zlatko-dalic-appointment-1.500639644"
+   ]
+  },
+  {
+   "c": "national",
+   "q": "كم مباراة دولية لعبها عدنان الطلياني ويا منتخبنا؟",
+   "a": [
+    "161",
+    "80",
+    "200"
+   ],
+   "e": "161 مباراة و52 هدف.",
+   "d": 3,
+   "src": [
+    "https://rsssf.org/miscellaneous/vae-recintlp.html",
+    "https://www.thenationalnews.com/sport/uaes-top-25-greatest-football-players-ranked-part-3-1.88672"
+   ],
+   "kind": "num",
+   "n": 161,
+   "min": 80,
+   "max": 200,
+   "unit": "مباراة",
+   "tol": 5
+  },
+  {
+   "c": "national",
+   "q": "رتب هاللاعبين حسب عدد مبارياتهم ويا المنتخب، من الأكثر",
+   "a": [
+    "عدنان الطلياني",
+    "إسماعيل مطر",
+    "سبيت خاطر",
+    "علي مبخوت"
+   ],
+   "e": "الطلياني 161، مطر 136، سبيت 120، ومبخوت 115.",
+   "d": 3,
+   "src": [
+    "https://rsssf.org/miscellaneous/vae-recintlp.html"
+   ],
+   "kind": "order"
+  },
+  {
+   "c": "national",
+   "q": "منو ثاني أكثر لاعب خاض مباريات ويا منتخبنا بعد عدنان الطلياني؟",
+   "a": [
+    "إسماعيل مطر",
+    "علي مبخوت",
+    "أحمد خليل",
+    "خالد عيسى"
+   ],
+   "e": "إسماعيل مطر لعب 136 مباراة دولية.",
+   "d": 2,
+   "src": [
+    "https://rsssf.org/miscellaneous/vae-recintlp.html"
+   ]
+  },
+  {
+   "c": "national",
+   "q": "إسماعيل مطر سجل كم هدف في كأس الخليج 2007؟",
+   "a": [
+    "5 أهداف",
+    "3 أهداف",
+    "هدفين",
+    "8 أهداف"
+   ],
+   "e": "سجل 5 وفاز بأفضل لاعب في البطولة.",
+   "d": 2,
+   "src": [
+    "https://www.thenationalnews.com/sport/uaes-top-25-greatest-football-players-ranked-part-3-1.88672"
+   ]
+  },
+  {
+   "c": "national",
+   "q": "منتخب الشباب فاز 1‑0 في دور الـ16 من كأس العالم للشباب 2003. على منو؟",
+   "a": [
+    "أستراليا",
+    "كولومبيا",
+    "سلوفاكيا",
+    "بنما"
+   ],
+   "e": "إسماعيل مطر سجل هدف الفوز.",
+   "d": 3,
+   "src": [
+    "https://gulfnews.com/sport/football/the-uaes-world-youth-cup-path-1.505185"
+   ]
+  },
+  {
+   "c": "national",
+   "q": "منو طلّع منتخبنا للشباب من ربع نهائي كأس العالم للشباب 2003؟",
+   "a": [
+    "كولومبيا",
+    "البرازيل",
+    "الأرجنتين",
+    "إسبانيا"
+   ],
+   "e": "خسر منتخبنا 1‑0 قدام كولومبيا.",
+   "d": 3,
+   "src": [
+    "https://gulfnews.com/sport/football/the-uaes-world-youth-cup-path-1.505185"
+   ]
+  },
+  {
+   "c": "asia",
+   "q": "في ربع نهائي دوري أبطال آسيا 2024، العين طلّع أي نادي بركلات الترجيح؟",
+   "a": [
+    "النصر السعودي",
+    "الهلال",
+    "الاتحاد السعودي",
+    "الأهلي السعودي"
+   ],
+   "e": "مجموع المباراتين 4‑4، والعين فاز بالترجيح 3‑1 في الرياض.",
+   "d": 1,
+   "src": [
+    "https://thenationalnews.com/sport/football/2024/03/11/ronaldo-and-al-nassr-pay-penalty-as-al-ain-secure-shoot-out-victory-in-champions-league"
+   ],
+   "club": "ain"
+  },
+  {
+   "c": "asia",
+   "q": "ذهاب ربع نهائي دوري أبطال آسيا 2024 في العين:",
+   "a": [
+    "1 - 0",
+    "نتيجة ثانية"
+   ],
+   "e": "العين فاز 1‑0 على أرضه، وتأهل بالترجيح في الرياض.",
+   "d": 2,
+   "src": [
+    "https://thenationalnews.com/sport/football/2024/03/11/ronaldo-and-al-nassr-pay-penalty-as-al-ain-secure-shoot-out-victory-in-champions-league"
+   ],
+   "kind": "score",
+   "teams": [
+    "العين",
+    "النصر السعودي"
+   ],
+   "s": [
+    1,
+    0
+   ],
+   "club": "ain"
+  },
+  {
+   "c": "asia",
+   "q": "إياب ربع نهائي آسيا 2024 في الرياض، بعد الوقت الإضافي وقبل الترجيح:",
+   "a": [
+    "4 - 3",
+    "نتيجة ثانية"
+   ],
+   "e": "النصر فاز 4‑3، والعين تأهل بركلات الترجيح.",
+   "d": 3,
+   "src": [
+    "https://thenationalnews.com/sport/football/2024/03/11/ronaldo-and-al-nassr-pay-penalty-as-al-ain-secure-shoot-out-victory-in-champions-league"
+   ],
+   "kind": "score",
+   "teams": [
+    "النصر السعودي",
+    "العين"
+   ],
+   "s": [
+    4,
+    3
+   ],
+   "club": "ain"
+  },
+  {
+   "c": "asia",
+   "q": "العين فاز على النصر السعودي بالترجيح في آسيا 2024 بكم؟",
+   "a": [
+    "3‑1",
+    "5‑4",
+    "4‑2",
+    "4‑3"
+   ],
+   "e": "خالد عيسى صد ركلة بروزوفيتش.",
+   "d": 3,
+   "src": [
+    "https://thenationalnews.com/sport/football/2024/03/11/ronaldo-and-al-nassr-pay-penalty-as-al-ain-secure-shoot-out-victory-in-champions-league"
+   ],
+   "club": "ain"
+  },
+  {
+   "c": "asia",
+   "q": "العين تأهل لنهائي آسيا 2024 على حساب الهلال بأي مجموع؟",
+   "a": [
+    "5‑4",
+    "4‑2",
+    "3‑2",
+    "6‑3"
+   ],
+   "e": "فاز 4‑2 في العين وخسر 1‑2 في الرياض.",
+   "d": 2,
+   "src": [
+    "https://thenationalnews.com/sport/football/2024/04/23/al-hilal-v-al-ain-hernan-crespos-side-through-to-asian-champions-league-final"
+   ],
+   "club": "ain"
+  },
+  {
+   "c": "asia",
+   "q": "الشارقة طلّع أي نادي إماراتي من ربع نهائي دوري أبطال آسيا 2 (2025)؟",
+   "a": [
+    "شباب الأهلي",
+    "الوحدة",
+    "الوصل",
+    "الجزيرة"
+   ],
+   "e": "فاز بالترجيح 5‑4، وعقبها كمل لين اللقب.",
+   "d": 2,
+   "src": [
+    "https://en.aletihad.ae/amp/news/sport/4558878/afc-champions-league-two--penalty-shootout-win-takes-sharjah"
+   ],
+   "club": "sharjah"
+  },
+  {
+   "c": "asia",
+   "q": "أي حارس صد ركلة الترجيح وودّى الشارقة لنصف نهائي آسيا 2 (2025)؟",
+   "a": [
+    "عادل الحوسني",
+    "حمد المقبالي",
+    "خالد عيسى",
+    "ماجد ناصر"
+   ],
+   "e": "الحوسني صد ركلة كاوان سانتوس لاعب شباب الأهلي.",
+   "d": 2,
+   "src": [
+    "https://en.aletihad.ae/amp/news/sport/4558878/afc-champions-league-two--penalty-shootout-win-takes-sharjah"
+   ],
+   "club": "sharjah"
+  },
+  {
+   "c": "asia",
+   "q": "الوصل فاز 4‑2 في آسيا للنخبة في ديسمبر 2026 على أي نادي سعودي؟",
+   "a": [
+    "الاتحاد",
+    "الهلال",
+    "النصر",
+    "الأهلي"
+   ],
+   "e": "خيمينيز سجل هدفين، وطارمي وأدريلسون هدف لكل واحد.",
+   "d": 2,
+   "src": [
+    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-al-wasl-fc-uae-4-2-al-ittihad-club-ksa"
+   ],
+   "club": "wasl"
+  },
+  {
+   "c": "asia",
+   "q": "الوصل فاز 2‑1 في الرياض بآسيا للنخبة 2026-2027 على منو؟",
+   "a": [
+    "النصر السعودي",
+    "الهلال",
+    "الشباب السعودي",
+    "الأهلي السعودي"
+   ],
+   "e": "سيرجينيو وطارمي سجلوا للوصل.",
+   "d": 2,
+   "src": [
+    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md3-al-nassr-club-ksa-x-x-al-wasl-fc-uae-1"
+   ],
+   "club": "wasl"
+  },
+  {
+   "c": "asia",
+   "q": "قرعة دور الـ16 من دوري أبطال آسيا 2 (2026-2027) حطت الجزيرة قدام منو؟",
+   "a": [
+    "الريان القطري",
+    "الحسين الأردني",
+    "التعاون السعودي",
+    "المحرق البحريني"
+   ],
+   "e": "المباراتين في فبراير 2027.",
+   "d": 2,
+   "src": [
+    "https://www.the-afc.com/en/club/afc_champions_league_two.html/news/draw-produces-exciting-knockout-stage-ties"
+   ],
+   "club": "jazira"
+  },
+  {
+   "c": "asia",
+   "q": "قرعة دور الـ16 من دوري أبطال آسيا 2 (2026-2027) حطت الوحدة قدام منو؟",
+   "a": [
+    "الحسين الأردني",
+    "الريان القطري",
+    "المحرق البحريني",
+    "الشارقة"
+   ],
+   "e": "المباراتين في فبراير 2027.",
+   "d": 2,
+   "src": [
+    "https://www.the-afc.com/en/club/afc_champions_league_two.html/news/draw-produces-exciting-knockout-stage-ties"
+   ],
+   "club": "wahda"
+  },
+  {
+   "c": "asia",
+   "q": "ذهاب نهائي دوري أبطال آسيا 2016 في كوريا الجنوبية:",
+   "a": [
+    "2 - 1",
+    "نتيجة ثانية"
+   ],
+   "e": "العين تقدم أول، وجونبوك رد بهدفين.",
+   "d": 2,
+   "src": [
+    "https://www.the-afc.com/en/club/afc_champions_league/news/afc_champions_league_final_-_1st_leg_jeonbuk_2-1_al_ain.html"
+   ],
+   "kind": "score",
+   "teams": [
+    "جونبوك",
+    "العين"
+   ],
+   "s": [
+    2,
+    1
+   ],
+   "club": "ain"
+  },
+  {
+   "c": "asia",
+   "q": "منو سجل هدف غوانزو الوحيد في نهائي آسيا 2015 ضد الأهلي (شباب الأهلي الحين)؟",
+   "a": [
+    "إلكسون",
+    "باولينيو",
+    "ريكاردو غولارت",
+    "غاو لين"
+   ],
+   "e": "الذهاب خلص 0‑0، وإلكسون حسمها في الإياب.",
+   "d": 3,
+   "src": [
+    "https://sport360.com/article/football/45479/al-ahli-go-down-fighting-against-guangzhou-evergrande-afc-champions-league"
+   ],
+   "club": "shabab"
+  },
+  {
+   "c": "season",
+   "q": "في الجولة 10 من موسم 2026-2027، الجزيرة فاز على العين بأي نتيجة؟",
+   "a": [
+    "2‑1",
+    "1‑0",
+    "3‑0",
+    "4‑2"
+   ],
+   "e": "روبن وتاليسكا للجزيرة، وبابا بيلو إيلو للعين.",
+   "d": 2,
+   "src": [
+    "https://sharjah24.ae/en/Articles/2026/12/03/a23"
+   ],
+   "club": "jazira",
+   "period": "2026-2027"
+  },
+  {
+   "c": "season",
+   "q": "في الجولة 12 من موسم 2026-2027، منو سجل هدف الشارقة ضد فريقه السابق العين؟",
+   "a": [
+    "لابا كودجو",
+    "كايو لوكاس",
+    "عثمان كمارا",
+    "فراس بالعربي"
+   ],
+   "e": "لابا سجل، بس العين فاز 2‑1.",
+   "d": 2,
+   "src": [
+    "https://sharjah24.ae/en/Articles/2026/12/24/a14"
+   ],
+   "club": "sharjah",
+   "period": "2026-2027"
+  },
+  {
+   "c": "season",
+   "q": "ديربي حتا ويونايتد في الجولة 12 (ديسمبر 2026) خلص كيف؟",
+   "a": [
+    "حتا فاز 1‑0",
+    "يونايتد فاز 1‑0",
+    "تعادل 1‑1",
+    "تعادل 0‑0"
+   ],
+   "e": "حتا فاز على أرضه 1‑0.",
+   "d": 3,
+   "src": [
+    "https://www.urdupoint.com/arabic/story/2319158.html"
+   ],
+   "club": "hatta",
+   "period": "2026-2027"
+  },
+  {
+   "c": "season",
+   "q": "منو فاز على شباب الأهلي في الجولة 12 من موسم 2026-2027؟",
+   "a": [
+    "الوحدة",
+    "النصر",
+    "الشارقة",
+    "عجمان"
+   ],
+   "e": "الوحدة فاز 2‑1 في دبي ووقف سلسلة انتصاراته.",
+   "d": 2,
+   "src": [
+    "https://gulfnews.com/sport/football/al-wahda-stuns-shabab-al-ahli-ending-their-winning-streak-in-uae-pro-league-1.500796382",
+    "https://www.arnnewscentre.ae/news/sports/al-wahda-defeat-shabab-al-ahli-at-adnoc-pro-league/"
+   ],
+   "club": "wahda",
+   "period": "2026-2027"
+  },
+  {
+   "c": "season",
+   "q": "في الجولة 12 من موسم 2026-2027، النصر فاز 3‑1 على منو؟",
+   "a": [
+    "خورفكان",
+    "الظفرة",
+    "كلباء",
+    "حتا"
+   ],
+   "e": "فاز على أرضه، استاد آل مكتوم.",
+   "d": 3,
+   "src": [
+    "https://www.aletihad.ae/news/الرياضي/4714049/النصر-يستعيد-نغمة-الانتصارات-بثلاثية-خورفكان"
+   ],
+   "club": "nasr",
+   "period": "2026-2027"
+  },
+  {
+   "c": "season",
+   "q": "بعد فوزه في الجولة 12 (25 ديسمبر 2026)، كم نقطة صارت عند الجزيرة المتصدر؟",
+   "a": [
+    "27",
+    "15",
+    "36"
+   ],
+   "e": "27 نقطة بعد الفوز 2‑0 على الظفرة.",
+   "d": 3,
+   "src": [
+    "https://sharjah24.ae/en/Articles/2026/12/25/Melo-powers-Al-Jazira-past-Al-Dhafra-in-ADNOC-Pro-League"
+   ],
+   "kind": "num",
+   "n": 27,
+   "min": 15,
+   "max": 36,
+   "unit": "نقطة",
+   "club": "jazira",
+   "period": "2026-2027",
+   "tol": 1
+  },
+  {
+   "c": "season",
+   "q": "قبل موسم 2026-2027، كم كان الرقم القياسي لأهداف الجولة الأولى؟",
+   "a": [
+    "31 هدف",
+    "25 هدف",
+    "28 هدف",
+    "36 هدف"
+   ],
+   "e": "31 هدف في 2018-2019، وانكسر بـ33 هدف.",
+   "d": 3,
+   "src": [
+    "https://uaeproleague.ae/en/news-and-gallery/record-breaking-opening-round-raises-the-bar-in-adnoc-pro-league",
+    "https://uaeproleague.ae/en/news-and-gallery/31-goals-lead-the-way-highest-scoring-opening-rounds-in-uae-pro-league-history"
+   ],
+   "period": "2026-2027"
+  },
+  {
+   "c": "season",
+   "q": "منو الفريق الوحيد اللي ما دخل مرماه هدف في الجولة الأولى من موسم 2026-2027؟",
+   "a": [
+    "الجزيرة",
+    "العين",
+    "الوصل",
+    "الشارقة"
+   ],
+   "e": "الجزيرة بس طلع بشباك نظيفة، والجولة فيها 33 هدف.",
+   "d": 3,
+   "src": [
+    "https://uaeproleague.ae/en/news-and-gallery/record-breaking-opening-round-raises-the-bar-in-adnoc-pro-league"
+   ],
+   "club": "jazira",
+   "period": "2026-2027"
+  },
+  {
+   "c": "season",
+   "q": "سفيان رحيمي صار أكثر مغربي تسجيلاً في تاريخ الدوري في الجولة الأولى من 2026-2027. وصل كم هدف؟",
+   "a": [
+    "46",
+    "20",
+    "80"
+   ],
+   "e": "وصل 46 وتخطى وليد أزارو اللي عنده 45.",
+   "d": 3,
+   "src": [
+    "https://uaeproleague.ae/en/news-and-gallery/record-breaking-opening-round-raises-the-bar-in-adnoc-pro-league"
+   ],
+   "kind": "num",
+   "n": 46,
+   "min": 20,
+   "max": 80,
+   "unit": "هدف",
+   "club": "ain",
+   "period": "2026-2027",
+   "tol": 2
+  },
+  {
+   "c": "season",
+   "q": "العين كان متأخر بهدفين في أول مباراة له بموسم 2026-2027 وفاز 4‑2. ضد منو؟",
+   "a": [
+    "بني ياس",
+    "عجمان",
+    "كلباء",
+    "حتا"
+   ],
+   "e": "العين رد بأربع أهداف على بني ياس.",
+   "d": 2,
+   "src": [
+    "https://uaeproleague.ae/en/news-and-gallery/record-breaking-opening-round-raises-the-bar-in-adnoc-pro-league"
+   ],
+   "club": "ain",
+   "period": "2026-2027"
+  },
+  {
+   "c": "season",
+   "q": "بعد كم جولة تخطى موسم 2026-2027 حاجز الـ100 هدف؟",
+   "a": [
+    "4",
+    "2",
+    "10"
+   ],
+   "e": "تخطى 100 هدف بعد أربع جولات بس.",
+   "d": 2,
+   "src": [
+    "https://gulfnews.com/sport/historic-matchweek-4-sees-uae-pro-league-reach-100-goal-milestone-1.500667332"
+   ],
+   "kind": "num",
+   "n": 4,
+   "min": 2,
+   "max": 10,
+   "unit": "جولات",
+   "period": "2026-2027"
+  },
+  {
+   "c": "season",
+   "q": "الجولة الأولى من موسم 2026-2027 انسجلت فيها أهداف في الشوط الثاني ضعف الشوط الأول.",
+   "a": [
+    "صح",
+    "غلط"
+   ],
+   "e": "22 هدف في الشوط الثاني و11 في الأول.",
+   "d": 3,
+   "src": [
+    "https://uaeproleague.ae/en/news-and-gallery/record-breaking-opening-round-raises-the-bar-in-adnoc-pro-league"
+   ],
+   "kind": "tf",
+   "period": "2026-2027"
+  },
+  {
+   "c": "stars",
+   "q": "منو أكثر لاعب صنع أهداف في دوري أدنوك موسم 2025-2026 (12 تمريرة حاسمة)؟",
+   "a": [
+    "دوشان تاديتش",
+    "ماتياس بالاسيوس",
+    "فيدريكو كارتابيا",
+    "نيكولاس خيمينيز"
+   ],
+   "e": "تاديتش لاعب الوحدة صنع 12، وبالاسيوس 10.",
+   "d": 2,
+   "src": [
+    "https://www.albayan.ae/sports/uae-stadiums/1305388"
+   ],
+   "club": "wahda"
+  },
+  {
+   "c": "stars",
+   "q": "لابا كودجو كان هداف الدوري 2025-2026 بكم هدف؟",
+   "a": [
+    "25 هدف",
+    "20 هدف",
+    "31 هدف",
+    "17 هدف"
+   ],
+   "e": "25 هدف، وبعده عمر خربين بـ17.",
+   "d": 2,
+   "src": [
+    "https://www.albayan.ae/sports/uae-stadiums/1305388"
+   ],
+   "club": "ain"
+  },
+  {
+   "c": "stars",
+   "q": "منو كان ثاني هدافين دوري أدنوك موسم 2025-2026 بعد لابا كودجو؟",
+   "a": [
+    "عمر خربين",
+    "يوري سيزار",
+    "وليد أزارو",
+    "كريم البركاوي"
+   ],
+   "e": "خربين سجل 17 هدف للوحدة.",
+   "d": 2,
+   "src": [
+    "https://www.albayan.ae/sports/uae-stadiums/1305388"
+   ],
+   "club": "wahda"
+  },
+  {
+   "c": "stars",
+   "q": "منو صاحب أكثر هاتريكات في تاريخ دوري المحترفين (16 لين 2023)؟",
+   "a": [
+    "علي مبخوت",
+    "سيباستيان تاجليابو",
+    "فابيو ليما",
+    "لابا كودجو"
+   ],
+   "e": "مبخوت 16، وتاجليابو 11، وليما 8.",
+   "d": 2,
+   "src": [
+    "https://www.aletihad.ae/news/الرياضي/4423295/-أرقام-قياسية----من-يحطمها-في--دوري-أدنوك"
+   ]
+  },
+  {
+   "c": "stars",
+   "q": "منو الحارس صاحب أكثر مباريات بشباك نظيفة في دوري المحترفين (101 لين صيف 2025)؟",
+   "a": [
+    "علي خصيف",
+    "خالد عيسى",
+    "ماجد ناصر",
+    "عادل الحوسني"
+   ],
+   "e": "حارس الجزيرة علي خصيف، وهو بعد أكثر لاعب خاض مباريات.",
+   "d": 2,
+   "src": [
+    "https://www.uaeproleague.ae/en/news-and-gallery/adnoc-pro-league-558"
+   ],
+   "club": "jazira"
+  },
+  {
+   "c": "stars",
+   "q": "حمدان الكمالي انتقل على سبيل الإعارة سنة 2012 لأي نادي فرنسي؟",
+   "a": [
+    "ليون",
+    "مارسيليا",
+    "موناكو",
+    "ليل"
+   ],
+   "e": "أعاره الوحدة لليون في النص الثاني من موسم 2011-2012.",
+   "d": 2,
+   "src": [
+    "https://www.thenationalnews.com/sport/uaes-top-25-greatest-football-players-ranked-part-2-1.74230"
+   ],
+   "club": "wahda"
+  },
+  {
+   "c": "stars",
+   "q": "سبيت خاطر ترك العين سنة 2008 وراح لأي نادي؟",
+   "a": [
+    "الجزيرة",
+    "الوحدة",
+    "الوصل",
+    "النصر"
+   ],
+   "e": "وفاز وياه بالدوري والكأس سنة 2011.",
+   "d": 3,
+   "src": [
+    "https://www.thenationalnews.com/sport/uaes-top-25-greatest-football-players-ranked-part-2-1.74230"
+   ]
+  },
+  {
+   "c": "stars",
+   "q": "الحارس ماجد ناصر لعب لأي نادي قبل ما ينتقل للأهلي في 2012؟",
+   "a": [
+    "الوصل",
+    "النصر",
+    "العين",
+    "الشارقة"
+   ],
+   "e": "لعب للوصل، وعقبها انتقل للأهلي في 2012.",
+   "d": 2,
+   "src": [
+    "https://www.thenationalnews.com/sport/uaes-top-25-greatest-football-players-ranked-part-2-1.74230"
+   ]
+  },
+  {
+   "c": "stars",
+   "q": "البرازيلي أندرسون باربوسا انضم لأي نادي إماراتي في موسم 2002-2003؟",
+   "a": [
+    "الشارقة",
+    "العين",
+    "الوحدة",
+    "الجزيرة"
+   ],
+   "e": "لعب له خمس مواسم، وكان معار للوصل في 2006-2007.",
+   "d": 3,
+   "src": [
+    "https://www.thenationalnews.com/sport/the-10-greatest-foreign-players-to-grace-uae-football-part-ii-5-1-1.79192"
+   ],
+   "club": "sharjah"
+  },
+  {
+   "c": "stars",
+   "q": "نجم إيران فرهاد مجيدي لعب ست مواسم ويا أي نادي إماراتي؟",
+   "a": [
+    "الوصل",
+    "النصر",
+    "الشارقة",
+    "عجمان"
+   ],
+   "e": "ولعب موسم معار للعين وفاز وياه بآسيا 2003.",
+   "d": 3,
+   "src": [
+    "https://www.thenationalnews.com/sport/the-10-greatest-foreign-players-to-grace-uae-football-part-i-10-6-1.39794"
+   ],
+   "club": "wasl"
+  },
+  {
+   "c": "stars",
+   "q": "السوداني الفاضل سانتو كان نجم أي نادي في السبعينات؟",
+   "a": [
+    "النصر",
+    "الوصل",
+    "الأهلي",
+    "الشارقة"
+   ],
+   "e": "فاز ويا النصر بالدوري موسمين ورا بعض، 1978 و1979.",
+   "d": 3,
+   "src": [
+    "https://www.thenationalnews.com/sport/the-10-greatest-foreign-players-to-grace-uae-football-part-ii-5-1-1.79192"
+   ],
+   "club": "nasr"
+  },
+  {
+   "c": "stars",
+   "q": "كم هدف سجل أسامواه جيان للعين في كل البطولات خلال أربع مواسم؟",
+   "a": [
+    "116",
+    "50",
+    "170"
+   ],
+   "e": "116 هدف في 126 مباراة.",
+   "d": 3,
+   "src": [
+    "https://www.thenationalnews.com/sport/the-10-greatest-foreign-players-to-grace-uae-football-part-ii-5-1-1.79192"
+   ],
+   "kind": "num",
+   "n": 116,
+   "min": 50,
+   "max": 170,
+   "unit": "هدف",
+   "club": "ain",
+   "tol": 5
+  },
+  {
+   "c": "stars",
+   "q": "ريكاردو أوليفيرا جا للجزيرة سنة 2009 من أي نادي إسباني؟",
+   "a": [
+    "ريال بيتيس",
+    "فالنسيا",
+    "إشبيلية",
+    "فياريال"
+   ],
+   "e": "انتقل من بيتيس، وسجل 92 هدف للجزيرة.",
+   "d": 3,
+   "src": [
+    "https://www.thenationalnews.com/sport/the-10-greatest-foreign-players-to-grace-uae-football-part-i-10-6-1.39794"
+   ],
+   "club": "jazira"
+  },
+  {
+   "c": "stars",
+   "q": "كم هدف سجل فابيو ليما في دوري المحترفين لين صيف 2025؟",
+   "a": [
+    "176",
+    "80",
+    "230"
+   ],
+   "e": "176 هدف و63 تمريرة حاسمة في 243 مباراة.",
+   "d": 3,
+   "src": [
+    "https://www.uaeproleague.ae/en/news-and-gallery/adnoc-pro-league-558"
+   ],
+   "kind": "num",
+   "n": 176,
+   "min": 80,
+   "max": 230,
+   "unit": "هدف",
+   "club": "wasl",
+   "tol": 6
+  },
+  {
+   "c": "stars",
+   "q": "منو اللاعب؟",
+   "a": [
+    "جرافيتي",
+    "ريكاردو أوليفيرا",
+    "رودريغو ليما",
+    "إيفرتون ريبيرو"
+   ],
+   "e": "جرافيتي، بطل الدوري ويا الأهلي في 2013-2014.",
+   "d": 3,
+   "src": [
+    "https://www.thenationalnews.com/sport/the-10-greatest-foreign-players-to-grace-uae-football-part-i-10-6-1.39794",
+    "https://uaeproleague.ae/en/news-and-gallery/adnoc-pro-league-560"
+   ],
+   "kind": "guess",
+   "clues": [
+    "لقبه عند الجمهور «الوحش»",
+    "سجل 86 هدف في 112 مباراة",
+    "سجل الهدف رقم 3000 في دوري المحترفين",
+    "برازيلي لعب للأهلي في دبي"
+   ],
+   "club": "shabab"
+  },
+  {
+   "c": "stars",
+   "q": "منو اللاعب؟",
+   "a": [
+    "ريكاردو أوليفيرا",
+    "جرافيتي",
+    "فرناندو بايانو",
+    "فابيو ليما"
+   ],
+   "e": "ريكاردو أوليفيرا، نجم الجزيرة من 2009.",
+   "d": 3,
+   "src": [
+    "https://www.thenationalnews.com/sport/the-10-greatest-foreign-players-to-grace-uae-football-part-i-10-6-1.39794"
+   ],
+   "kind": "guess",
+   "clues": [
+    "سجل هدف أول لقب دوري لفريقه في 2011",
+    "سجل 92 هدف في 119 مباراة",
+    "هداف دوري أبطال آسيا 2012",
+    "برازيلي لعب للجزيرة"
+   ],
+   "club": "jazira"
+  },
+  {
+   "c": "stars",
+   "q": "منو اللاعب؟",
+   "a": [
+    "سبيت خاطر",
+    "هلال سعيد",
+    "سالم جوهر",
+    "علي الوهيبي"
+   ],
+   "e": "سبيت خاطر، نجم وسط العين والجزيرة.",
+   "d": 2,
+   "src": [
+    "https://www.thenationalnews.com/sport/uaes-top-25-greatest-football-players-ranked-part-2-1.74230",
+    "https://rsssf.org/miscellaneous/vae-recintlp.html"
+   ],
+   "kind": "guess",
+   "clues": [
+    "لعب 120 مباراة دولية",
+    "فاز بآسيا 2003 ويا العين",
+    "فاز بالدوري والكأس ويا الجزيرة في 2011",
+    "اسمه الأول سبيت"
+   ]
+  },
+  {
+   "c": "stars",
+   "q": "منو اللاعب؟",
+   "a": [
+    "عدنان الطلياني",
+    "زهير بخيت",
+    "فهد خميس",
+    "خالد إسماعيل"
+   ],
+   "e": "عدنان الطلياني، صاحب أكثر مباريات ويا المنتخب.",
+   "d": 2,
+   "src": [
+    "https://www.thenationalnews.com/sport/uaes-top-25-greatest-football-players-ranked-part-3-1.88672"
+   ],
+   "kind": "guess",
+   "clues": [
+    "سجل 52 هدف دولي",
+    "لعب لنادي الشباب",
+    "ثالث أفضل لاعب في آسيا 1989",
+    "لعب 161 مباراة دولية"
+   ]
+  },
+  {
+   "c": "stars",
+   "q": "منو اللاعب؟",
+   "a": [
+    "خالد إسماعيل",
+    "علي ثاني جمعة",
+    "زهير بخيت",
+    "محسن مصبح"
+   ],
+   "e": "خالد إسماعيل سجل في مرمى ألمانيا الغربية.",
+   "d": 2,
+   "src": [
+    "https://www.thenationalnews.com/sport/uae-s-top-25-greatest-football-players-ranked-part-1-1.636188"
+   ],
+   "kind": "guess",
+   "clues": [
+    "لعب للنصر",
+    "لعب كأس العالم 1990",
+    "اشتغل رجل إطفاء",
+    "سجل أول هدف للإمارات في المونديال"
+   ]
+  },
+  {
+   "c": "clubs",
+   "q": "«فخر أبوظبي» لقب أي نادي؟",
+   "a": [
+    "الجزيرة",
+    "الوحدة",
+    "بني ياس",
+    "العين"
+   ],
+   "e": "الجزيرة لقبه فخر أبوظبي.",
+   "d": 1,
+   "src": [
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+   ],
+   "club": "jazira"
+  },
+  {
+   "c": "clubs",
+   "q": "«أصحاب السعادة» لقب أي نادي؟",
+   "a": [
+    "الوحدة",
+    "النصر",
+    "الجزيرة",
+    "عجمان"
+   ],
+   "e": "الوحدة لقبه أصحاب السعادة، والعنابي بعد.",
+   "d": 2,
+   "src": [
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+   ],
+   "club": "wahda"
+  },
+  {
+   "c": "clubs",
+   "q": "«النحل الأبيض» لقب قديم لأي نادي؟",
+   "a": [
+    "الشارقة",
+    "الجزيرة",
+    "عجمان",
+    "النصر"
+   ],
+   "e": "الشارقة، لكثرة لسعاته وسرعة أدائه.",
+   "d": 2,
+   "src": [
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+   ],
+   "club": "sharjah"
+  },
+  {
+   "c": "clubs",
+   "q": "«الموج الأزرق» لقب أي نادي؟",
+   "a": [
+    "النصر",
+    "الظفرة",
+    "حتا",
+    "بني ياس"
+   ],
+   "e": "النصر، وهو بعد العميد.",
+   "d": 2,
+   "src": [
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+   ],
+   "club": "nasr"
+  },
+  {
+   "c": "clubs",
+   "q": "«الفهود» لقب أي نادي؟",
+   "a": [
+    "الوصل",
+    "كلباء",
+    "يونايتد",
+    "الشارقة"
+   ],
+   "e": "الوصل لقبه الفهود، والإمبراطور بعد.",
+   "d": 1,
+   "src": [
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+   ],
+   "club": "wasl"
+  },
+  {
+   "c": "clubs",
+   "q": "«الجوارح» كان لقب أي نادي قبل الدمج؟",
+   "a": [
+    "الشباب",
+    "الشعب",
+    "دبي",
+    "الأهلي"
+   ],
+   "e": "نادي الشباب في دبي، قبل دمج 2017.",
+   "d": 2,
+   "src": [
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+   ]
+  },
+  {
+   "c": "clubs",
+   "q": "أي نادي كان لقبه القديم «الشياطين الحمر»؟",
+   "a": [
+    "الأهلي (شباب الأهلي الحين)",
+    "الشارقة",
+    "الجزيرة",
+    "الوحدة"
+   ],
+   "e": "وعقبها صار لقبه الفرسان.",
+   "d": 3,
+   "src": [
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+   ],
+   "club": "shabab"
+  },
+  {
+   "c": "clubs",
+   "q": "أي نادي كان لقبه القديم «البنفسج»؟",
+   "a": [
+    "العين",
+    "الوحدة",
+    "بني ياس",
+    "الظفرة"
+   ],
+   "e": "العين، قبل ما ينعرف بالزعيم.",
+   "d": 1,
+   "src": [
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+   ],
+   "club": "ain"
+  },
+  {
+   "c": "clubs",
+   "q": "«العنكبوت» كان لقب أي نادي في بدايته؟",
+   "a": [
+    "الجزيرة",
+    "الوصل",
+    "النصر",
+    "العين"
+   ],
+   "e": "الجزيرة، وعقبها صار فخر أبوظبي.",
+   "d": 2,
+   "src": [
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+   ],
+   "club": "jazira"
+  },
+  {
+   "c": "clubs",
+   "q": "النصر شو كان اسمه قبل سنة 1960؟",
+   "a": [
+    "النادي الأهلي",
+    "الزمالك",
+    "الخليج",
+    "الاتحاد"
+   ],
+   "e": "تغير اسمه للنصر باقتراح من إبراهيم جمعة.",
+   "d": 3,
+   "src": [
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+   ],
+   "club": "nasr"
+  },
+  {
+   "c": "clubs",
+   "q": "وصّل كل نادي بلقبه الثاني",
+   "a": [
+    "شوف التوصيل الصح فوق",
+    "توصيل ثاني"
+   ],
+   "e": "الشارقة النحل الأبيض، الجزيرة فخر أبوظبي، الوصل الفهود، النصر الموج الأزرق.",
+   "d": 2,
+   "src": [
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+   ],
+   "kind": "pairs",
+   "pairs": [
+    [
+     "الشارقة",
+     "النحل الأبيض"
+    ],
+    [
+     "الجزيرة",
+     "فخر أبوظبي"
+    ],
+    [
+     "الوصل",
+     "الفهود"
+    ],
+    [
+     "النصر",
+     "الموج الأزرق"
+    ]
+   ]
+  },
+  {
+   "c": "clubs",
+   "q": "أي استاد انفتح سنة 1980 باسم «ملعب الجزيرة»؟",
+   "a": [
+    "استاد محمد بن زايد",
+    "استاد آل نهيان",
+    "استاد مدينة زايد",
+    "استاد هزاع بن زايد"
+   ],
+   "e": "وتجدد في 2006 و2009.",
+   "d": 2,
+   "src": [
+    "https://www.albayan.ae/uae/golden-jubilee/2021-01-31-1.4079545"
+   ],
+   "club": "jazira"
+  },
+  {
+   "c": "clubs",
+   "q": "أي ملعب في دبي انفتح من جديد سنة 2019 بعد تطوير بأكثر من 200 مليون درهم؟",
+   "a": [
+    "استاد آل مكتوم",
+    "استاد زعبيل",
+    "استاد راشد",
+    "استاد حمدان بن راشد"
+   ],
+   "e": "ملعب النصر، وأول افتتاح له كان سنة 1978.",
+   "d": 2,
+   "src": [
+    "https://www.albayan.ae/uae/golden-jubilee/2021-01-31-1.4079545"
+   ],
+   "club": "nasr"
+  },
+  {
+   "c": "clubs",
+   "q": "أي ملعب إماراتي فاز بجائزة أفضل ملعب في العالم لسنة 2014؟",
+   "a": [
+    "استاد هزاع بن زايد",
+    "استاد محمد بن زايد",
+    "استاد مدينة زايد",
+    "استاد آل نهيان"
+   ],
+   "e": "ملعب العين فاز من بين 31 استاد.",
+   "d": 1,
+   "src": [
+    "https://www.albayan.ae/uae/golden-jubilee/2021-01-31-1.4079545"
+   ],
+   "club": "ain"
+  },
+  {
+   "c": "clubs",
+   "q": "استاد مدينة زايد في أبوظبي انفتح ويا أي بطولة؟",
+   "a": [
+    "كأس الخليج 1982",
+    "كأس آسيا 1996",
+    "كأس العالم للشباب 2003",
+    "كأس الخليج 1994"
+   ],
+   "e": "انفتح ويا كأس الخليج السادسة.",
+   "d": 2,
+   "src": [
+    "https://www.albayan.ae/uae/golden-jubilee/2021-01-31-1.4079545"
+   ]
+  },
+  {
+   "c": "goals",
+   "q": "منو سجل هدف فوز الشارقة في السوبر الإماراتي 2025 ضد شباب الأهلي؟",
+   "a": [
+    "عثمان كمارا",
+    "كايو لوكاس",
+    "لوان بيريرا",
+    "فراس بالعربي"
+   ],
+   "e": "كمارا دخل بديل وسجل هدف اللقب.",
+   "d": 2,
+   "src": [
+    "https://sharjah24.ae/en/Articles/2025/12/27/kmr10"
+   ],
+   "goal": {
+    "m": "كأس السوبر الإماراتي · ديسمبر 2025",
+    "t": [
+     "الشارقة",
+     "شباب الأهلي"
+    ],
+    "s": [
+     3,
+     2
+    ],
+    "at": "هدف الفوز · الدقيقة 78"
+   },
+   "club": "sharjah"
+  },
+  {
+   "c": "goals",
+   "q": "منو سجل هدف فوز الأهلي 4‑3 على الشباب في نهائي كأس رئيس الدولة 2013؟",
+   "a": [
+    "إسماعيل الحمادي",
+    "جرافيتي",
+    "أحمد خليل",
+    "عدنان حسين"
+   ],
+   "e": "الحمادي سدد والكرة لمست مدافع ودخلت.",
+   "d": 3,
+   "src": [
+    "https://gulfnews.com/sport/football/al-ahli-has-the-last-laugh-in-battle-of-dubai-rivals-1.1189802"
+   ],
+   "goal": {
+    "m": "نهائي كأس رئيس الدولة 2013",
+    "t": [
+     "الأهلي",
+     "الشباب"
+    ],
+    "s": [
+     4,
+     3
+    ],
+    "at": "هدف الفوز · آخر عشر دقايق"
+   },
+   "club": "shabab"
+  },
+  {
+   "c": "goals",
+   "q": "منو سجل هدفين لمنتخبنا في الفوز 3‑1 على الكويت بكأس العرب 2025؟",
+   "a": [
+    "يحيى الغساني",
+    "نيكولاس خيمينيز",
+    "كايو لوكاس",
+    "برونو أوليفيرا"
+   ],
+   "e": "الغساني سجل هدفين، وخيمينيز الثالث.",
+   "d": 2,
+   "src": [
+    "https://www.thenationalnews.com/sport/football/2025/12/10/fifa-arab-cup-uae-set-up-algeria-quarter-final-after-finest-display-yet-under-cosmin-olaroiu"
+   ],
+   "goal": {
+    "m": "كأس العرب 2025 · دور المجموعات",
+    "t": [
+     "الإمارات",
+     "الكويت"
+    ],
+    "s": [
+     3,
+     1
+    ],
+    "at": "هدفين في المباراة"
+   }
+  },
+  {
+   "c": "goals",
+   "q": "منو سجل هدف العين ضد الهلال في إياب نصف نهائي آسيا 2024؟",
+   "a": [
+    "إريك",
+    "سفيان رحيمي",
+    "لابا كودجو",
+    "كاكو"
+   ],
+   "e": "إريك سجل بعد تمريرة يحيى نادر، والعين تأهل للنهائي.",
+   "d": 3,
+   "src": [
+    "https://thenationalnews.com/sport/football/2024/04/23/al-hilal-v-al-ain-hernan-crespos-side-through-to-asian-champions-league-final"
+   ],
+   "goal": {
+    "m": "إياب نصف نهائي دوري أبطال آسيا 2024",
+    "t": [
+     "الهلال",
+     "العين"
+    ],
+    "s": [
+     2,
+     1
+    ],
+    "at": "هدف العين · الدقيقة 11"
+   },
+   "club": "ain"
+  },
+  {
+   "c": "goals",
+   "q": "منو سجل هدفين للعين ضد النصر السعودي في إياب ربع نهائي آسيا 2024؟",
+   "a": [
+    "سفيان رحيمي",
+    "لابا كودجو",
+    "كاكو",
+    "بندر الأحبابي"
+   ],
+   "e": "رحيمي سجل هدفين في الشوط الأول.",
+   "d": 2,
+   "src": [
+    "https://thenationalnews.com/sport/football/2024/03/11/ronaldo-and-al-nassr-pay-penalty-as-al-ain-secure-shoot-out-victory-in-champions-league"
+   ],
+   "goal": {
+    "m": "إياب ربع نهائي دوري أبطال آسيا 2024",
+    "t": [
+     "النصر السعودي",
+     "العين"
+    ],
+    "s": [
+     4,
+     3
+    ],
+    "at": "هدفين في الشوط الأول"
+   },
+   "club": "ain"
+  },
+  {
+   "c": "goals",
+   "q": "منو سجل هدف الوصل الثاني في فوزه على النصر السعودي في الرياض (آسيا للنخبة)؟",
+   "a": [
+    "مهدي طارمي",
+    "فابيو ليما",
+    "نيكولاس خيمينيز",
+    "علي صالح"
+   ],
+   "e": "طارمي سجله برأسه من ركنية خيمينيز.",
+   "d": 2,
+   "src": [
+    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md3-al-nassr-club-ksa-x-x-al-wasl-fc-uae-1"
+   ],
+   "goal": {
+    "m": "دوري أبطال آسيا للنخبة 2026-2027",
+    "t": [
+     "الوصل",
+     "النصر السعودي"
+    ],
+    "s": [
+     2,
+     1
+    ],
+    "at": "الهدف الثاني · الدقيقة 66"
+   },
+   "club": "wasl"
+  },
+  {
+   "c": "goals",
+   "q": "منو سجل هدفين للوصل في فوزه 4‑2 على الاتحاد السعودي (ديسمبر 2026)؟",
+   "a": [
+    "نيكولاس خيمينيز",
+    "مهدي طارمي",
+    "فابيو ليما",
+    "سيرجينيو"
+   ],
+   "e": "خيمينيز سجل هدفين في ست دقايق، الثاني ركلة جزاء.",
+   "d": 2,
+   "src": [
+    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-al-wasl-fc-uae-4-2-al-ittihad-club-ksa"
+   ],
+   "goal": {
+    "m": "دوري أبطال آسيا للنخبة 2026-2027",
+    "t": [
+     "الوصل",
+     "الاتحاد السعودي"
+    ],
+    "s": [
+     4,
+     2
+    ],
+    "at": "هدفين: الدقيقة 49 و55"
+   },
+   "club": "wasl"
+  },
+  {
+   "c": "goals",
+   "q": "منو سجل هدف العين في ذهاب نهائي آسيا 2016 ضد جونبوك؟",
+   "a": [
+    "دانيلو أسبريا",
+    "كايو لوكاس",
+    "لي ميونغ جو",
+    "دوغلاس"
+   ],
+   "e": "أسبريا سجل من تمريرة عموري.",
+   "d": 3,
+   "src": [
+    "https://www.the-afc.com/en/club/afc_champions_league/news/afc_champions_league_final_-_1st_leg_jeonbuk_2-1_al_ain.html"
+   ],
+   "goal": {
+    "m": "ذهاب نهائي دوري أبطال آسيا 2016",
+    "t": [
+     "جونبوك",
+     "العين"
+    ],
+    "s": [
+     2,
+     1
+    ],
+    "at": "هدف العين · الدقيقة 63"
+   },
+   "club": "ain"
+  },
+  {
+   "c": "goals",
+   "q": "منو سجل هدفي شباب الأهلي في نهائي كأس رئيس الدولة 2025؟",
+   "a": [
+    "يوري سيزار",
+    "سردار أزمون",
+    "فيدريكو كارتابيا",
+    "غيليرمي بالا"
+   ],
+   "e": "يوري سيزار سجل الهدفين وقلب النتيجة على الشارقة.",
+   "d": 2,
+   "src": [
+    "https://www.gulftoday.ae/sport/2025/05/09/shabab-al-ahli-win-uae-presidents-cup"
+   ],
+   "goal": {
+    "m": "نهائي كأس رئيس الدولة 2025",
+    "t": [
+     "شباب الأهلي",
+     "الشارقة"
+    ],
+    "s": [
+     2,
+     1
+    ],
+    "at": "هدفين: 45+1 و64"
+   },
+   "club": "shabab"
+  },
+  {
+   "c": "goals",
+   "q": "منو سجل أول هدفين للوصل في نهائي كأس رئيس الدولة 2024 ضد النصر؟",
+   "a": [
+    "فابيو ليما",
+    "علي صالح",
+    "هاريس سيفيروفيتش",
+    "نيكولاس خيمينيز"
+   ],
+   "e": "ليما سجل هدفين، وبعده سيفيروفيتش وعلي صالح.",
+   "d": 2,
+   "src": [
+    "https://gulftoday.ae/sport/2024/05/17/al-wasl-thump-al-nasr-to-clinch-third-president-cup-crown"
+   ],
+   "goal": {
+    "m": "نهائي كأس رئيس الدولة 2024",
+    "t": [
+     "الوصل",
+     "النصر"
+    ],
+    "s": [
+     4,
+     0
+    ],
+    "at": "هدفين: 45+6 و54"
+   },
+   "club": "wasl"
+  },
+  {
+   "c": "goals",
+   "q": "منو سجل هدف الجزيرة من ركلة حرة في نهائي كأس رئيس الدولة 2026؟",
+   "a": [
+    "نبيل فقير",
+    "فينيسيوس ميلو",
+    "علي مبخوت",
+    "محمد النني"
+   ],
+   "e": "فقير قدّم الجزيرة، بس العين رد بأربعة.",
+   "d": 2,
+   "src": [
+    "https://gulfnews.com/sport/al-ain-thrash-al-jazira-to-lift-presidents-cup-sealing-domestic-double-1.500550448"
+   ],
+   "goal": {
+    "m": "نهائي كأس رئيس الدولة 2026",
+    "t": [
+     "العين",
+     "الجزيرة"
+    ],
+    "s": [
+     4,
+     1
+    ],
+    "at": "هدف الجزيرة · الدقيقة 11"
+   },
+   "club": "jazira"
+  },
+  {
+   "c": "goals",
+   "q": "منو سجل هدف الجزيرة الثاني في فوزه على العين (الجولة 10، 2026-2027)؟",
+   "a": [
+    "تاليسكا",
+    "فينيسيوس ميلو",
+    "نبيل فقير",
+    "مالكوم"
+   ],
+   "e": "تاليسكا سجل، والجزيرة كمل في الصدارة.",
+   "d": 2,
+   "src": [
+    "https://sharjah24.ae/en/Articles/2026/12/03/a23"
+   ],
+   "goal": {
+    "m": "دوري أدنوك 2026-2027 · الجولة 10",
+    "t": [
+     "الجزيرة",
+     "العين"
+    ],
+    "s": [
+     2,
+     1
+    ],
+    "at": "الهدف الثاني · الدقيقة 28"
+   },
+   "club": "jazira"
+  },
+  {
+   "c": "goals",
+   "q": "منو سجل هدفي الجزيرة ضد الظفرة في الجولة 12 (ديسمبر 2026)؟",
+   "a": [
+    "فينيسيوس ميلو",
+    "تاليسكا",
+    "نبيل فقير",
+    "مالكوم"
+   ],
+   "e": "ميلو سجل الهدفين في الشوط الأول.",
+   "d": 2,
+   "src": [
+    "https://sharjah24.ae/en/Articles/2026/12/25/Melo-powers-Al-Jazira-past-Al-Dhafra-in-ADNOC-Pro-League"
+   ],
+   "goal": {
+    "m": "دوري أدنوك 2026-2027 · الجولة 12",
+    "t": [
+     "الجزيرة",
+     "الظفرة"
+    ],
+    "s": [
+     2,
+     0
+    ],
+    "at": "هدفين: الدقيقة 24 و44"
+   },
+   "club": "jazira"
+  },
+  {
+   "c": "lineups",
+   "kind": "lineup",
+   "q": "منو اللاعب الناقص في تشكيلة منتخبنا في نهائي خليجي 27 ضد السعودية؟",
+   "a": [
+    "عثمان كمارا",
+    "سلطان عادل",
+    "علي مبخوت",
+    "كايو لوكاس"
+   ],
+   "e": "كمارا كان المهاجم الأساسي في النهائي.",
+   "d": 2,
+   "xi": [
+    [
+     "خالد عيسى"
+    ],
+    [
+     "روبن",
+     "بيمنتا",
+     "علاء زهير",
+     "ميلوني"
+    ],
+    [
+     "عصام فايز",
+     "كوليبالي"
+    ],
+    [
+     "بالا",
+     "خيمينيز",
+     "برونو"
+    ],
+    [
+     "؟"
+    ]
+   ],
+   "who": "منتخبنا في نهائي خليجي 27 ضد السعودية",
+   "src": [
+    "https://english.ajel.sa/sports/e27hccckr",
+    "https://www.ysscores.com/en/lineup/31810872/Saudi-Arabia-vs-United-Arab-Emirates"
+   ]
+  },
+  {
+   "c": "lineups",
+   "kind": "lineup",
+   "q": "منو اللاعب الناقص في تشكيلة منتخبنا في نهائي خليجي 27 ضد السعودية؟",
+   "a": [
+    "نيكولاس خيمينيز",
+    "فابيو ليما",
+    "يحيى الغساني",
+    "علي صالح"
+   ],
+   "e": "خيمينيز بدأ أساسي في النهائي.",
+   "d": 2,
+   "xi": [
+    [
+     "خالد عيسى"
+    ],
+    [
+     "روبن",
+     "بيمنتا",
+     "علاء زهير",
+     "ميلوني"
+    ],
+    [
+     "عصام فايز",
+     "كوليبالي"
+    ],
+    [
+     "بالا",
+     "؟",
+     "برونو"
+    ],
+    [
+     "كمارا"
+    ]
+   ],
+   "who": "منتخبنا في نهائي خليجي 27 ضد السعودية",
+   "src": [
+    "https://english.ajel.sa/sports/e27hccckr",
+    "https://www.ysscores.com/en/lineup/31810872/Saudi-Arabia-vs-United-Arab-Emirates"
+   ]
+  },
+  {
+   "c": "lineups",
+   "kind": "lineup",
+   "q": "منو اللاعب الناقص في تشكيلة منتخبنا في نهائي خليجي 27 ضد السعودية؟",
+   "a": [
+    "مامادو كوليبالي",
+    "يحيى نادر",
+    "ماجد راشد",
+    "علي سالمين"
+   ],
+   "e": "كوليبالي لعب في الوسط ويا عصام فايز.",
+   "d": 3,
+   "xi": [
+    [
+     "خالد عيسى"
+    ],
+    [
+     "روبن",
+     "بيمنتا",
+     "علاء زهير",
+     "ميلوني"
+    ],
+    [
+     "عصام فايز",
+     "؟"
+    ],
+    [
+     "بالا",
+     "خيمينيز",
+     "برونو"
+    ],
+    [
+     "كمارا"
+    ]
+   ],
+   "who": "منتخبنا في نهائي خليجي 27 ضد السعودية",
+   "src": [
+    "https://english.ajel.sa/sports/e27hccckr",
+    "https://www.ysscores.com/en/lineup/31810872/Saudi-Arabia-vs-United-Arab-Emirates"
+   ]
+  },
+  {
+   "c": "lineups",
+   "kind": "lineup",
+   "q": "منو اللاعب الناقص في تشكيلة منتخبنا ضد الجزائر في كأس العرب 2025؟",
+   "a": [
+    "حمد المقبالي",
+    "خالد عيسى",
+    "علي خصيف",
+    "عادل الحوسني"
+   ],
+   "e": "المقبالي لعب أساسي وصد ركلة ترجيح.",
+   "d": 2,
+   "xi": [
+    [
+     "؟"
+    ],
+    [
+     "روبن",
+     "إيفكوفيتش",
+     "بيمنتا",
+     "ميلوني"
+    ],
+    [
+     "ماجد راشد",
+     "يحيى نادر"
+    ],
+    [
+     "الغساني",
+     "خيمينيز",
+     "برونو"
+    ],
+    [
+     "كايو"
+    ]
+   ],
+   "who": "منتخبنا ضد الجزائر في كأس العرب 2025",
+   "src": [
+    "https://www.fotmob.com/es/matches/uae-vs-algeria/17mux0",
+    "https://www.thenationalnews.com/sport/football/2025/12/13/arab-cup-2025-uae-face-morocco-in-semi-finals-after-shoot-out-win-over-algeria"
+   ]
+  },
+  {
+   "c": "lineups",
+   "kind": "lineup",
+   "q": "منو اللاعب الناقص في تشكيلة منتخبنا ضد الجزائر في كأس العرب 2025؟",
+   "a": [
+    "يحيى الغساني",
+    "حارب عبدالله",
+    "علي صالح",
+    "فابيو ليما"
+   ],
+   "e": "الغساني بدأ وجت منه كرة هدف التعادل.",
+   "d": 2,
+   "xi": [
+    [
+     "المقبالي"
+    ],
+    [
+     "روبن",
+     "إيفكوفيتش",
+     "بيمنتا",
+     "ميلوني"
+    ],
+    [
+     "ماجد راشد",
+     "يحيى نادر"
+    ],
+    [
+     "؟",
+     "خيمينيز",
+     "برونو"
+    ],
+    [
+     "كايو"
+    ]
+   ],
+   "who": "منتخبنا ضد الجزائر في كأس العرب 2025",
+   "src": [
+    "https://www.fotmob.com/es/matches/uae-vs-algeria/17mux0",
+    "https://www.thenationalnews.com/sport/football/2025/12/13/arab-cup-2025-uae-face-morocco-in-semi-finals-after-shoot-out-win-over-algeria"
+   ]
+  },
+  {
+   "c": "lineups",
+   "kind": "lineup",
+   "q": "منو اللاعب الناقص في تشكيلة منتخبنا ضد الجزائر في كأس العرب 2025؟",
+   "a": [
+    "يحيى نادر",
+    "عصام فايز",
+    "علي سالمين",
+    "عبدالله رمضان"
+   ],
+   "e": "يحيى نادر بدأ وطلع في الشوط الثاني.",
+   "d": 3,
+   "xi": [
+    [
+     "المقبالي"
+    ],
+    [
+     "روبن",
+     "إيفكوفيتش",
+     "بيمنتا",
+     "ميلوني"
+    ],
+    [
+     "ماجد راشد",
+     "؟"
+    ],
+    [
+     "الغساني",
+     "خيمينيز",
+     "برونو"
+    ],
+    [
+     "كايو"
+    ]
+   ],
+   "who": "منتخبنا ضد الجزائر في كأس العرب 2025",
+   "src": [
+    "https://www.fotmob.com/es/matches/uae-vs-algeria/17mux0"
+   ]
+  },
+  {
+   "c": "lineups",
+   "kind": "lineup",
+   "q": "منو اللاعب الناقص في تشكيلة منتخبنا ضد قطر (5‑0، نوفمبر 2024)؟",
+   "a": [
+    "يحيى الغساني",
+    "كايو كانيدو",
+    "علي صالح",
+    "طحنون الزعابي"
+   ],
+   "e": "الغساني سجل هدف، وليما سجل أربعة.",
+   "d": 2,
+   "xi": [
+    [
+     "خالد عيسى"
+    ],
+    [
+     "ميلوني",
+     "كوامي",
+     "خ. الحمادي",
+     "خالد إبراهيم"
+    ],
+    [
+     "ماجد راشد",
+     "يحيى نادر"
+    ],
+    [
+     "حارب",
+     "ليما",
+     "؟"
+    ],
+    [
+     "برونو"
+    ]
+   ],
+   "who": "منتخبنا ضد قطر (5‑0، نوفمبر 2024)",
+   "src": [
+    "https://www.sporteden.com/football/match/484750/united-arab-emirates-vs-qatar/lineups",
+    "https://aws.fbref.com/en/matches/86d8141f/United-Arab-Emirates-Qatar-November-19-2024-WCQ----AFC-M"
+   ]
+  },
+  {
+   "c": "lineups",
+   "kind": "lineup",
+   "q": "منو اللاعب الناقص في تشكيلة منتخبنا ضد قطر (5‑0، نوفمبر 2024)؟",
+   "a": [
+    "برونو أوليفيرا",
+    "سلطان عادل",
+    "علي مبخوت",
+    "كايو لوكاس"
+   ],
+   "e": "برونو بدأ أساسي في الهجوم.",
+   "d": 3,
+   "xi": [
+    [
+     "خالد عيسى"
+    ],
+    [
+     "ميلوني",
+     "كوامي",
+     "خ. الحمادي",
+     "خالد إبراهيم"
+    ],
+    [
+     "ماجد راشد",
+     "يحيى نادر"
+    ],
+    [
+     "حارب",
+     "ليما",
+     "الغساني"
+    ],
+    [
+     "؟"
+    ]
+   ],
+   "who": "منتخبنا ضد قطر (5‑0، نوفمبر 2024)",
+   "src": [
+    "https://www.sporteden.com/football/match/484750/united-arab-emirates-vs-qatar/lineups",
+    "https://aws.fbref.com/en/matches/86d8141f/United-Arab-Emirates-Qatar-November-19-2024-WCQ----AFC-M"
+   ]
+  },
+  {
+   "c": "lineups",
+   "kind": "lineup",
+   "q": "منو اللاعب الناقص في تشكيلة منتخبنا ضد قطر (5‑0، نوفمبر 2024)؟",
+   "a": [
+    "كوامي أوتون",
+    "وليد عباس",
+    "لوكاس بيمنتا",
+    "محمد العطاس"
+   ],
+   "e": "كوامي لعب المباراة كاملة.",
+   "d": 2,
+   "xi": [
+    [
+     "خالد عيسى"
+    ],
+    [
+     "ميلوني",
+     "؟",
+     "خ. الحمادي",
+     "خالد إبراهيم"
+    ],
+    [
+     "ماجد راشد",
+     "يحيى نادر"
+    ],
+    [
+     "حارب",
+     "ليما",
+     "الغساني"
+    ],
+    [
+     "برونو"
+    ]
+   ],
+   "who": "منتخبنا ضد قطر (5‑0، نوفمبر 2024)",
+   "src": [
+    "https://www.sporteden.com/football/match/484750/united-arab-emirates-vs-qatar/lineups",
+    "https://aws.fbref.com/en/matches/86d8141f/United-Arab-Emirates-Qatar-November-19-2024-WCQ----AFC-M"
+   ]
+  },
+  {
+   "c": "career",
+   "q": "منو اللاعب اللي مر بهالأندية؟",
+   "a": [
+    "دوشان تاديتش",
+    "لوكا ميليفوييفيتش",
+    "ميراليم بيانيتش",
+    "ماركوس بيرج"
+   ],
+   "e": "الصربي تاديتش كان أكثر لاعب صنع أهداف في دوري 2025-2026.",
+   "d": 1,
+   "src": [
+    "https://www.fotmob.com/en-GB/players/94267",
+    "https://www.albayan.ae/sports/uae-stadiums/1305388"
+   ],
+   "kind": "career",
+   "career": [
+    {
+     "name": "أياكس",
+     "years": "2018 – 2023"
+    },
+    {
+     "name": "فنربخشة",
+     "years": "2023 – 2025"
+    },
+    {
+     "name": "الوحدة",
+     "years": "2025 – 2026",
+     "club": "wahda"
+    }
+   ]
+  },
+  {
+   "c": "career",
+   "q": "منو اللاعب اللي مر بهالأندية؟",
+   "a": [
+    "جيفرسون فارفان",
+    "ريكاردو أوليفيرا",
+    "جرافيتي",
+    "مبارك بوصوفة"
+   ],
+   "e": "البيروفي فارفان لعب للجزيرة عقب سبع مواسم في شالكه.",
+   "d": 3,
+   "src": [
+    "https://africa.espn.com/football/story/_/id/37426049/jefferson-farfan-completes-move-schalke-al-jazira-in",
+    "https://www.fclm.ru/en/publications/news/14641"
+   ],
+   "kind": "career",
+   "career": [
+    {
+     "name": "شالكه",
+     "years": "2008 – 2015"
+    },
+    {
+     "name": "الجزيرة",
+     "years": "من 2015",
+     "club": "jazira"
+    },
+    {
+     "name": "لوكوموتيف موسكو",
+     "years": "من 2017"
+    }
+   ]
+  },
+  {
+   "c": "career",
+   "q": "منو اللاعب اللي مر بهالأندية؟",
+   "a": [
+    "إيفرتون ريبيرو",
+    "رودريغو ليما",
+    "جرافيتي",
+    "كايو لوكاس"
+   ],
+   "e": "البرازيلي ريبيرو لعب نهائي آسيا 2015 ويا الأهلي.",
+   "d": 2,
+   "src": [
+    "https://www.thenationalnews.com/sport/everton-ribeiro-leaving-al-ahli-for-flamengo-will-provide-good-chance-of-return-to-brazil-squad-1.25321",
+    "https://www.thenationalnews.com/sport/everton-ribeiro-completes-move-from-dubai-club-al-ahli-to-brazilian-side-flamengo-1.35218"
+   ],
+   "kind": "career",
+   "career": [
+    {
+     "name": "كروزيرو",
+     "years": "لين 2015"
+    },
+    {
+     "name": "الأهلي (دبي)",
+     "years": "2015 – 2017",
+     "club": "shabab"
+    },
+    {
+     "name": "فلامنغو",
+     "years": "من 2017"
+    }
+   ]
+  },
+  {
+   "c": "career",
+   "q": "منو اللاعب اللي مر بهالأندية؟",
+   "a": [
+    "عادل تاعرابت",
+    "سفيان رحيمي",
+    "وليد أزارو",
+    "مبارك بوصوفة"
+   ],
+   "e": "المغربي تاعرابت فاز ويا الشارقة بدوري أبطال آسيا 2.",
+   "d": 1,
+   "src": [
+    "https://www.moroccoworldnews.com/2025/01/367931/adel-taarabt-joins-sharjah-fc-in-free-transfer-deal",
+    "https://alnasrclub.com/en/node/3793"
+   ],
+   "kind": "career",
+   "career": [
+    {
+     "name": "بنفيكا",
+     "years": "لين 2022"
+    },
+    {
+     "name": "النصر",
+     "years": "2022 – 2025",
+     "club": "nasr"
+    },
+    {
+     "name": "الشارقة",
+     "years": "من 2025",
+     "club": "sharjah"
+    }
+   ]
+  },
+  {
+   "c": "career",
+   "q": "منو اللاعب اللي مر بهالأندية؟",
+   "a": [
+    "كايو لوكاس",
+    "إيغور كورونادو",
+    "فابيو ليما",
+    "برنارد دوارتي"
+   ],
+   "e": "كايو لعب نهائي مونديال الأندية ويا العين، وعقبها صار نجم الشارقة.",
+   "d": 1,
+   "src": [
+    "https://www.fotmob.com/players/523663/caio-lucas",
+    "https://www.uaeproleague.ae/en/news-and-gallery/adnoc-pro-league-558"
+   ],
+   "kind": "career",
+   "career": [
+    {
+     "name": "العين",
+     "years": "2016 – 2019",
+     "club": "ain"
+    },
+    {
+     "name": "بنفيكا",
+     "years": "2019 – 2020"
+    },
+    {
+     "name": "الشارقة",
+     "years": "من 2020",
+     "club": "sharjah"
+    }
+   ]
+  },
+  {
+   "c": "career",
+   "q": "منو اللاعب اللي مر بهالأندية؟",
+   "a": [
+    "مهدي طارمي",
+    "سردار أزمون",
+    "سعيد عزت اللهي",
+    "مهدي قائدي"
+   ],
+   "e": "الإيراني طارمي وقّع للوصل في أغسطس 2026.",
+   "d": 1,
+   "src": [
+    "https://www.alwaslsc.ae/en-gb/news-details/AlWasl-Signs-Mehdi-Taremi",
+    "https://www.inter.it/en/news/transfer-mehdi-taremi-olympiacos",
+    "https://beinsports.com/en-au/football/serie-a/articles/inter-confirm-taremi-signing-following-porto-departure-2024-07-13"
+   ],
+   "kind": "career",
+   "career": [
+    {
+     "name": "بورتو",
+     "years": "لين 2024"
+    },
+    {
+     "name": "إنتر ميلان",
+     "years": "2024 – 2025"
+    },
+    {
+     "name": "الوصل",
+     "years": "من 2026",
+     "club": "wasl"
+    }
+   ]
+  },
+  {
+   "c": "career",
+   "q": "منو البرازيلي اللي مر بهالأندية؟",
+   "a": [
+    "تاليسكا",
+    "مالكوم",
+    "فينيسيوس ميلو",
+    "سيرجينيو"
+   ],
+   "e": "تاليسكا انتقل للجزيرة من فنربخشة في صيف 2026.",
+   "d": 1,
+   "src": [
+    "https://africasoccer.com/al-jazira-sign-brazilian-forward-anderson-talisca-from-fenerbahce/",
+    "https://saudigazette.com.sa/article/648951/Sports/Al-Nassr-announces-transfer-of-Brazilian-forward-Talisca-to-Fenerbah-ccedile"
+   ],
+   "kind": "career",
+   "career": [
+    {
+     "name": "النصر السعودي",
+     "years": "لين 2025"
+    },
+    {
+     "name": "فنربخشة",
+     "years": "2025 – 2026"
+    },
+    {
+     "name": "الجزيرة",
+     "years": "من 2026",
+     "club": "jazira"
+    }
+   ]
+  },
+  {
+   "c": "career",
+   "q": "منو اللاعب اللي مر بهالأندية؟",
+   "a": [
+    "كريستيان بنتيكي",
+    "هاريس سيفيروفيتش",
+    "جيورجوس جياكوماكيس",
+    "عمر خربين"
+   ],
+   "e": "البلجيكي بنتيكي لعب قبلها لأستون فيلا وليفربول.",
+   "d": 1,
+   "src": [
+    "https://www.thestar.com.my/sport/football/2026/01/02/soccer-benteke-joins-uae-pro-leagues-al-wahda"
+   ],
+   "kind": "career",
+   "career": [
+    {
+     "name": "كريستال بالاس",
+     "years": "لين 2022"
+    },
+    {
+     "name": "دي سي يونايتد",
+     "years": "من 2022"
+    },
+    {
+     "name": "الوحدة",
+     "years": "من 2026",
+     "club": "wahda"
+    }
+   ]
+  },
+  {
+   "c": "career",
+   "q": "منو اللاعب اللي مر بهالأندية؟",
+   "a": [
+    "هاريس سيفيروفيتش",
+    "فابيو ليما",
+    "مهدي قائدي",
+    "مؤنس دبور"
+   ],
+   "e": "السويسري سيفيروفيتش فاز بالدوري والكأس ويا الوصل.",
+   "d": 2,
+   "src": [
+    "https://www.fotmob.com/de/players/170775/haris-seferovic",
+    "https://gulftoday.ae/sport/2024/05/17/al-wasl-thump-al-nasr-to-clinch-third-president-cup-crown"
+   ],
+   "kind": "career",
+   "career": [
+    {
+     "name": "الوصل",
+     "years": "2023 – 2025",
+     "club": "wasl"
+    },
+    {
+     "name": "النصر",
+     "years": "2025",
+     "club": "nasr"
+    },
+    {
+     "name": "يونايتد",
+     "years": "من 2025",
+     "club": "united"
+    }
+   ]
+  },
+  {
+   "c": "career",
+   "q": "منو اللاعب اللي مر بهالأندية؟",
+   "a": [
+    "مبارك بوصوفة",
+    "جيفرسون فارفان",
+    "لاسانا ديارا",
+    "عادل تاعرابت"
+   ],
+   "e": "المغربي بوصوفة لعب ضد ريال مدريد ويا الجزيرة في 2017.",
+   "d": 2,
+   "src": [
+    "https://www.thenationalnews.com/sport/al-jazira-sign-former-anderlecht-star-chelsea-youth-mbark-boussoufa-from-russia-1.166630"
+   ],
+   "kind": "career",
+   "career": [
+    {
+     "name": "أنجي",
+     "years": "2011 – 2013"
+    },
+    {
+     "name": "لوكوموتيف موسكو",
+     "years": "من 2013"
+    },
+    {
+     "name": "الجزيرة",
+     "years": "من 2016",
+     "club": "jazira"
+    }
+   ]
+  },
+  {
+   "c": "career",
+   "q": "منو اللاعب اللي مر بهالأندية؟",
+   "a": [
+    "لاسانا ديارا",
+    "جيفرسون فارفان",
+    "مبارك بوصوفة",
+    "دافيد تريزيغيه"
+   ],
+   "e": "الفرنسي ديارا لعب قبلها لريال مدريد وتشيلسي وأرسنال.",
+   "d": 3,
+   "src": [
+    "https://www.thenationalnews.com/sport/football/psg-sign-former-chelsea-real-madrid-and-al-jazira-veteran-lassana-diarra-1.698120",
+    "https://gulfnews.com/sport/uae-sport/marseilles-diarra-joins-al-jazira-1.2023328"
+   ],
+   "kind": "career",
+   "career": [
+    {
+     "name": "مارسيليا",
+     "years": "لين 2017"
+    },
+    {
+     "name": "الجزيرة",
+     "years": "2017",
+     "club": "jazira"
+    },
+    {
+     "name": "باريس سان جيرمان",
+     "years": "من 2018"
+    }
+   ]
+  },
+  {
+   "c": "career",
+   "q": "منو اللاعب اللي مر بهالأندية؟",
+   "a": [
+    "مارك بريشيانو",
+    "لوكا توني",
+    "فابيو كانافارو",
+    "دافيد تريزيغيه"
+   ],
+   "e": "الأسترالي بريشيانو سجل 10 أهداف في 17 مباراة ويا النصر.",
+   "d": 3,
+   "src": [
+    "https://www.thenationalnews.com/sport/former-al-nasr-midfielder-mark-bresciano-hit-with-fifa-ban-over-transfer-1.658539",
+    "https://www.skysports.com/football/news/11862/7089391/bresciano-makes-uae-switch"
+   ],
+   "kind": "career",
+   "career": [
+    {
+     "name": "لاتسيو",
+     "years": "لين 2011"
+    },
+    {
+     "name": "النصر",
+     "years": "2011 – 2012",
+     "club": "nasr"
+    },
+    {
+     "name": "الغرافة القطري",
+     "years": "من 2012"
+    }
+   ]
+  },
+  {
+   "c": "career",
+   "q": "منو اللاعب اللي مر بهالأندية؟",
+   "a": [
+    "جيورجوس جياكوماكيس",
+    "هاريس سيفيروفيتش",
+    "كريستيان بنتيكي",
+    "ماركوس بيرج"
+   ],
+   "e": "المهاجم اليوناني انضم للعين في صيف 2026.",
+   "d": 2,
+   "src": [
+    "https://global.espn.com/football/story/_/id/37636102/atlanta-united-sign-greece-striker-giorgos-giakoumakis-celtic",
+    "https://www.thenationalnews.com/sport/football/2026/08/13/uae-pro-league-season-preview-al-ain-on-top-sharjah-grab-laba-cosmin-to-jazira-and-pirlo-adds-stardust/",
+    "https://us.soccerway.com/player/giakoumakis-georgios/Ymn1qTve/transfers/"
+   ],
+   "kind": "career",
+   "career": [
+    {
+     "name": "سيلتيك",
+     "years": "2021 – 2023"
+    },
+    {
+     "name": "أتلانتا يونايتد",
+     "years": "2023 – 2024"
+    },
+    {
+     "name": "العين",
+     "years": "من 2026",
+     "club": "ain"
+    }
+   ]
+  },
+  {
+   "c": "ref",
+   "q": "كم تبديل مسموح للفريق في مباراة بأعلى دوري في الدولة؟",
+   "a": [
+    "5 تبديلات",
+    "3 تبديلات",
+    "4 تبديلات",
+    "7 تبديلات"
+   ],
+   "e": "خمس تبديلات في ثلاث فرص، غير بين الشوطين.",
+   "d": 1,
+   "src": [
+    "https://www.theifab.com/laws/latest/the-players/"
+   ]
+  },
+  {
+   "c": "ref",
+   "q": "لاعب تبادل ويا حارس فريقه الأماكن بدون ما يخبرون الحكم. شو القرار؟",
+   "a": [
+    "إنذار للاثنين",
+    "طرد للاثنين",
+    "ركلة جزاء للخصم",
+    "طرد للحارس بس"
+   ],
+   "e": "اللعب يكمل، والإنذار يوم توقف الكرة.",
+   "d": 3,
+   "src": [
+    "https://www.theifab.com/laws/latest/the-players/"
+   ]
+  },
+  {
+   "c": "ref",
+   "q": "ركلة مرمى رجعت بالغلط ودخلت مرمى الفريق اللي لعبها مباشرة. شو القرار؟",
+   "a": [
+    "ركنية للخصم",
+    "هدف للخصم",
+    "تنعاد ركلة المرمى",
+    "ركلة حرة غير مباشرة"
+   ],
+   "e": "من ركلة المرمى ما ينحسب هدف مباشر في مرماك.",
+   "d": 3,
+   "src": [
+    "https://www.theifab.com/laws/latest/the-goal-kick/"
+   ]
+  },
+  {
+   "c": "ref",
+   "q": "حارس لعب ركلة المرمى ودخلت مرمى الخصم بدون ما يلمسها أحد. شو القرار؟",
+   "a": [
+    "هدف صحيح",
+    "ركلة مرمى للخصم",
+    "تنعاد الركلة",
+    "إسقاط للكرة"
+   ],
+   "e": "يصير تسجل مباشرة من ركلة المرمى في مرمى الخصم.",
+   "d": 2,
+   "src": [
+    "https://www.theifab.com/laws/latest/the-goal-kick/"
+   ]
+  },
+  {
+   "c": "ref",
+   "q": "مدافع رجّع الكرة بريله لحارسه متعمد، والحارس مسكها بإيده. شو القرار؟",
+   "a": [
+    "ركلة حرة غير مباشرة للخصم",
+    "ركلة جزاء",
+    "إنذار للحارس",
+    "اللعب يكمل"
+   ],
+   "e": "الحارس ما يقدر يمسك تمريرة زميله المتعمدة بالريل.",
+   "d": 1,
+   "src": [
+    "https://www.theifab.com/laws/latest/fouls-and-misconduct/"
+   ]
+  },
+  {
+   "c": "ref",
+   "q": "حارس مسك بإيده رمية تماس لعبها له زميله مباشرة. شو القرار؟",
+   "a": [
+    "ركلة حرة غير مباشرة للخصم",
+    "اللعب يكمل",
+    "ركلة جزاء",
+    "تنعاد الرمية"
+   ],
+   "e": "رمية التماس من الزميل حكمها مثل التمريرة بالريل.",
+   "d": 2,
+   "src": [
+    "https://www.theifab.com/laws/latest/fouls-and-misconduct/"
+   ]
+  },
+  {
+   "c": "ref",
+   "q": "لاعب فصخ قميصه وهو يحتفل، وعقبها الهدف انلغى. شو يصير للإنذار؟",
+   "a": [
+    "يظل عليه الإنذار",
+    "ينلغي ويا الهدف",
+    "يتحول لطرد",
+    "ما فيه إنذار من الأساس"
+   ],
+   "e": "الإنذار ثابت حتى لو الهدف انلغى.",
+   "d": 2,
+   "src": [
+    "https://www.theifab.com/laws/latest/fouls-and-misconduct/"
+   ]
+  },
+  {
+   "c": "ref",
+   "q": "بس إيد المهاجم متقدمة على آخر مدافع وقت التمريرة. شو القرار؟",
+   "a": [
+    "مب تسلل",
+    "تسلل",
+    "تنعاد التمريرة",
+    "إنذار للمهاجم"
+   ],
+   "e": "الإيد والذراع ما تنحسب في التسلل.",
+   "d": 1,
+   "src": [
+    "https://www.theifab.com/laws/latest/offside/"
+   ]
+  },
+  {
+   "c": "ref",
+   "q": "المهاجم على نفس خط ثاني آخر مدافع وقت التمريرة. شو القرار؟",
+   "a": [
+    "مب تسلل",
+    "تسلل",
+    "القرار للمساعد بس",
+    "إسقاط للكرة"
+   ],
+   "e": "إذا كان على نفس الخط ما فيه تسلل.",
+   "d": 1,
+   "src": [
+    "https://www.theifab.com/laws/latest/offside/"
+   ]
+  },
+  {
+   "c": "ref",
+   "q": "المهاجم كان في نص ملعبه وقت التمريرة، وما جدامه إلا الحارس. شو القرار؟",
+   "a": [
+    "مب تسلل",
+    "تسلل",
+    "ركلة حرة غير مباشرة",
+    "إنذار للمهاجم"
+   ],
+   "e": "ما فيه تسلل وانت في نص ملعبك.",
+   "d": 2,
+   "src": [
+    "https://www.theifab.com/laws/latest/offside/"
+   ]
+  },
+  {
+   "c": "ref",
+   "q": "الكرة ضربت الحكم ودخلت المرمى مباشرة. شو القرار؟",
+   "a": [
+    "ينلغي الهدف، وإسقاط للكرة",
+    "هدف صحيح",
+    "ركلة مرمى",
+    "ركلة حرة غير مباشرة"
+   ],
+   "e": "تنسقط الكرة لحارس الفريق المدافع في منطقته.",
+   "d": 2,
+   "src": [
+    "https://www.theifab.com/laws/latest/the-ball-in-and-out-of-play/"
+   ]
+  },
+  {
+   "c": "ref",
+   "q": "الكرة ضربت راية الركنية وظلت داخل الملعب. شو القرار؟",
+   "a": [
+    "اللعب يكمل",
+    "ركنية",
+    "رمية تماس",
+    "إسقاط للكرة"
+   ],
+   "e": "الراية مثل القائم، والكرة تعتبر في اللعب.",
+   "d": 2,
+   "src": [
+    "https://www.theifab.com/laws/latest/the-ball-in-and-out-of-play/"
+   ]
+  },
+  {
+   "c": "ref",
+   "q": "لاعب لعب ركلة الجزاء بالكعب لقدام ودخلت. شو القرار؟",
+   "a": [
+    "هدف صحيح",
+    "تنعاد الركلة",
+    "ركلة حرة غير مباشرة",
+    "إنذار للاعب"
+   ],
+   "e": "الكعب مسموح إذا تحركت الكرة لقدام.",
+   "d": 3,
+   "src": [
+    "https://www.theifab.com/laws/latest/the-penalty-kick/"
+   ]
+  },
+  {
+   "c": "ref",
+   "q": "لاعب خلّص ركضته، ووقف يخدع الحارس، وعقبها سدد الجزاء ودخلت. شو القرار؟",
+   "a": [
+    "حرة غير مباشرة وإنذار",
+    "هدف صحيح",
+    "تنعاد الركلة",
+    "طرد للاعب"
+   ],
+   "e": "الخداع عقب ما تخلص الركضة ممنوع.",
+   "d": 3,
+   "src": [
+    "https://www.theifab.com/laws/latest/the-penalty-kick/"
+   ]
+  },
+  {
+   "c": "ref",
+   "q": "لاعب بصق على خصمه. شو العقوبة؟",
+   "a": [
+    "طرد",
+    "إنذار",
+    "تنبيه شفهي",
+    "تبديل إجباري"
+   ],
+   "e": "البصق على أي شخص عقوبته الطرد مباشرة.",
+   "d": 1,
+   "src": [
+    "https://www.theifab.com/laws/latest/fouls-and-misconduct/"
+   ]
+  },
+  {
+   "c": "ref",
+   "q": "لاعب دخل غرفة الڤار وقت المباراة. شو العقوبة؟",
+   "a": [
+    "طرد",
+    "إنذار",
+    "غرامة بس",
+    "تنبيه شفهي"
+   ],
+   "e": "دخول غرفة الڤار من مخالفات الطرد.",
+   "d": 2,
+   "src": [
+    "https://www.theifab.com/laws/latest/fouls-and-misconduct/"
+   ]
+  },
+  {
+   "c": "ref",
+   "q": "قبل ركلات الترجيح، فريق عنده 11 لاعب والثاني 10. شو يصير؟",
+   "a": [
+    "الفريق الأكثر يطلّع لاعب",
+    "ما يتغير شي",
+    "الفريق الناقص يدخل بديل",
+    "تنلغي الركلات"
+   ],
+   "e": "لازم العدد يتساوى قبل ما تبدا الركلات.",
+   "d": 2,
+   "src": [
+    "https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/"
+   ]
+  },
+  {
+   "c": "ref",
+   "q": "لاعب ماخذ إنذار في المباراة، وأخذ إنذار ثاني وقت ركلات الترجيح. شو يصير؟",
+   "a": [
+    "ما ينطرد",
+    "ينطرد",
+    "تنلغي ركلته",
+    "يخسر فريقه"
+   ],
+   "e": "إنذارات المباراة ما تنتقل لركلات الترجيح.",
+   "d": 3,
+   "src": [
+    "https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/"
+   ]
+  },
+  {
+   "c": "ref",
+   "q": "كم متر تبعد نقطة الجزاء عن خط المرمى؟",
+   "a": [
+    "11",
+    "5",
+    "20"
+   ],
+   "e": "11 متر من نص المرمى.",
+   "d": 1,
+   "src": [
+    "https://www.theifab.com/laws/latest/the-field-of-play/"
+   ],
+   "kind": "num",
+   "n": 11,
+   "min": 5,
+   "max": 20,
+   "unit": "متر"
+  },
+  {
+   "c": "ref",
+   "q": "كم عرض المرمى القانوني؟",
+   "a": [
+    "7.32 متر",
+    "6.50 متر",
+    "8.00 متر",
+    "9.15 متر"
+   ],
+   "e": "العرض 7.32 متر، والارتفاع 2.44 متر.",
+   "d": 2,
+   "src": [
+    "https://www.theifab.com/laws/latest/the-field-of-play/"
+   ]
+  },
+  {
+   "c": "ref",
+   "q": "كم ارتفاع المرمى القانوني؟",
+   "a": [
+    "2.44 متر",
+    "2.10 متر",
+    "2.75 متر",
+    "3.05 متر"
+   ],
+   "e": "العارضة على ارتفاع 2.44 متر عن الأرض.",
+   "d": 2,
+   "src": [
+    "https://www.theifab.com/laws/latest/the-field-of-play/"
+   ]
+  },
+  {
+   "c": "ref",
+   "q": "كم متر لازم يبعد الخصم عن الكرة في ركلة الجزاء؟",
+   "a": [
+    "9.15 متر",
+    "5.50 متر",
+    "11 متر",
+    "16.5 متر"
+   ],
+   "e": "9.15 متر، ولهالسبب مرسوم القوس عند منطقة الجزاء.",
+   "d": 2,
+   "src": [
+    "https://www.theifab.com/laws/latest/the-penalty-kick/",
+    "https://www.theifab.com/laws/latest/the-field-of-play/"
+   ]
+  },
+  {
+   "c": "ref",
+   "q": "حارس انطرد وقت ركلات الترجيح، ولازم يوقف مكانه لاعب يحق له يسدد.",
+   "a": [
+    "صح",
+    "غلط"
+   ],
+   "e": "ما يدخل بديل من الدكة مكان المطرود.",
+   "d": 2,
+   "src": [
+    "https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/"
+   ],
+   "kind": "tf"
+  },
+  {
+   "c": "riddles",
+   "q": "أنا لون ووردة، وكنت لقب الزعيم قبل ما ينعرف بالزعيم. أي لون أنا؟",
+   "a": [
+    "البنفسجي",
+    "العنابي",
+    "الأصفر",
+    "الأخضر"
+   ],
+   "e": "العين كان لقبه البنفسج.",
+   "d": 1,
+   "src": [
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+   ]
+  },
+  {
+   "c": "riddles",
+   "q": "عندي ثمان ريول وأنسج بيتي بروحي، وكنت لقب الجزيرة في بدايته. منو أنا؟",
+   "a": [
+    "العنكبوت",
+    "النمر",
+    "النسر",
+    "الفهد"
+   ],
+   "e": "الجزيرة كان لقبه العنكبوت، وعقبها فخر أبوظبي.",
+   "d": 1,
+   "src": [
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+   ]
+  },
+  {
+   "c": "riddles",
+   "q": "أسوي العسل وألسع اللي يقرب، ولوني أبيض في لقب نادي. أي نادي؟",
+   "a": [
+    "الشارقة",
+    "الوصل",
+    "كلباء",
+    "عجمان"
+   ],
+   "e": "الشارقة لقبه النحل الأبيض.",
+   "d": 2,
+   "src": [
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+   ]
+  },
+  {
+   "c": "riddles",
+   "q": "أنا موج بس ما أغرق أحد، ولوني أزرق، ونادي عمره من 1945. منو أنا؟",
+   "a": [
+    "النصر",
+    "حتا",
+    "الظفرة",
+    "بني ياس"
+   ],
+   "e": "النصر لقبه الموج الأزرق.",
+   "d": 2,
+   "src": [
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+   ]
+  },
+  {
+   "c": "riddles",
+   "q": "ثلاث خشبات وشبكة، وعرضي 7.32 متر، والمهاجم يحبني. شو أنا؟",
+   "a": [
+    "المرمى",
+    "دكة البدلاء",
+    "غرفة الڤار",
+    "نقطة الجزاء"
+   ],
+   "e": "المرمى عرضه 7.32 وارتفاعه 2.44 متر.",
+   "d": 1,
+   "src": [
+    "https://www.theifab.com/laws/latest/the-field-of-play/"
+   ]
+  },
+  {
+   "c": "riddles",
+   "q": "نقطة صغيرة على العشب، بيني وبين المرمى 11 متر، والكل يخاف مني. شو أنا؟",
+   "a": [
+    "نقطة الجزاء",
+    "نقطة المنتصف",
+    "قوس الركنية",
+    "منطقة الحارس"
+   ],
+   "e": "نقطة الجزاء تبعد 11 متر عن المرمى.",
+   "d": 1,
+   "src": [
+    "https://www.theifab.com/laws/latest/the-field-of-play/"
+   ]
+  },
+  {
+   "c": "riddles",
+   "q": "أركض في الملعب 90 دقيقة، وما أسجل ولا أفوز، وصافرتي توقف اللعب. منو أنا؟",
+   "a": [
+    "الحكم",
+    "الحارس",
+    "المدرب",
+    "جامع الكرات"
+   ],
+   "e": "الحكم هو اللي يبدا المباراة ويوقفها.",
+   "d": 1,
+   "src": [
+    "https://www.theifab.com/laws/latest/the-ball-in-and-out-of-play/"
+   ]
+  },
+  {
+   "c": "riddles",
+   "q": "عندي راية وما عندي صافرة، وأركض على الخط بس. منو أنا؟",
+   "a": [
+    "الحكم المساعد",
+    "حكم الساحة",
+    "الحارس",
+    "المدرب"
+   ],
+   "e": "الحكم المساعد يرفع الراية للتسلل.",
+   "d": 1,
+   "src": [
+    "https://www.theifab.com/laws/latest/offside/"
+   ]
+  },
+  {
+   "c": "riddles",
+   "q": "لقبي «الوحش» وما أخوف، وسجلت الهدف رقم 3000 في دوري المحترفين. منو أنا؟",
+   "a": [
+    "جرافيتي",
+    "أسامواه جيان",
+    "لابا كودجو",
+    "ميركو فوسينيتش"
+   ],
+   "e": "البرازيلي جرافيتي مهاجم الأهلي.",
+   "d": 3,
+   "src": [
+    "https://www.thenationalnews.com/sport/the-10-greatest-foreign-players-to-grace-uae-football-part-i-10-6-1.39794",
+    "https://uaeproleague.ae/en/news-and-gallery/adnoc-pro-league-560"
+   ]
+  },
+  {
+   "c": "riddles",
+   "q": "كنت أطفي الحرايق في الشغل، وأشعلت مرمى ألمانيا الغربية في 1990. منو أنا؟",
+   "a": [
+    "خالد إسماعيل",
+    "علي ثاني جمعة",
+    "زهير بخيت",
+    "عدنان الطلياني"
+   ],
+   "e": "خالد إسماعيل اشتغل رجل إطفاء.",
+   "d": 2,
+   "src": [
+    "https://www.thenationalnews.com/sport/uae-s-top-25-greatest-football-players-ranked-part-1-1.636188"
+   ]
+  },
+  {
+   "c": "riddles",
+   "q": "خسرت نهائي المونديال ويا كرواتيا، وفزت بالدوري ويا العين، والحين وياكم في المنتخب. منو أنا؟",
+   "a": [
+    "زلاتكو داليتش",
+    "كوزمين أولاريو",
+    "باولو بينتو",
+    "هيرنان كريسبو"
+   ],
+   "e": "داليتش كان مدرب كرواتيا في مونديال 2018.",
+   "d": 1,
+   "src": [
+    "https://gulfnews.com/sport/how-uae-have-struck-gold-with-zlatko-dalic-appointment-1.500639644"
+   ]
+  },
+  {
+   "c": "riddles",
+   "q": "لونين في جيب الحكم: وحدة تحذرك ووحدة تطلعك. شو أنا؟",
+   "a": [
+    "البطاقات",
+    "الأعلام",
+    "القمصان",
+    "الكرات"
+   ],
+   "e": "الصفرا إنذار والحمرا طرد.",
+   "d": 1,
+   "src": [
+    "https://www.theifab.com/laws/latest/fouls-and-misconduct/"
+   ]
+  },
+  {
+   "c": "riddles",
+   "q": "اسمي ينتهي بـ«سكا»، وجيت من تركيا عشان أسجل للجزيرة. منو أنا؟",
+   "a": [
+    "تاليسكا",
+    "مالكوم",
+    "نبيل فقير",
+    "فينيسيوس ميلو"
+   ],
+   "e": "تاليسكا جا للجزيرة من فنربخشة.",
+   "d": 1,
+   "src": [
+    "https://africasoccer.com/al-jazira-sign-brazilian-forward-anderson-talisca-from-fenerbahce/",
+    "https://sharjah24.ae/en/Articles/2026/12/03/a23"
+   ]
+  },
+  {
+   "c": "riddles",
+   "q": "أنا لعبة ويا الكرة وما أنلعب إلا بعد التعادل، وفيني خمس ركلات لكل فريق. شو أنا؟",
+   "a": [
+    "ركلات الترجيح",
+    "الوقت الإضافي",
+    "الركنية",
+    "رمية التماس"
+   ],
+   "e": "كل فريق يسدد خمس، وإذا تعادلوا يكملون.",
+   "d": 1,
+   "src": [
+    "https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/"
+   ]
+  },
+  {
+   "c": "words",
+   "q": "لقب الجزيرة: فخر ...",
+   "a": [
+    "أبوظبي",
+    "محاولة ثانية"
+   ],
+   "e": "الجزيرة لقبه فخر أبوظبي.",
+   "d": 1,
+   "src": [
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+   ],
+   "kind": "word"
+  },
+  {
+   "c": "words",
+   "q": "لقب الوصل الثاني",
+   "a": [
+    "الفهود",
+    "محاولة ثانية"
+   ],
+   "e": "الوصل لقبه الإمبراطور، والفهود بعد.",
+   "d": 2,
+   "src": [
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+   ],
+   "kind": "word"
+  },
+  {
+   "c": "words",
+   "q": "لقب نادي الشباب في دبي قبل الدمج",
+   "a": [
+    "الجوارح",
+    "محاولة ثانية"
+   ],
+   "e": "نادي الشباب كان لقبه الجوارح.",
+   "d": 2,
+   "src": [
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+   ],
+   "kind": "word"
+  },
+  {
+   "c": "words",
+   "q": "لقب العين القديم قبل الزعيم",
+   "a": [
+    "البنفسج",
+    "محاولة ثانية"
+   ],
+   "e": "العين كان لقبه البنفسج.",
+   "d": 2,
+   "src": [
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+   ],
+   "kind": "word"
+  },
+  {
+   "c": "words",
+   "q": "مدرب المنتخب من 2026",
+   "a": [
+    "داليتش",
+    "محاولة ثانية"
+   ],
+   "e": "الكرواتي زلاتكو داليتش.",
+   "d": 1,
+   "src": [
+    "https://gulfnews.com/sport/how-uae-have-struck-gold-with-zlatko-dalic-appointment-1.500639644"
+   ],
+   "kind": "word"
+  },
+  {
+   "c": "words",
+   "q": "حارس المنتخب في كأس العرب 2025",
+   "a": [
+    "المقبالي",
+    "محاولة ثانية"
+   ],
+   "e": "حمد المقبالي صد ركلة ترجيح ضد الجزائر.",
+   "d": 2,
+   "src": [
+    "https://www.thenationalnews.com/sport/football/2025/12/13/arab-cup-2025-uae-face-morocco-in-semi-finals-after-shoot-out-win-over-algeria"
+   ],
+   "kind": "word"
+  },
+  {
+   "c": "words",
+   "q": "سجل هدفين للمنتخب ضد الكويت في كأس العرب 2025",
+   "a": [
+    "الغساني",
+    "محاولة ثانية"
+   ],
+   "e": "يحيى الغساني.",
+   "d": 2,
+   "src": [
+    "https://www.thenationalnews.com/sport/football/2025/12/10/fifa-arab-cup-uae-set-up-algeria-quarter-final-after-finest-display-yet-under-cosmin-olaroiu"
+   ],
+   "kind": "word"
+  },
+  {
+   "c": "words",
+   "q": "سجل ترجيحية التأهل ضد اليابان 2015",
+   "a": [
+    "إسماعيل أحمد",
+    "محاولة ثانية"
+   ],
+   "e": "سجلها وفزنا 5‑4.",
+   "d": 3,
+   "src": [
+    "https://www.thenationalnews.com/sport/football/uae-great-sporting-moments-no10-omar-abdulrahman-s-panenka-penalty-helps-uae-shock-japan-at-asian-cup-1.1047328"
+   ],
+   "kind": "word"
+  },
+  {
+   "c": "words",
+   "q": "ياباني سدد في القائم ضدنا في كأس آسيا 2015",
+   "a": [
+    "كاغاوا",
+    "محاولة ثانية"
+   ],
+   "e": "شينجي كاغاوا ضيع آخر ركلة لليابان.",
+   "d": 2,
+   "src": [
+    "https://www.thenationalnews.com/sport/football/uae-great-sporting-moments-no10-omar-abdulrahman-s-panenka-penalty-helps-uae-shock-japan-at-asian-cup-1.1047328"
+   ],
+   "kind": "word"
+  },
+  {
+   "c": "words",
+   "q": "صربي صنع 12 هدف للوحدة في 2025-2026",
+   "a": [
+    "تاديتش",
+    "محاولة ثانية"
+   ],
+   "e": "دوشان تاديتش.",
+   "d": 2,
+   "src": [
+    "https://www.albayan.ae/sports/uae-stadiums/1305388"
+   ],
+   "kind": "word"
+  },
+  {
+   "c": "words",
+   "q": "هداف الوحدة السوري",
+   "a": [
+    "خربين",
+    "محاولة ثانية"
+   ],
+   "e": "عمر خربين سجل 17 هدف في 2025-2026.",
+   "d": 1,
+   "src": [
+    "https://www.albayan.ae/sports/uae-stadiums/1305388"
+   ],
+   "kind": "word"
+  },
+  {
+   "c": "words",
+   "q": "سجل للجزيرة من ركلة حرة في نهائي كأس 2026",
+   "a": [
+    "نبيل فقير",
+    "محاولة ثانية"
+   ],
+   "e": "سجل في الدقيقة 11.",
+   "d": 3,
+   "src": [
+    "https://gulfnews.com/sport/al-ain-thrash-al-jazira-to-lift-presidents-cup-sealing-domestic-double-1.500550448"
+   ],
+   "kind": "word"
+  },
+  {
+   "c": "words",
+   "q": "مهاجم إيراني انضم للوصل في 2026",
+   "a": [
+    "طارمي",
+    "محاولة ثانية"
+   ],
+   "e": "مهدي طارمي.",
+   "d": 1,
+   "src": [
+    "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md3-al-nassr-club-ksa-x-x-al-wasl-fc-uae-1"
+   ],
+   "kind": "word"
+  },
+  {
+   "c": "words",
+   "q": "مدافع سجل للعين ضد الشارقة في ديسمبر 2026",
+   "a": [
+    "رامي ربيعة",
+    "محاولة ثانية"
+   ],
+   "e": "سجل في الدقيقة 9، والعين فاز 2‑1.",
+   "d": 3,
+   "src": [
+    "https://sharjah24.ae/en/Articles/2026/12/24/a14"
+   ],
+   "kind": "word"
+  },
+  {
+   "c": "words",
+   "q": "نجم الوصل صاحب 176 هدف لين صيف 2025",
+   "a": [
+    "فابيو ليما",
+    "محاولة ثانية"
+   ],
+   "e": "فابيو ليما.",
+   "d": 1,
+   "src": [
+    "https://www.uaeproleague.ae/en/news-and-gallery/adnoc-pro-league-558"
+   ],
+   "kind": "word"
+  },
+  {
+   "c": "words",
+   "q": "نادي فرنسي لعب له حمدان الكمالي",
+   "a": [
+    "ليون",
+    "محاولة ثانية"
+   ],
+   "e": "لعب له في 2012 معار من الوحدة.",
+   "d": 2,
+   "src": [
+    "https://www.thenationalnews.com/sport/uaes-top-25-greatest-football-players-ranked-part-2-1.74230"
+   ],
+   "kind": "word"
+  },
+  {
+   "c": "words",
+   "q": "بطل كأس رئيس الدولة 2024",
+   "a": [
+    "الوصل",
+    "محاولة ثانية"
+   ],
+   "e": "فاز 4‑0 على النصر.",
+   "d": 1,
+   "src": [
+    "https://gulftoday.ae/sport/2024/05/17/al-wasl-thump-al-nasr-to-clinch-third-president-cup-crown"
+   ],
+   "kind": "word"
+  },
+  {
+   "c": "words",
+   "q": "نادي سعودي طلّعه العين بالترجيح في آسيا 2024",
+   "a": [
+    "النصر",
+    "محاولة ثانية"
+   ],
+   "e": "العين فاز 3‑1 بالترجيح.",
+   "d": 2,
+   "src": [
+    "https://thenationalnews.com/sport/football/2024/03/11/ronaldo-and-al-nassr-pay-penalty-as-al-ain-secure-shoot-out-victory-in-champions-league"
+   ],
+   "kind": "word"
+  },
+  {
+   "c": "words",
+   "q": "دولة انلعبت فيها كأس آسيا 1992",
+   "a": [
+    "اليابان",
+    "محاولة ثانية"
+   ],
+   "e": "في هيروشيما، ومنتخبنا طلع رابع.",
+   "d": 2,
+   "src": [
+    "https://gulfnews.com/uae/uae-a-force-to-reckon-with-in-gulf-cup-arena-1.375424"
+   ],
+   "kind": "word"
+  },
+  {
+   "c": "words",
+   "q": "أول منتخب لعبنا ضده رسمياً سنة 1972",
+   "a": [
+    "قطر",
+    "محاولة ثانية"
+   ],
+   "e": "منتخبنا فاز 1‑0.",
+   "d": 2,
+   "src": [
+    "https://gulfnews.com/uae/uae-a-force-to-reckon-with-in-gulf-cup-arena-1.375424"
+   ],
+   "kind": "word"
+  },
+  {
+   "c": "crests",
+   "kind": "mascot",
+   "q": "هالنادي تأسس في أي سنة؟",
+   "img": "ain",
+   "a": [
+    "1968",
+    "1945",
+    "1984",
+    "1974"
+   ],
+   "e": "العين تأسس سنة 1968.",
+   "d": 2,
+   "src": [
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+   ]
+  },
+  {
+   "c": "crests",
+   "kind": "mascot",
+   "q": "هالنادي تأسس في أي سنة؟",
+   "img": "wasl",
+   "a": [
+    "1960",
+    "1974",
+    "1945",
+    "1982"
+   ],
+   "e": "الوصل تأسس سنة 1960.",
+   "d": 2,
+   "src": [
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+   ]
+  },
+  {
+   "c": "crests",
+   "kind": "mascot",
+   "q": "هالنادي تأسس في أي سنة؟",
+   "img": "nasr",
+   "a": [
+    "1945",
+    "1960",
+    "1966",
+    "1974"
+   ],
+   "e": "النصر تأسس سنة 1945، أقدم نادي في دوري المحترفين.",
+   "d": 2,
+   "src": [
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+   ]
+  },
+  {
+   "c": "crests",
+   "kind": "mascot",
+   "q": "هالنادي تأسس في أي سنة؟",
+   "img": "sharjah",
+   "a": [
+    "1966",
+    "1974",
+    "1984",
+    "1945"
+   ],
+   "e": "الشارقة تأسس سنة 1966.",
+   "d": 2,
+   "src": [
+    "https://www.emaratalyoum.com/sports/local/2017-05-17-1.996380"
+   ]
+  },
+  {
+   "c": "crests",
+   "kind": "mascot",
+   "q": "هالنادي تأسس في أي سنة؟",
+   "img": "united",
+   "a": [
+    "2022",
+    "2008",
+    "1982",
+    "1996"
+   ],
+   "e": "يونايتد تأسس سنة 2022، أصغر نادي في دوري المحترفين.",
+   "d": 2,
+   "src": [
+    "https://gulfnews.com/sport/promotion-to-pro-league-a-huge-source-of-pride-says-united-fc-president-1.500545760"
+   ]
+  },
+  {
+   "c": "crests",
+   "kind": "mascot",
+   "q": "هالنادي تأسس في أي سنة؟",
+   "img": "dhafra",
+   "a": [
+    "2000",
+    "1974",
+    "1982",
+    "2015"
+   ],
+   "e": "الظفرة تأسس سنة 2000.",
+   "d": 3,
+   "src": [
+    "https://dfsc.ae/en/about-us/"
+   ]
+  },
+  {
+   "c": "crests",
+   "kind": "mascot",
+   "q": "هالنادي تأسس في أي سنة؟",
+   "img": "baniyas",
+   "a": [
+    "1982",
+    "1968",
+    "2000",
+    "1960"
+   ],
+   "e": "بني ياس تأسس سنة 1982.",
+   "d": 3,
+   "src": [
+    "https://www.emaratalyoum.com/sports/local/2012-12-05-1.531290"
+   ]
+  },
+  {
+   "c": "crests",
+   "kind": "mascot",
+   "q": "شو لقب هالنادي؟",
+   "img": "kalba",
+   "a": [
+    "النمور",
+    "الفهود",
+    "النسور",
+    "الفرسان"
+   ],
+   "e": "كلباء لقبه النمور.",
+   "d": 1,
+   "src": [
+    "https://www.alkhaleej.ae/2026-12-13/رياضة/رياضة-الإمارات/كلباء-يهزم-الوحدة-بثنائية-ويكسر-عقدة-الأرض"
+   ]
+  },
+  {
+   "c": "crests",
+   "kind": "mascot",
+   "q": "شو لقب هالنادي؟",
+   "img": "jazira",
+   "a": [
+    "فخر أبوظبي",
+    "العنابي",
+    "الزعيم",
+    "أصحاب السعادة"
+   ],
+   "e": "الجزيرة لقبه فخر أبوظبي.",
+   "d": 1,
+   "src": [
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+   ]
+  },
+  {
+   "c": "crests",
+   "kind": "mascot",
+   "q": "وين يلعب هالنادي على أرضه؟",
+   "img": "ajman",
+   "a": [
+    "استاد راشد بن سعيد",
+    "استاد صقر القاسمي",
+    "استاد حمدان بن راشد",
+    "استاد آل نهيان"
+   ],
+   "e": "عجمان يلعب على استاد راشد بن سعيد.",
+   "d": 2,
+   "src": [
+    "https://uaeproleague.ae/ar/clubs/ajman"
+   ]
+  },
+  {
+   "c": "crests",
+   "kind": "mascot",
+   "q": "وين يلعب هالنادي على أرضه؟",
+   "img": "khorfakkan",
+   "a": [
+    "استاد صقر القاسمي",
+    "استاد راشد بن سعيد",
+    "استاد حمدان بن زايد",
+    "استاد زعبيل"
+   ],
+   "e": "خورفكان يلعب على استاد صقر بن محمد القاسمي.",
+   "d": 2,
+   "src": [
+    "https://uaeproleague.ae/ar/clubs/khorfakkan"
+   ]
+  },
+  {
+   "c": "crests",
+   "kind": "mascot",
+   "q": "وين يلعب هالنادي على أرضه؟",
+   "img": "hatta",
+   "a": [
+    "استاد حمدان بن راشد",
+    "استاد راشد بن سعيد",
+    "استاد حمدان بن زايد",
+    "استاد آل مكتوم"
+   ],
+   "e": "حتا يلعب على استاد حمدان بن راشد آل مكتوم.",
+   "d": 2,
+   "src": [
+    "https://uaeproleague.ae/ar/clubs/hatta"
+   ]
+  },
+  {
+   "c": "crests",
+   "kind": "mascot",
+   "q": "هالنادي من أي إمارة؟",
+   "img": "dhafra",
+   "a": [
+    "أبوظبي",
+    "دبي",
+    "الشارقة",
+    "عجمان"
+   ],
+   "e": "الظفرة من مدينة زايد في إمارة أبوظبي.",
+   "d": 1,
+   "src": [
+    "https://uaeproleague.ae/ar/clubs/al-dhafra"
+   ]
+  },
+  {
+   "c": "crests",
+   "kind": "mascot",
+   "q": "هالنادي من أي إمارة؟",
+   "img": "ain",
+   "a": [
+    "أبوظبي",
+    "دبي",
+    "الشارقة",
+    "الفجيرة"
+   ],
+   "e": "مدينة العين في إمارة أبوظبي.",
+   "d": 1,
+   "src": [
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+   ]
+  },
+  {
+   "c": "crests",
+   "kind": "mascot",
+   "q": "هالنادي من أي إمارة؟",
+   "img": "nasr",
+   "a": [
+    "دبي",
+    "أبوظبي",
+    "الشارقة",
+    "عجمان"
+   ],
+   "e": "النصر من دبي.",
+   "d": 1,
+   "src": [
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
    ]
   }
  ]
