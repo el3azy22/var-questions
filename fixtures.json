@@ -457,7 +457,8 @@
      "home": "wahda",
      "away": "hatta",
      "ko": "2026-12-30T12:55:00Z",
-     "status": "NS"
+     "status": "PST",
+     "postponed": true
     },
     {
      "id": "2611411",
@@ -1079,5 +1080,5 @@
    ]
   }
  ],
- "updated": "2026-12-26T13:01:56Z"
+ "updated": "2026-12-29T03:00:09Z"
 }
