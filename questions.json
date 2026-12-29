@@ -1749,7 +1749,8 @@
    "e": "الوحدة تأسس سنة 1984.",
    "club": "wahda",
    "src": [
-    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+    "https://adsc.ae/clubs-and-federations/al-wahda-sports-cultural-club",
+    "https://www.aletihad.ae/article/28773/2017"
    ]
   },
   {
@@ -17878,6 +17879,1421 @@
    "src": [
     "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
    ]
+  },
+  {
+   "c": "history",
+   "q": "كم نادي شارك في دوري المحترفين من 2008-2009 لين نهاية 2025-2026؟",
+   "a": [
+    "23",
+    "12",
+    "36"
+   ],
+   "e": "23 نادي في 18 موسم.",
+   "d": 3,
+   "src": [
+    "https://www.albayan.ae/sports/uae-stadiums/1545907"
+   ],
+   "kind": "num",
+   "n": 23,
+   "min": 12,
+   "max": 36,
+   "unit": "نادي",
+   "tol": 1
+  },
+  {
+   "c": "history",
+   "q": "كم نادي مختلف فاز بدوري المحترفين من 2008-2009 لين نهاية 2025-2026؟",
+   "a": [
+    "6",
+    "2",
+    "12"
+   ],
+   "e": "6 أندية: شباب الأهلي والوحدة والجزيرة والعين والشارقة والوصل.",
+   "d": 2,
+   "src": [
+    "https://www.albayan.ae/sports/uae-stadiums/1545907"
+   ],
+   "kind": "num",
+   "n": 6,
+   "min": 2,
+   "max": 12,
+   "unit": "أندية"
+  },
+  {
+   "c": "history",
+   "q": "كم فريق كان يلعب في أول موسم من دوري المحترفين 2008-2009؟",
+   "a": [
+    "12 فريق",
+    "14 فريق",
+    "10 فرق",
+    "16 فريق"
+   ],
+   "e": "أول أربع مواسم كانت بـ12 فريق.",
+   "d": 2,
+   "src": [
+    "https://www.albayan.ae/sports/uae-stadiums/1545907"
+   ]
+  },
+  {
+   "c": "history",
+   "q": "موسم 2017-2018 من دوري المحترفين انلعب بكم فريق؟",
+   "a": [
+    "12 فريق",
+    "14 فريق",
+    "10 فرق",
+    "13 فريق"
+   ],
+   "e": "رجع الدوري 12 فريق لموسم واحد عقب الدمج.",
+   "d": 3,
+   "src": [
+    "https://www.albayan.ae/sports/uae-stadiums/1545907"
+   ]
+  },
+  {
+   "c": "history",
+   "q": "أي موسم انسجل فيه أقل عدد أهداف في دوري المحترفين (394 هدف)؟",
+   "a": [
+    "2017-2018",
+    "2010-2011",
+    "2020-2021",
+    "2024-2025"
+   ],
+   "e": "الموسم كان بـ12 فريق بس.",
+   "d": 3,
+   "src": [
+    "https://www.albayan.ae/sports/uae-stadiums/1545907"
+   ]
+  },
+  {
+   "c": "history",
+   "q": "موسم 2019-2020 انلغى بعد أي جولة؟",
+   "a": [
+    "الجولة 19",
+    "الجولة 10",
+    "الجولة 24",
+    "الجولة 15"
+   ],
+   "e": "النتائج انلغت، بس الأهداف المسجلة ظلت محسوبة.",
+   "d": 3,
+   "src": [
+    "https://www.albayan.ae/sports/uae-stadiums/1545907"
+   ]
+  },
+  {
+   "c": "history",
+   "q": "كم هدف تقريباً انسجل في دوري المحترفين من 2008 لين نهاية 2025-2026؟",
+   "a": [
+    "9506",
+    "5000",
+    "14000"
+   ],
+   "e": "9506 أهداف في 2977 مباراة.",
+   "d": 3,
+   "src": [
+    "https://www.albayan.ae/sports/uae-stadiums/1545907"
+   ],
+   "kind": "num",
+   "n": 9506,
+   "min": 5000,
+   "max": 14000,
+   "unit": "هدف",
+   "tol": 300,
+   "step": 100
+  },
+  {
+   "c": "history",
+   "q": "شو صار اسم «دوري اتصالات للمحترفين» من موسم 2013-2014؟",
+   "a": [
+    "دوري الخليج العربي",
+    "دوري أدنوك",
+    "دوري الإمارات الموحد",
+    "دوري النخبة"
+   ],
+   "e": "لجنة المحترفين غيرت الاسم من موسم 2013-2014.",
+   "d": 2,
+   "src": [
+    "https://gulfnews.com/sport/football/etisalat-pro-league-renamed-as-arab-gulf-league-1.1190184"
+   ]
+  },
+  {
+   "c": "history",
+   "q": "رتب أسماء دوري المحترفين من الأقدم للأحدث",
+   "a": [
+    "دوري اتصالات",
+    "دوري الخليج العربي",
+    "دوري أدنوك"
+   ],
+   "e": "اتصالات، وعقبه الخليج العربي من 2013، وعقبه أدنوك من 2021.",
+   "d": 2,
+   "src": [
+    "https://gulfnews.com/sport/football/etisalat-pro-league-renamed-as-arab-gulf-league-1.1190184",
+    "https://www.emaratalyoum.com/sports/local/2021-08-09-1.1522605"
+   ],
+   "kind": "order"
+  },
+  {
+   "c": "history",
+   "q": "الجزيرة سجل كم هدف في موسم 2016-2017 يوم فاز بالدوري؟",
+   "a": [
+    "72 هدف",
+    "58 هدف",
+    "64 هدف",
+    "80 هدف"
+   ],
+   "e": "72 هدف، ثاني أعلى رصيد وقتها بعد العين (74).",
+   "d": 3,
+   "src": [
+    "https://www.aletihad.ae/news/الرياضي/4423295/-أرقام-قياسية----من-يحطمها-في--دوري-أدنوك"
+   ],
+   "club": "jazira"
+  },
+  {
+   "c": "history",
+   "q": "كم فوز حقق الأهلي (شباب الأهلي الحين) يوم فاز بالدوري موسم 2015-2016؟",
+   "a": [
+    "21",
+    "10",
+    "26"
+   ],
+   "e": "21 فوز و66 نقطة.",
+   "d": 3,
+   "src": [
+    "https://www.aletihad.ae/news/الرياضي/4423295/-أرقام-قياسية----من-يحطمها-في--دوري-أدنوك",
+    "https://uaeproleague.ae/en/news-and-gallery/adnoc-pro-league-562"
+   ],
+   "kind": "num",
+   "n": 21,
+   "min": 10,
+   "max": 26,
+   "unit": "فوز",
+   "club": "shabab",
+   "tol": 1
+  },
+  {
+   "c": "history",
+   "q": "رتب هالأبطال حسب نقاطهم، من الأكثر",
+   "a": [
+    "الجزيرة 2016-2017",
+    "الوصل 2023-2024",
+    "العين 2021-2022",
+    "شباب الأهلي 2024-2025"
+   ],
+   "e": "الجزيرة 68، الوصل 67، العين 65، شباب الأهلي 63.",
+   "d": 3,
+   "src": [
+    "https://uaeproleague.ae/en/news-and-gallery/adnoc-pro-league-562",
+    "https://www.uaeproleague.ae/en/news-and-gallery/adnoc-pro-league-540"
+   ],
+   "kind": "order"
+  },
+  {
+   "c": "history",
+   "q": "منو سجل أول هدف في موسم 2024-2025 من دوري أدنوك؟",
+   "a": [
+    "عادل تاعرابت",
+    "لابا كودجو",
+    "عمر خربين",
+    "يوري سيزار"
+   ],
+   "e": "تاعرابت سجله للنصر.",
+   "d": 3,
+   "src": [
+    "https://uaeproleague.ae/en/news-and-gallery/first-goal-of-the-season-the-names-written-into-adnoc-pro-league-history"
+   ],
+   "club": "nasr"
+  },
+  {
+   "c": "history",
+   "q": "منو سجل أول هدف في موسم 2025-2026 من دوري أدنوك؟",
+   "a": [
+    "غيليرمي بالا",
+    "سفيان رحيمي",
+    "نبيل فقير",
+    "كايو لوكاس"
+   ],
+   "e": "بالا سجله لشباب الأهلي.",
+   "d": 3,
+   "src": [
+    "https://uaeproleague.ae/en/news-and-gallery/first-goal-of-the-season-the-names-written-into-adnoc-pro-league-history"
+   ],
+   "club": "shabab"
+  },
+  {
+   "c": "history",
+   "q": "منو سجل أول هدف في موسم 2022-2023 من دوري أدنوك؟",
+   "a": [
+    "إريك",
+    "علي مبخوت",
+    "جواو بيدرو",
+    "باكو ألكاسير"
+   ],
+   "e": "إريك سجله للعين.",
+   "d": 3,
+   "src": [
+    "https://uaeproleague.ae/en/news-and-gallery/first-goal-of-the-season-the-names-written-into-adnoc-pro-league-history"
+   ],
+   "club": "ain"
+  },
+  {
+   "c": "history",
+   "q": "منو سجل أول هدف في موسم 2015-2016 من دوري المحترفين؟",
+   "a": [
+    "إسماعيل الحمادي",
+    "أحمد خليل",
+    "علي مبخوت",
+    "عمر عبدالرحمن «عموري»"
+   ],
+   "e": "الحمادي سجله للأهلي، والأهلي فاز باللقب ذاك الموسم.",
+   "d": 3,
+   "src": [
+    "https://uaeproleague.ae/en/news-and-gallery/first-goal-of-the-season-the-names-written-into-adnoc-pro-league-history"
+   ],
+   "club": "shabab"
+  },
+  {
+   "c": "history",
+   "q": "منو سجل أول هدف في موسم 2019-2020 من دوري المحترفين؟",
+   "a": [
+    "يوسف جابر",
+    "وليد عباس",
+    "لابا كودجو",
+    "سيباستيان تاجليابو"
+   ],
+   "e": "يوسف جابر سجله لشباب الأهلي.",
+   "d": 3,
+   "src": [
+    "https://uaeproleague.ae/en/news-and-gallery/first-goal-of-the-season-the-names-written-into-adnoc-pro-league-history"
+   ],
+   "club": "shabab"
+  },
+  {
+   "c": "history",
+   "q": "منو سجل أول هدف في موسم 2013-2014 من دوري المحترفين؟",
+   "a": [
+    "بندر الأحبابي",
+    "أسامواه جيان",
+    "جرافيتي",
+    "إسماعيل مطر"
+   ],
+   "e": "الأحبابي سجله يوم كان لاعب الظفرة.",
+   "d": 3,
+   "src": [
+    "https://uaeproleague.ae/en/news-and-gallery/first-goal-of-the-season-the-names-written-into-adnoc-pro-league-history"
+   ],
+   "club": "dhafra"
+  },
+  {
+   "c": "history",
+   "q": "أي موسم كانت جولته الأولى الأقل أهداف (15 هدف) بين مواسم 2008 و2025؟",
+   "a": [
+    "2022-2023",
+    "2018-2019",
+    "2015-2016",
+    "2020-2021"
+   ],
+   "e": "15 هدف بس في الجولة الأولى.",
+   "d": 3,
+   "src": [
+    "https://www.uaeproleague.ae/en/news-and-gallery/adnoc-pro-league-555"
+   ]
+  },
+  {
+   "c": "history",
+   "q": "كم ركلة جزاء انحسبت في دوري أدنوك موسم 2025-2026 كله؟",
+   "a": [
+    "74",
+    "30",
+    "130"
+   ],
+   "e": "74 ركلة جزاء، ودخل منها 62.",
+   "d": 3,
+   "src": [
+    "https://www.aletihad.ae/news/الرياضي/4668648/حصاد-دوري-المحترفين----الكرة-الجميلة--تنتصر-في-موسم-الأرقام"
+   ],
+   "kind": "num",
+   "n": 74,
+   "min": 30,
+   "max": 130,
+   "unit": "ركلة",
+   "tol": 6
+  },
+  {
+   "c": "history",
+   "q": "لاعبين من كم جنسية سجلوا في دوري أدنوك موسم 2025-2026؟",
+   "a": [
+    "41",
+    "10",
+    "70"
+   ],
+   "e": "151 لاعب من 41 جنسية سجلوا أهداف.",
+   "d": 3,
+   "src": [
+    "https://www.aletihad.ae/news/الرياضي/4668648/حصاد-دوري-المحترفين----الكرة-الجميلة--تنتصر-في-موسم-الأرقام"
+   ],
+   "kind": "num",
+   "n": 41,
+   "min": 10,
+   "max": 70,
+   "unit": "جنسية",
+   "tol": 4
+  },
+  {
+   "c": "history",
+   "q": "كم مباراة خلصت بالتعادل في دوري أدنوك موسم 2025-2026 من أصل 182؟",
+   "a": [
+    "48",
+    "15",
+    "90"
+   ],
+   "e": "48 تعادل، وعادل رقم موسم 2014-2015.",
+   "d": 3,
+   "src": [
+    "https://www.aletihad.ae/news/الرياضي/4668648/حصاد-دوري-المحترفين----الكرة-الجميلة--تنتصر-في-موسم-الأرقام"
+   ],
+   "kind": "num",
+   "n": 48,
+   "min": 15,
+   "max": 90,
+   "unit": "مباراة",
+   "tol": 4
+  },
+  {
+   "c": "history",
+   "q": "أي فريق سجل أكثر أهداف من الكرات الثابتة في موسم 2025-2026 (25 هدف)؟",
+   "a": [
+    "العين",
+    "شباب الأهلي",
+    "الوحدة",
+    "خورفكان"
+   ],
+   "e": "العين 25، وبعده الوحدة 18.",
+   "d": 3,
+   "src": [
+    "https://www.aletihad.ae/news/الرياضي/4668648/حصاد-دوري-المحترفين----الكرة-الجميلة--تنتصر-في-موسم-الأرقام"
+   ],
+   "club": "ain"
+  },
+  {
+   "c": "history",
+   "q": "أي فريق سجل أكثر أهداف من اللعب المفتوح في موسم 2025-2026 (43 هدف)؟",
+   "a": [
+    "شباب الأهلي",
+    "العين",
+    "الجزيرة",
+    "الوصل"
+   ],
+   "e": "شباب الأهلي 43، وبعده العين 37.",
+   "d": 3,
+   "src": [
+    "https://www.aletihad.ae/news/الرياضي/4668648/حصاد-دوري-المحترفين----الكرة-الجميلة--تنتصر-في-موسم-الأرقام"
+   ],
+   "club": "shabab"
+  },
+  {
+   "c": "history",
+   "q": "منو المدرب الإماراتي اللي فاز بالدوري ويا الشارقة موسم 2018-2019؟",
+   "a": [
+    "عبدالعزيز العنبري",
+    "مهدي علي",
+    "جمعة غريب",
+    "عبدالله مسفر"
+   ],
+   "e": "وكان أول لقب للشارقة في عصر الاحتراف.",
+   "d": 2,
+   "src": [
+    "https://al-ain.com/article/top-5-coaches-emirates-league",
+    "https://gulfnews.com/sport/uae-sport/champions-sharjah-dominate-at-agl-awards-night-1.64028290"
+   ],
+   "club": "sharjah"
+  },
+  {
+   "c": "history",
+   "q": "منو كان مدرب الجزيرة يوم فاز بالدوري موسم 2016-2017؟",
+   "a": [
+    "هينك تين كات",
+    "مارسيل كايزر",
+    "والتر زينغا",
+    "زلاتكو داليتش"
+   ],
+   "e": "الهولندي تين كات فاز بعد بكأس رئيس الدولة 2016.",
+   "d": 2,
+   "src": [
+    "https://al-ain.com/article/top-5-coaches-emirates-league"
+   ],
+   "club": "jazira"
+  },
+  {
+   "c": "history",
+   "q": "منو كان مدرب العين يوم فاز بالدوري موسم 2017-2018؟",
+   "a": [
+    "زوران ماميتش",
+    "زلاتكو داليتش",
+    "كوزمين أولاريو",
+    "هيرنان كريسبو"
+   ],
+   "e": "الكرواتي ماميتش، وفاز بعد بجائزة أفضل مدرب.",
+   "d": 2,
+   "src": [
+    "https://www.thenationalnews.com/sport/football/marcus-berg-the-new-gyan-successful-signings-and-struggling-rivals-how-al-ain-won-the-2018-arabian-gulf-league-title-1.726016",
+    "https://www.thenationalnews.com/sport/football/omar-abdulrahman-extremely-pleased-to-win-player-of-the-year-as-al-ain-dominate-arabian-gulf-league-awards-night-1.729353"
+   ],
+   "club": "ain"
+  },
+  {
+   "c": "history",
+   "q": "منو كان مدرب العين يوم فاز بالدوري موسم 2014-2015؟",
+   "a": [
+    "زلاتكو داليتش",
+    "زوران ماميتش",
+    "كوزمين أولاريو",
+    "برونو ميتسو"
+   ],
+   "e": "داليتش، مدرب المنتخب من 2026.",
+   "d": 2,
+   "src": [
+    "https://al-ain.com/article/top-5-coaches-emirates-league",
+    "https://gulfnews.com/sport/how-uae-have-struck-gold-with-zlatko-dalic-appointment-1.500639644"
+   ],
+   "club": "ain"
+  },
+  {
+   "c": "history",
+   "q": "كم لقب فاز فيه كوزمين أولاريو ويا أندية الإمارات لين صيف 2023؟",
+   "a": [
+    "15",
+    "5",
+    "25"
+   ],
+   "e": "8 ويا شباب الأهلي (الأهلي قبل)، و4 ويا الشارقة، و3 ويا العين.",
+   "d": 3,
+   "src": [
+    "https://www.aletihad.ae/news/الرياضي/4383560/كوزمين-أفضل-مدرب-في-تاريخ-كرة-الإمارات"
+   ],
+   "kind": "num",
+   "n": 15,
+   "min": 5,
+   "max": 25,
+   "unit": "لقب",
+   "tol": 1
+  },
+  {
+   "c": "history",
+   "q": "كم نقطة جمع الشارقة يوم فاز بالدوري موسم 2018-2019؟",
+   "a": [
+    "56",
+    "40",
+    "74"
+   ],
+   "e": "56 نقطة، وقبل شباب الأهلي بثلاث نقاط.",
+   "d": 3,
+   "src": [
+    "https://gulfnews.com/sport/uae-sport/champions-sharjah-dominate-at-agl-awards-night-1.64028290"
+   ],
+   "kind": "num",
+   "n": 56,
+   "min": 40,
+   "max": 74,
+   "unit": "نقطة",
+   "club": "sharjah",
+   "tol": 2
+  },
+  {
+   "c": "history",
+   "q": "منو كان وصيف الشارقة في دوري موسم 2018-2019؟",
+   "a": [
+    "شباب الأهلي",
+    "العين",
+    "الجزيرة",
+    "الوحدة"
+   ],
+   "e": "الشارقة 56 نقطة، وشباب الأهلي 53، والعين 46.",
+   "d": 3,
+   "src": [
+    "https://gulfnews.com/sport/uae-sport/champions-sharjah-dominate-at-agl-awards-night-1.64028290"
+   ]
+  },
+  {
+   "c": "history",
+   "q": "كم هدف سجل العين يوم فاز بالدوري موسم 2017-2018؟",
+   "a": [
+    "65",
+    "35",
+    "90"
+   ],
+   "e": "65 هدف في موسم من 12 فريق، وخسر مباراة وحدة بس.",
+   "d": 3,
+   "src": [
+    "https://www.thenationalnews.com/sport/football/marcus-berg-the-new-gyan-successful-signings-and-struggling-rivals-how-al-ain-won-the-2018-arabian-gulf-league-title-1.726016"
+   ],
+   "kind": "num",
+   "n": 65,
+   "min": 35,
+   "max": 90,
+   "unit": "هدف",
+   "club": "ain",
+   "tol": 3
+  },
+  {
+   "c": "stars",
+   "q": "كم هدف وصل علي مبخوت في الدوري لين أغسطس 2026؟",
+   "a": [
+    "228",
+    "120",
+    "300"
+   ],
+   "e": "228 هدف، والأول بفرق كبير.",
+   "d": 2,
+   "src": [
+    "https://uaeproleague.ae/en/news-and-gallery/mabkhout-reigns-supreme-as-all-time-top-scorer-laba-leads-adnoc-pro-league-era",
+    "https://www.albayan.ae/sports/uae-stadiums/1545907"
+   ],
+   "kind": "num",
+   "n": 228,
+   "min": 120,
+   "max": 300,
+   "unit": "هدف",
+   "tol": 5
+  },
+  {
+   "c": "stars",
+   "q": "منو يتشاركون المركز الثاني في هدافين دوري المحترفين (184 هدف لين أغسطس 2026)؟",
+   "a": [
+    "تاجليابو وفابيو ليما",
+    "لابا كودجو وعمر خربين",
+    "جيان وفوسينيتش",
+    "كايو كانيدو وماخيتي ديوب"
+   ],
+   "e": "الاثنين عندهم 184 هدف ورا مبخوت.",
+   "d": 3,
+   "src": [
+    "https://uaeproleague.ae/en/news-and-gallery/mabkhout-reigns-supreme-as-all-time-top-scorer-laba-leads-adnoc-pro-league-era"
+   ]
+  },
+  {
+   "c": "stars",
+   "q": "رتب هالهدافين حسب أهدافهم في دوري المحترفين لين أغسطس 2026، من الأكثر",
+   "a": [
+    "علي مبخوت",
+    "فابيو ليما",
+    "لابا كودجو",
+    "أسامواه جيان"
+   ],
+   "e": "مبخوت 228، ليما 184، لابا 143، وجيان 101.",
+   "d": 2,
+   "src": [
+    "https://uaeproleague.ae/en/news-and-gallery/mabkhout-reigns-supreme-as-all-time-top-scorer-laba-leads-adnoc-pro-league-era"
+   ],
+   "kind": "order"
+  },
+  {
+   "c": "stars",
+   "q": "كم هدف سجل أسامواه جيان في دوري المحترفين كله؟",
+   "a": [
+    "101",
+    "50",
+    "160"
+   ],
+   "e": "101 هدف، والسابع في قائمة الهدافين.",
+   "d": 3,
+   "src": [
+    "https://uaeproleague.ae/en/news-and-gallery/mabkhout-reigns-supreme-as-all-time-top-scorer-laba-leads-adnoc-pro-league-era"
+   ],
+   "kind": "num",
+   "n": 101,
+   "min": 50,
+   "max": 160,
+   "unit": "هدف",
+   "tol": 5
+  },
+  {
+   "c": "stars",
+   "q": "ماخيتي ديوب سجل 108 أهداف في دوري المحترفين. من أي دولة هو؟",
+   "a": [
+    "السنغال",
+    "غانا",
+    "توغو",
+    "ساحل العاج"
+   ],
+   "e": "السنغالي ديوب خامس الهدافين لين أغسطس 2026.",
+   "d": 3,
+   "src": [
+    "https://uaeproleague.ae/en/news-and-gallery/mabkhout-reigns-supreme-as-all-time-top-scorer-laba-leads-adnoc-pro-league-era"
+   ]
+  },
+  {
+   "c": "stars",
+   "q": "منو صنع أكثر أهداف في آخر خمس مواسم من الدوري لين 2025-2026 (38 تمريرة حاسمة)؟",
+   "a": [
+    "نيكولاس خيمينيز",
+    "فابيو ليما",
+    "فيدريكو كارتابيا",
+    "سفيان رحيمي"
+   ],
+   "e": "خيمينيز 38، وبعده رحيمي وفراس بالعربي 31.",
+   "d": 3,
+   "src": [
+    "https://uaeproleague.ae/en/news-and-gallery/adnoc-pro-league-945"
+   ]
+  },
+  {
+   "c": "stars",
+   "q": "منو سدد أكثر كرات في دوري أدنوك موسم 2025-2026 (88 تسديدة)؟",
+   "a": [
+    "لابا كودجو",
+    "عمر خربين",
+    "وليد أزارو",
+    "مهند علي"
+   ],
+   "e": "لابا 88، وخربين 65.",
+   "d": 3,
+   "src": [
+    "https://uaeproleague.ae/en/news-and-gallery/adnoc-pro-league-939"
+   ],
+   "club": "ain"
+  },
+  {
+   "c": "stars",
+   "q": "منو صاحب أكثر تمريرات ناجحة في دوري أدنوك موسم 2025-2026؟",
+   "a": [
+    "ماتياس بالاسيوس",
+    "لوكا ميليفوييفيتش",
+    "دوشان تاديتش",
+    "نيكولاس خيمينيز"
+   ],
+   "e": "بالاسيوس لاعب العين بـ1236 تمريرة ناجحة.",
+   "d": 3,
+   "src": [
+    "https://uaeproleague.ae/en/news-and-gallery/adnoc-pro-league-939"
+   ],
+   "club": "ain"
+  },
+  {
+   "c": "stars",
+   "q": "منو صاحب أكثر مراوغات ناجحة في دوري أدنوك موسم 2025-2026 (48 مراوغة)؟",
+   "a": [
+    "كيفن أغوديلو",
+    "غيليرمي بالا",
+    "وليد أزارو",
+    "سيرجيو بيريرا"
+   ],
+   "e": "أغوديلو 48، وسيرجيو بيريرا 45.",
+   "d": 3,
+   "src": [
+    "https://uaeproleague.ae/en/news-and-gallery/adnoc-pro-league-939"
+   ]
+  },
+  {
+   "c": "stars",
+   "q": "علي مبخوت سجل أول هدف له في الدوري سنة 2009. على أي ملعب؟",
+   "a": [
+    "استاد حمدان بن زايد",
+    "استاد محمد بن زايد",
+    "استاد آل نهيان",
+    "استاد زعبيل"
+   ],
+   "e": "وعلى نفس الملعب سجل هدفه رقم 176 في 2022.",
+   "d": 3,
+   "src": [
+    "https://www.uaeproleague.ae/en/news-and-gallery/alimabkhothistory"
+   ]
+  },
+  {
+   "c": "stars",
+   "q": "كم مرة فاز علي مبخوت بالدوري ويا الجزيرة؟",
+   "a": [
+    "3",
+    "0",
+    "8"
+   ],
+   "e": "في 2011 و2017 و2021.",
+   "d": 2,
+   "src": [
+    "https://www.uaeproleague.ae/en/news-and-gallery/alimabkhothistory",
+    "https://gulfnews.com/sport/football/al-nasr-signs-uae-pro-leagues-top-scorer-ali-mabkhout-1.1720434666307"
+   ],
+   "kind": "num",
+   "n": 3,
+   "min": 0,
+   "max": 8,
+   "unit": "مرات",
+   "club": "jazira"
+  },
+  {
+   "c": "stars",
+   "q": "علي مبخوت ترك الجزيرة في صيف 2024 وراح لأي نادي؟",
+   "a": [
+    "النصر",
+    "الوصل",
+    "الوحدة",
+    "شباب الأهلي"
+   ],
+   "e": "وقّع سنتين ويا النصر ولبس رقم 7.",
+   "d": 1,
+   "src": [
+    "https://gulfnews.com/sport/football/al-nasr-signs-uae-pro-leagues-top-scorer-ali-mabkhout-1.1720434666307"
+   ],
+   "club": "nasr"
+  },
+  {
+   "c": "stars",
+   "q": "كم موسم لعب علي مبخوت ويا الجزيرة قبل ما ينتقل للنصر؟",
+   "a": [
+    "16",
+    "5",
+    "25"
+   ],
+   "e": "16 موسم و218 هدف في الدوري.",
+   "d": 3,
+   "src": [
+    "https://gulfnews.com/sport/football/al-nasr-signs-uae-pro-leagues-top-scorer-ali-mabkhout-1.1720434666307"
+   ],
+   "kind": "num",
+   "n": 16,
+   "min": 5,
+   "max": 25,
+   "unit": "موسم",
+   "club": "jazira",
+   "tol": 1
+  },
+  {
+   "c": "stars",
+   "q": "منو فاز بالحذاء الذهبي في كأس الخليج 2014 وكأس آسيا 2015؟",
+   "a": [
+    "علي مبخوت",
+    "أحمد خليل",
+    "إسماعيل مطر",
+    "عمر عبدالرحمن «عموري»"
+   ],
+   "e": "مبخوت سجل خمسة في كل بطولة.",
+   "d": 2,
+   "src": [
+    "https://www.thenationalnews.com/sport/uaes-top-25-greatest-football-players-ranked-part-3-1.88672"
+   ]
+  },
+  {
+   "c": "stars",
+   "q": "إسماعيل مطر اعتزل سنة 2024 عقب ما لعب كل مسيرته ويا أي نادي؟",
+   "a": [
+    "الوحدة",
+    "الجزيرة",
+    "العين",
+    "بني ياس"
+   ],
+   "e": "25 سنة في الوحدة، و3 ألقاب دوري.",
+   "d": 1,
+   "src": [
+    "https://www.thenationalnews.com/sport/football/2024/06/05/end-of-an-era-as-former-uae-golden-boy-ismail-matar-retires-after-final-game-for-al-wahda"
+   ],
+   "club": "wahda"
+  },
+  {
+   "c": "stars",
+   "q": "عموري فاز بأفضل لاعب في آسيا في أي سنة؟",
+   "a": [
+    "2016",
+    "2015",
+    "2013",
+    "2018"
+   ],
+   "e": "فاز قدام الصيني وو لي والعراقي حمادي أحمد.",
+   "d": 1,
+   "src": [
+    "https://www.thenationalnews.com/sport/uae/al-ain-and-uae-star-omar-abdulrahman-named-asian-player-of-the-year-at-afc-awards-1.221462"
+   ],
+   "club": "ain"
+  },
+  {
+   "c": "stars",
+   "q": "عموري لعب لأي نادي سعودي في 2018؟",
+   "a": [
+    "الهلال",
+    "النصر",
+    "الاتحاد",
+    "الأهلي"
+   ],
+   "e": "راح إعارة من العين.",
+   "d": 1,
+   "src": [
+    "https://www.gulftoday.ae/Sport/2021/02/11/UAE-star-Omar-Abdulrahman-moves-to-Shabab-Al-Ahli-on-six-month-deal"
+   ]
+  },
+  {
+   "c": "stars",
+   "q": "رتب أندية عموري من الأقدم للأحدث",
+   "a": [
+    "العين",
+    "الهلال السعودي",
+    "الجزيرة",
+    "شباب الأهلي"
+   ],
+   "e": "العين من 2008، الهلال 2018، الجزيرة 2019، وشباب الأهلي 2021.",
+   "d": 2,
+   "src": [
+    "https://www.gulftoday.ae/Sport/2021/02/11/UAE-star-Omar-Abdulrahman-moves-to-Shabab-Al-Ahli-on-six-month-deal"
+   ],
+   "kind": "order"
+  },
+  {
+   "c": "stars",
+   "q": "كم مرة فاز عموري بجائزة أفضل لاعب إماراتي في الدوري لين 2017-2018؟",
+   "a": [
+    "3",
+    "0",
+    "8"
+   ],
+   "e": "جائزة 2017-2018 كانت الثالثة له.",
+   "d": 3,
+   "src": [
+    "https://www.thenationalnews.com/sport/football/omar-abdulrahman-extremely-pleased-to-win-player-of-the-year-as-al-ain-dominate-arabian-gulf-league-awards-night-1.729353"
+   ],
+   "kind": "num",
+   "n": 3,
+   "min": 0,
+   "max": 8,
+   "unit": "مرات",
+   "club": "ain"
+  },
+  {
+   "c": "stars",
+   "q": "منو فاز بأفضل لاعب إماراتي في الدوري موسم 2018-2019؟",
+   "a": [
+    "خلفان مبارك",
+    "علي مبخوت",
+    "إسماعيل مطر",
+    "علي صالح"
+   ],
+   "e": "خلفان مبارك، نجم وسط الجزيرة.",
+   "d": 3,
+   "src": [
+    "https://gulfnews.com/sport/uae-sport/champions-sharjah-dominate-at-agl-awards-night-1.64028290"
+   ],
+   "club": "jazira"
+  },
+  {
+   "c": "stars",
+   "q": "منو فاز بأفضل لاعب أجنبي في الدوري موسم 2018-2019؟",
+   "a": [
+    "إيغور كورونادو",
+    "سيباستيان تاجليابو",
+    "ماركوس بيرج",
+    "فابيو ليما"
+   ],
+   "e": "كورونادو قاد الشارقة للقب.",
+   "d": 2,
+   "src": [
+    "https://gulfnews.com/sport/uae-sport/champions-sharjah-dominate-at-agl-awards-night-1.64028290"
+   ],
+   "club": "sharjah"
+  },
+  {
+   "c": "stars",
+   "q": "منو فاز بأفضل لاعب أجنبي في الدوري موسم 2017-2018؟",
+   "a": [
+    "سيباستيان تاجليابو",
+    "ماركوس بيرج",
+    "حسين الشحات",
+    "فابيو ليما"
+   ],
+   "e": "تاجليابو فاز بها للمرة الثانية.",
+   "d": 3,
+   "src": [
+    "https://www.thenationalnews.com/sport/football/omar-abdulrahman-extremely-pleased-to-win-player-of-the-year-as-al-ain-dominate-arabian-gulf-league-awards-night-1.729353"
+   ],
+   "club": "wahda"
+  },
+  {
+   "c": "stars",
+   "q": "منو فاز بأفضل لاعب إماراتي في الدوري موسم 2020-2021؟",
+   "a": [
+    "علي مبخوت",
+    "إسماعيل مطر",
+    "علي صالح",
+    "علي خصيف"
+   ],
+   "e": "مبخوت فاز بعد بالحذاء الذهبي بـ25 هدف.",
+   "d": 2,
+   "src": [
+    "https://al-ain.com/article/uae-football-prizes-ali-mabkhout-golden-ball"
+   ],
+   "club": "jazira"
+  },
+  {
+   "c": "stars",
+   "q": "منو فاز بأفضل لاعب أجنبي في الدوري موسم 2020-2021؟",
+   "a": [
+    "جواو بيدرو",
+    "لابا كودجو",
+    "فابيو ليما",
+    "سيباستيان تاجليابو"
+   ],
+   "e": "جواو بيدرو، نجم الوحدة.",
+   "d": 3,
+   "src": [
+    "https://al-ain.com/article/uae-football-prizes-ali-mabkhout-golden-ball"
+   ],
+   "club": "wahda"
+  },
+  {
+   "c": "stars",
+   "q": "منو فاز بجائزة أجمل هدف في الدوري موسم 2020-2021؟",
+   "a": [
+    "إسماعيل مطر",
+    "علي مبخوت",
+    "جواو بيدرو",
+    "علي صالح"
+   ],
+   "e": "وفاز بعد بأفضل لاعب باختيار الجمهور.",
+   "d": 3,
+   "src": [
+    "https://al-ain.com/article/uae-football-prizes-ali-mabkhout-golden-ball"
+   ],
+   "club": "wahda"
+  },
+  {
+   "c": "stars",
+   "q": "منو فاز بجائزة أجمل هدف في الدوري موسم 2024-2025؟",
+   "a": [
+    "نبيل فقير",
+    "سردار أزمون",
+    "كايو لوكاس",
+    "لابا كودجو"
+   ],
+   "e": "نبيل فقير، لاعب الجزيرة.",
+   "d": 3,
+   "src": [
+    "https://www.emaratalyoum.com/sports/local/2025-08-10-1.1964667"
+   ],
+   "club": "jazira"
+  },
+  {
+   "c": "stars",
+   "q": "منو فاز بأفضل لاعب باختيار الجمهور موسم 2024-2025؟",
+   "a": [
+    "محمد النني",
+    "نبيل فقير",
+    "سردار أزمون",
+    "سفيان رحيمي"
+   ],
+   "e": "المصري النني، لاعب الجزيرة.",
+   "d": 3,
+   "src": [
+    "https://www.emaratalyoum.com/sports/local/2025-08-10-1.1964667"
+   ],
+   "club": "jazira"
+  },
+  {
+   "c": "stars",
+   "q": "منو فاز بأفضل لاعب تحت 23 سنة في الدوري موسم 2024-2025؟",
+   "a": [
+    "غيليرمي بالا",
+    "ماتيوس ليما",
+    "سلطان عادل",
+    "حارب عبدالله"
+   ],
+   "e": "بالا، لاعب شباب الأهلي.",
+   "d": 3,
+   "src": [
+    "https://www.emaratalyoum.com/sports/local/2025-08-10-1.1964667"
+   ],
+   "club": "shabab"
+  },
+  {
+   "c": "stars",
+   "q": "ميركو فوسينيتش جا للجزيرة سنة 2014 من أي نادي؟",
+   "a": [
+    "يوفنتوس",
+    "روما",
+    "ميلان",
+    "نابولي"
+   ],
+   "e": "وصار هداف الدوري من أول موسم بـ25 هدف.",
+   "d": 2,
+   "src": [
+    "https://www.juventus.com/en/news/articles/vucinic-joins-al-jazira",
+    "https://uaeproleague.ae/en/news-and-gallery/golden-boot-legends-the-strikers-who-defined-the-adnoc-pro-league"
+   ],
+   "club": "jazira"
+  },
+  {
+   "c": "stars",
+   "q": "ماركوس بيرج جا للعين سنة 2017 من أي نادي؟",
+   "a": [
+    "باناثينايكوس",
+    "هامبورغ",
+    "أولمبياكوس",
+    "سيلتيك"
+   ],
+   "e": "وصار هداف الدوري بـ25 هدف في أول موسم.",
+   "d": 2,
+   "src": [
+    "https://www.thenationalnews.com/sport/football/sweden-striker-marcus-berg-completes-move-from-panathinaikos-to-al-ain-1.1305",
+    "https://uaeproleague.ae/en/news-and-gallery/golden-boot-legends-the-strikers-who-defined-the-adnoc-pro-league"
+   ],
+   "club": "ain"
+  },
+  {
+   "c": "stars",
+   "q": "ميراليم بيانيتش جا في 2022 لأي نادي إماراتي؟",
+   "a": [
+    "الشارقة",
+    "العين",
+    "الوصل",
+    "الجزيرة"
+   ],
+   "e": "لعب قبلها لروما ويوفنتوس وبرشلونة.",
+   "d": 1,
+   "src": [
+    "https://www.thenationalnews.com/sport/football/2022/09/09/miralem-pjanics-arrival-a-major-coup-for-sharjah-and-proof-of-uae-footballs-pull/"
+   ],
+   "club": "sharjah"
+  },
+  {
+   "c": "stars",
+   "q": "باكو ألكاسير، مهاجم برشلونة ودورتموند السابق، لعب لأي نادي إماراتي؟",
+   "a": [
+    "الشارقة",
+    "النصر",
+    "الوحدة",
+    "شباب الأهلي"
+   ],
+   "e": "جا للشارقة من فياريال.",
+   "d": 2,
+   "src": [
+    "https://www.thenationalnews.com/sport/football/2022/09/09/miralem-pjanics-arrival-a-major-coup-for-sharjah-and-proof-of-uae-footballs-pull/"
+   ],
+   "club": "sharjah"
+  },
+  {
+   "c": "stars",
+   "q": "حسين الشحات جا للعين من أي نادي مصري؟",
+   "a": [
+    "مصر المقاصة",
+    "الزمالك",
+    "الإسماعيلي",
+    "المصري"
+   ],
+   "e": "جا إعارة أول، وعقبها وقّع نهائي.",
+   "d": 3,
+   "src": [
+    "https://www.thenationalnews.com/sport/football/marcus-berg-the-new-gyan-successful-signings-and-struggling-rivals-how-al-ain-won-the-2018-arabian-gulf-league-title-1.726016"
+   ],
+   "club": "ain"
+  },
+  {
+   "c": "stars",
+   "q": "لوكا توني سجل كم هدف في 10 مباريات ويا النصر سنة 2012؟",
+   "a": [
+    "5",
+    "0",
+    "15"
+   ],
+   "e": "5 أهداف في 10 مباريات، وترك النادي عقب خمسة شهور.",
+   "d": 3,
+   "src": [
+    "https://www.thenationalnews.com/sport/football/maradona-parreira-cannavaro-the-world-cup-winners-with-uae-connections-in-pictures-1.737404",
+    "https://www.thenationalnews.com/fifa-world-cup-2022/2022/09/30/from-diego-maradona-to-fabio-cannavaro-the-uaes-world-cup-connections"
+   ],
+   "kind": "num",
+   "n": 5,
+   "min": 0,
+   "max": 15,
+   "unit": "أهداف",
+   "club": "nasr"
+  },
+  {
+   "c": "stars",
+   "q": "أي بطل عالم لعب ويا بني ياس مباراتين بس في الدوري؟",
+   "a": [
+    "دافيد تريزيغيه",
+    "لوكا توني",
+    "فابيو كانافارو",
+    "أندريس إنييستا"
+   ],
+   "e": "ترك النادي عقب شهور بسبب الإصابة.",
+   "d": 2,
+   "src": [
+    "https://www.thenationalnews.com/sport/football/maradona-parreira-cannavaro-the-world-cup-winners-with-uae-connections-in-pictures-1.737404",
+    "https://www.thenationalnews.com/fifa-world-cup-2022/2022/09/30/from-diego-maradona-to-fabio-cannavaro-the-uaes-world-cup-connections"
+   ],
+   "club": "baniyas"
+  },
+  {
+   "c": "stars",
+   "q": "أي بطل عالم برازيلي درّب الوصل أربع شهور في 2014؟",
+   "a": [
+    "جورجينيو",
+    "دونغا",
+    "ليوناردو",
+    "بيبيتو"
+   ],
+   "e": "جورجينيو فاز بمونديال 1994 لاعب.",
+   "d": 3,
+   "src": [
+    "https://www.thenationalnews.com/sport/football/maradona-parreira-cannavaro-the-world-cup-winners-with-uae-connections-in-pictures-1.737404",
+    "https://www.thenationalnews.com/fifa-world-cup-2022/2022/09/30/from-diego-maradona-to-fabio-cannavaro-the-uaes-world-cup-connections"
+   ],
+   "club": "wasl"
+  },
+  {
+   "c": "stars",
+   "q": "جورج ويا سجل كم هدف ويا الجزيرة في موسمين؟",
+   "a": [
+    "35 هدف",
+    "12 هدف",
+    "20 هدف",
+    "50 هدف"
+   ],
+   "e": "ويا جا للجزيرة وعمره 35 سنة.",
+   "d": 3,
+   "src": [
+    "https://www.thenationalnews.com/sport/from-bobby-charlton-to-lionel-messi-11-ballon-d-or-winners-to-grace-the-uae-1.96983"
+   ],
+   "club": "jazira"
+  },
+  {
+   "c": "stars",
+   "q": "عبيدي بيليه سجل كم هدف في 31 مباراة بالدوري ويا العين؟",
+   "a": [
+    "28",
+    "8",
+    "45"
+   ],
+   "e": "28 هدف في موسمين.",
+   "d": 3,
+   "src": [
+    "https://www.thenationalnews.com/sport/the-10-greatest-foreign-players-to-grace-uae-football-part-i-10-6-1.39794"
+   ],
+   "kind": "num",
+   "n": 28,
+   "min": 8,
+   "max": 45,
+   "unit": "هدف",
+   "club": "ain",
+   "tol": 2
+  },
+  {
+   "c": "stars",
+   "q": "علي كريمي انتقل من الأهلي في دبي لأي نادي ألماني سنة 2005؟",
+   "a": [
+    "بايرن ميونخ",
+    "دورتموند",
+    "شالكه",
+    "هامبورغ"
+   ],
+   "e": "وفاز بالدوري والكأس في ألمانيا سنة 2006.",
+   "d": 2,
+   "src": [
+    "https://www.thenationalnews.com/sport/the-10-greatest-foreign-players-to-grace-uae-football-part-ii-5-1-1.79192"
+   ]
+  },
+  {
+   "c": "stars",
+   "q": "كم هدف سجل علي كريمي في 69 مباراة بالدوري ويا الأهلي؟",
+   "a": [
+    "45",
+    "15",
+    "70"
+   ],
+   "e": "45 هدف في 69 مباراة.",
+   "d": 3,
+   "src": [
+    "https://www.thenationalnews.com/sport/the-10-greatest-foreign-players-to-grace-uae-football-part-ii-5-1-1.79192"
+   ],
+   "kind": "num",
+   "n": 45,
+   "min": 15,
+   "max": 70,
+   "unit": "هدف",
+   "club": "shabab",
+   "tol": 3
+  },
+  {
+   "c": "stars",
+   "q": "فيصل خليل، شقيق أحمد خليل، سجل 110 أهداف ويا أي نادي؟",
+   "a": [
+    "الأهلي (شباب الأهلي الحين)",
+    "الوصل",
+    "النصر",
+    "الشارقة"
+   ],
+   "e": "110 أهداف في 208 مباريات.",
+   "d": 2,
+   "src": [
+    "https://www.thenationalnews.com/sport/uaes-top-25-greatest-football-players-ranked-part-2-1.74230"
+   ],
+   "club": "shabab"
+  },
+  {
+   "c": "stars",
+   "q": "علي ثاني جمعة سجل برأسه في مونديال 1990 ضد أي منتخب؟",
+   "a": [
+    "يوغوسلافيا",
+    "كولومبيا",
+    "ألمانيا الغربية",
+    "إيطاليا"
+   ],
+   "e": "ولعب للشارقة من 1988 لين 1998.",
+   "d": 2,
+   "src": [
+    "https://www.thenationalnews.com/sport/uaes-top-25-greatest-football-players-ranked-part-2-1.74230"
+   ]
+  },
+  {
+   "c": "stars",
+   "q": "منو اللاعب؟",
+   "a": [
+    "علي كريمي",
+    "فرهاد مجيدي",
+    "سردار أزمون",
+    "مهدي قائدي"
+   ],
+   "e": "علي كريمي سجل 45 هدف في 69 مباراة.",
+   "d": 2,
+   "src": [
+    "https://www.thenationalnews.com/sport/the-10-greatest-foreign-players-to-grace-uae-football-part-ii-5-1-1.79192"
+   ],
+   "kind": "guess",
+   "clues": [
+    "لقبه «الساحر»",
+    "أفضل لاعب في آسيا 2004",
+    "انتقل لبايرن ميونخ في 2005",
+    "إيراني لعب للأهلي في دبي"
+   ]
+  },
+  {
+   "c": "stars",
+   "q": "منو اللاعب؟",
+   "a": [
+    "هلال سعيد",
+    "علي الوهيبي",
+    "سالم جوهر",
+    "حمدان الكمالي"
+   ],
+   "e": "هلال سعيد، نجم وسط العين.",
+   "d": 3,
+   "src": [
+    "https://www.thenationalnews.com/sport/uaes-top-25-greatest-football-players-ranked-part-2-1.74230"
+   ],
+   "kind": "guess",
+   "clues": [
+    "فاز بالدوري ست مرات ويا العين",
+    "فاز بآسيا 2003",
+    "فاز بكأس الخليج 2007",
+    "فاز بثنائية 2011 ويا الجزيرة"
+   ],
+   "club": "ain"
+  },
+  {
+   "c": "stars",
+   "q": "منو اللاعب؟",
+   "a": [
+    "إسماعيل مطر",
+    "علي مبخوت",
+    "علي خصيف",
+    "سبيت خاطر"
+   ],
+   "e": "إسماعيل مطر، الفتى الذهبي.",
+   "d": 1,
+   "src": [
+    "https://www.thenationalnews.com/sport/football/2024/06/05/end-of-an-era-as-former-uae-golden-boy-ismail-matar-retires-after-final-game-for-al-wahda"
+   ],
+   "kind": "guess",
+   "clues": [
+    "قضى 25 سنة ويا نادي واحد",
+    "اعتزل وعمره 41 سنة",
+    "أفضل لاعب في مونديال الشباب 2003",
+    "نجم الوحدة"
+   ],
+   "club": "wahda"
+  },
+  {
+   "c": "career",
+   "q": "منو اللاعب اللي مر بهالأندية؟",
+   "a": [
+    "عمر عبدالرحمن «عموري»",
+    "علي مبخوت",
+    "أحمد خليل",
+    "خلفان مبارك"
+   ],
+   "e": "عموري أفضل لاعب في آسيا 2016.",
+   "d": 1,
+   "src": [
+    "https://www.gulftoday.ae/Sport/2021/02/11/UAE-star-Omar-Abdulrahman-moves-to-Shabab-Al-Ahli-on-six-month-deal"
+   ],
+   "kind": "career",
+   "career": [
+    {
+     "name": "العين",
+     "years": "2008 – 2018",
+     "club": "ain"
+    },
+    {
+     "name": "الهلال السعودي",
+     "years": "2018 – 2019"
+    },
+    {
+     "name": "الجزيرة",
+     "years": "2019 – 2021",
+     "club": "jazira"
+    }
+   ]
+  },
+  {
+   "c": "words",
+   "q": "هداف الدوري 2008-2009 ويا الجزيرة",
+   "a": [
+    "بايانو",
+    "محاولة ثانية"
+   ],
+   "e": "فرناندو بايانو سجل 25 هدف.",
+   "d": 3,
+   "src": [
+    "https://uaeproleague.ae/en/news-and-gallery/golden-boot-legends-the-strikers-who-defined-the-adnoc-pro-league"
+   ],
+   "kind": "word"
+  },
+  {
+   "c": "words",
+   "q": "هداف الدوري 2010-2011 ويا بني ياس",
+   "a": [
+    "سنجور",
+    "محاولة ثانية"
+   ],
+   "e": "أندريه سنجور سجل 18 هدف.",
+   "d": 3,
+   "src": [
+    "https://uaeproleague.ae/en/news-and-gallery/golden-boot-legends-the-strikers-who-defined-the-adnoc-pro-league"
+   ],
+   "kind": "word"
+  },
+  {
+   "c": "words",
+   "q": "مدرب إماراتي فاز بالدوري في 2019",
+   "a": [
+    "العنبري",
+    "محاولة ثانية"
+   ],
+   "e": "عبدالعزيز العنبري ويا الشارقة.",
+   "d": 2,
+   "src": [
+    "https://al-ain.com/article/top-5-coaches-emirates-league",
+    "https://gulfnews.com/sport/uae-sport/champions-sharjah-dominate-at-agl-awards-night-1.64028290"
+   ],
+   "kind": "word"
+  },
+  {
+   "c": "words",
+   "q": "نادي لعب له يارمولينكو",
+   "a": [
+    "العين",
+    "محاولة ثانية"
+   ],
+   "e": "انضم له في صيف 2022.",
+   "d": 2,
+   "src": [
+    "https://www.thenationalnews.com/sport/football/2022/09/09/miralem-pjanics-arrival-a-major-coup-for-sharjah-and-proof-of-uae-footballs-pull/"
+   ],
+   "kind": "word"
   }
  ]
 }
