@@ -429,21 +429,27 @@
      "home": "united",
      "away": "khorfakkan",
      "ko": "2026-12-29T12:55:00Z",
-     "status": "NS"
+     "status": "FT",
+     "hs": 0,
+     "as": 1
     },
     {
      "id": "2611412",
      "home": "sharjah",
      "away": "nasr",
      "ko": "2026-12-29T12:55:00Z",
-     "status": "NS"
+     "status": "FT",
+     "hs": 4,
+     "as": 0
     },
     {
      "id": "2611406",
      "home": "ain",
      "away": "ajman",
      "ko": "2026-12-29T15:45:00Z",
-     "status": "NS"
+     "status": "FT",
+     "hs": 3,
+     "as": 0
     },
     {
      "id": "2611409",
@@ -1080,5 +1086,5 @@
    ]
   }
  ],
- "updated": "2026-12-29T03:00:09Z"
+ "updated": "2026-12-29T21:14:55Z"
 }
