@@ -1,5 +1,5 @@
 {
- "version": 29,
+ "version": 30,
  "updated": "2026-12-30",
  "source_file": "كل الأسئلة لها مصدر من مواقع رسمية أو صحف معروفة (مراجعة 22 ديسمبر 2026)، ما عدا أسئلة الشعارات",
  "questions": [
@@ -1894,17 +1894,19 @@
   },
   {
    "c": "career",
-   "q": "لابا كودجو جا للعين وهو هداف أي بطولة؟",
+   "q": "قبل ما يجي العين، لابا كودجو سجل 8 أهداف ويا نهضة بركان في أي بطولة قارية؟",
    "a": [
     "كأس الكونفدرالية الأفريقية",
     "دوري أبطال أفريقيا",
-    "الدوري المغربي",
-    "كأس العرب"
+    "كأس السوبر الأفريقي",
+    "كأس العالم للأندية"
    ],
-   "e": "كان هداف كأس الكونفدرالية الأفريقية بـ8 أهداف ويا نهضة بركان.",
+   "e": "سجلهم في نسخة 2018-2019، وعقبها انضم للعين.",
    "src": [
-    "https://www.thenationalnews.com/sport/football/al-ain-s-busy-summer-continues-with-signings-of-abderrahmane-meziane-and-kodjo-fo-doh-laba-1.874179"
-   ]
+    "https://www.thenationalnews.com/sport/football/al-ain-s-busy-summer-continues-with-signings-of-abderrahmane-meziane-and-kodjo-fo-doh-laba-1.874179",
+    "https://en.wikipedia.org/wiki/Kodjo_Fo-Doh_Laba"
+   ],
+   "d": 3
   },
   {
    "c": "ref",
@@ -9743,18 +9745,20 @@
   },
   {
    "c": "stars",
-   "q": "منو سجل هدف فوز الجزيرة اللي حسم أول لقب دوري في تاريخه (أبريل 2011)؟",
+   "q": "منو سجل أول هدف للجزيرة في المباراة اللي حسم فيها أول لقب دوري في تاريخه (مايو 2011)؟",
    "a": [
     "ريكاردو أوليفيرا",
     "علي مبخوت",
     "فرناندو بايانو",
     "إبراهيم دياكيه"
    ],
-   "e": "البرازيلي أوليفيرا سجل هدف الفوز على الأهلي.",
+   "e": "البرازيلي أوليفيرا سجل هدفين، والجزيرة فاز 4‑0 على الوصل.",
    "club": "jazira",
    "src": [
-    "https://www.thenationalnews.com/sport/the-10-greatest-foreign-players-to-grace-uae-football-part-i-10-6-1.39794"
-   ]
+    "https://www.thenationalnews.com/sport/jazira-get-the-title-party-started-early-1.377112",
+    "https://en.wikipedia.org/wiki/2010%E2%80%9311_UAE_Pro_League"
+   ],
+   "d": 3
   },
   {
    "c": "stars",
@@ -14217,17 +14221,18 @@
   },
   {
    "c": "cups",
-   "q": "لين ديسمبر 2025، منو أكثر لاعب فاز بكأس السوبر الإماراتي في عصر الاحتراف (6 ألقاب)؟",
+   "q": "منو من هاللاعبين فاز بكأس السوبر الإماراتي 6 مرات في عصر الاحتراف؟",
    "a": [
     "وليد عباس",
     "إسماعيل مطر",
     "علي مبخوت",
     "خالد عيسى"
    ],
-   "e": "وليد عباس عنده 6 ألقاب سوبر.",
+   "e": "6 ألقاب سوبر، وهذا أعلى رقم لين ديسمبر 2025.",
    "d": 3,
    "src": [
-    "https://www.uaeproleague.ae/en/news-and-gallery/emaar-super-cup-30"
+    "https://www.uaeproleague.ae/en/news-and-gallery/emaar-super-cup-30",
+    "https://www.albayan.ae/sports/uae-stadiums/1568192"
    ]
   },
   {
@@ -15348,11 +15353,13 @@
    "e": "ريكاردو أوليفيرا، نجم الجزيرة من 2009.",
    "d": 3,
    "src": [
-    "https://www.thenationalnews.com/sport/the-10-greatest-foreign-players-to-grace-uae-football-part-i-10-6-1.39794"
+    "https://www.thenationalnews.com/sport/the-10-greatest-foreign-players-to-grace-uae-football-part-i-10-6-1.39794",
+    "https://www.thenationalnews.com/sport/jazira-get-the-title-party-started-early-1.377112",
+    "https://en.wikipedia.org/wiki/2010%E2%80%9311_UAE_Pro_League"
    ],
    "kind": "guess",
    "clues": [
-    "سجل هدف أول لقب دوري لفريقه في 2011",
+    "سجل هدفين في المباراة اللي حسمت أول لقب دوري لفريقه في 2011",
     "سجل 92 هدف في 119 مباراة",
     "هداف دوري أبطال آسيا 2012",
     "برازيلي لعب للجزيرة"
@@ -15641,17 +15648,18 @@
   },
   {
    "c": "clubs",
-   "q": "أي ملعب في دبي انفتح من جديد سنة 2019 بعد تطوير بأكثر من 200 مليون درهم؟",
+   "q": "أي ملعب في دبي تطور بأكثر من 200 مليون درهم عشان يستضيف كأس آسيا 2019؟",
    "a": [
     "استاد آل مكتوم",
     "استاد زعبيل",
     "استاد راشد",
     "استاد حمدان بن راشد"
    ],
-   "e": "ملعب النصر، وأول افتتاح له كان سنة 1978.",
+   "e": "ملعب النصر، والشغل فيه خذ حوالي سنة.",
    "d": 2,
    "src": [
-    "https://www.albayan.ae/uae/golden-jubilee/2021-01-31-1.4079545"
+    "https://www.albayan.ae/uae/golden-jubilee/2021-01-31-1.4079545",
+    "https://www.emaratalyoum.com/sports/local/2018-12-18-1.1164626"
    ],
    "club": "nasr"
   },
@@ -15718,17 +15726,19 @@
   },
   {
    "c": "goals",
-   "q": "منو سجل هدف فوز الأهلي 4‑3 على الشباب في نهائي كأس رئيس الدولة 2013؟",
+   "q": "هدف فوز الأهلي 4‑3 على الشباب في نهائي كأس رئيس الدولة 2013 دخل بالغلط من إدغار برونو. منو اللي سدد الكرة؟",
    "a": [
     "إسماعيل الحمادي",
     "جرافيتي",
     "أحمد خليل",
     "عدنان حسين"
    ],
-   "e": "الحمادي سدد والكرة لمست مدافع ودخلت.",
+   "e": "الحمادي سدد، والكرة لمست إدغار برونو لاعب الشباب ودخلت مرماه.",
    "d": 3,
    "src": [
-    "https://gulfnews.com/sport/football/al-ahli-has-the-last-laugh-in-battle-of-dubai-rivals-1.1189802"
+    "https://gulfnews.com/sport/football/al-ahli-has-the-last-laugh-in-battle-of-dubai-rivals-1.1189802",
+    "https://www.the-afc.com/en/more/news/al_ahli_edge_epic_uae_president%E2%80%99s_cup_final.html",
+    "https://www.thenationalnews.com/sport/al-ahli-lift-president-s-cup-after-classic-battle-with-al-shabab-1.451179"
    ],
    "goal": {
     "m": "نهائي كأس رئيس الدولة 2013",
@@ -18011,17 +18021,18 @@
   },
   {
    "c": "history",
-   "q": "أي موسم انسجل فيه أقل عدد أهداف في دوري المحترفين (394 هدف)؟",
+   "q": "أي موسم من هذول انسجل فيه أقل عدد أهداف في دوري المحترفين؟",
    "a": [
     "2017-2018",
     "2010-2011",
     "2020-2021",
     "2024-2025"
    ],
-   "e": "الموسم كان بـ12 فريق بس.",
+   "e": "أقل من 400 هدف، والموسم كان بـ12 فريق بس.",
    "d": 3,
    "src": [
-    "https://www.albayan.ae/sports/uae-stadiums/1545907"
+    "https://www.albayan.ae/sports/uae-stadiums/1545907",
+    "https://en.wikipedia.org/wiki/2017%E2%80%9318_UAE_Pro_League"
    ]
   },
   {
