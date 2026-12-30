@@ -1,6 +1,6 @@
 {
- "version": 22,
- "updated": "2026-12-28",
+ "version": 23,
+ "updated": "2026-12-30",
  "source_file": "كل الأسئلة لها مصدر من مواقع رسمية أو صحف معروفة (مراجعة 22 ديسمبر 2026)، ما عدا أسئلة الشعارات",
  "questions": [
   {
@@ -677,7 +677,8 @@
    ],
    "e": "الوصل يلقبونه الإمبراطور.",
    "src": [
-    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026",
+    "https://www.alkhaleej.ae/2021-11-06/%D8%AA%D8%B9%D8%B1%D9%81-%D8%A5%D9%84%D9%89-%D8%A3%D9%84%D9%82%D8%A7%D8%A8-%D8%A3%D9%86%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D9%85%D8%AD%D9%84%D9%8A/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9"
    ]
   },
   {
@@ -691,7 +692,8 @@
    ],
    "e": "النصر يلقبونه العميد.",
    "src": [
-    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026",
+    "https://www.alkhaleej.ae/2021-11-06/%D8%AA%D8%B9%D8%B1%D9%81-%D8%A5%D9%84%D9%89-%D8%A3%D9%84%D9%82%D8%A7%D8%A8-%D8%A3%D9%86%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D9%85%D8%AD%D9%84%D9%8A/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9"
    ]
   },
   {
@@ -705,7 +707,8 @@
    ],
    "e": "الوحدة يلقبونه العنابي على لون قميصه.",
    "src": [
-    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026",
+    "https://www.alkhaleej.ae/2021-11-06/%D8%AA%D8%B9%D8%B1%D9%81-%D8%A5%D9%84%D9%89-%D8%A3%D9%84%D9%82%D8%A7%D8%A8-%D8%A3%D9%86%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D9%85%D8%AD%D9%84%D9%8A/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9"
    ]
   },
   {
@@ -719,7 +722,8 @@
    ],
    "e": "الشارقة يلقبونه الملك.",
    "src": [
-    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026",
+    "https://www.alkhaleej.ae/2021-11-06/%D8%AA%D8%B9%D8%B1%D9%81-%D8%A5%D9%84%D9%89-%D8%A3%D9%84%D9%82%D8%A7%D8%A8-%D8%A3%D9%86%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D9%85%D8%AD%D9%84%D9%8A/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9"
    ]
   },
   {
@@ -748,7 +752,8 @@
    ],
    "e": "العين هو الزعيم.",
    "src": [
-    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026",
+    "https://www.alkhaleej.ae/2021-11-06/%D8%AA%D8%B9%D8%B1%D9%81-%D8%A5%D9%84%D9%89-%D8%A3%D9%84%D9%82%D8%A7%D8%A8-%D8%A3%D9%86%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D9%85%D8%AD%D9%84%D9%8A/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9"
    ]
   },
   {
@@ -10601,7 +10606,7 @@
   },
   {
    "c": "national",
-   "q": "أي حارس لقبه «الإماراتي الطائر» ولعب كل مبارياتنا في مونديال 1990؟",
+   "q": "أي حارس لقبه «السوبرمان» ولعب كل مبارياتنا في مونديال 1990؟",
    "a": [
     "محسن مصبح",
     "عبدالقادر حسن",
@@ -10610,8 +10615,12 @@
    ],
    "e": "وكان من أبرز نجوم مشوارنا لنهائي كأس آسيا 1996.",
    "src": [
+    "https://www.albayan.ae/sports/emirates/2018-11-16-1.3410532",
+    "https://www.alkhaleej.ae/2026-06-06/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D9%85%D8%AD%D8%B3%D9%86-%D9%85%D8%B5%D8%A8%D8%AD-%D9%85%D8%AA%D8%B9%D8%A9-%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%AD%D9%82%D9%8A%D9%82%D9%8A%D8%A9-%D8%AA%D8%A8%D8%AF%D8%A3-%D9%81%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%84-16",
+    "https://www.albayan.ae/five-senses/2006-06-26-1.931965",
     "https://www.thenationalnews.com/sport/uaes-top-25-greatest-football-players-ranked-part-3-1.88672"
-   ]
+   ],
+   "d": 3
   },
   {
    "c": "ref",
@@ -12563,16 +12572,19 @@
   },
   {
    "c": "riddles",
-   "q": "لقبي الطائر وما عندي جناح، وحرست مرمى الإمارات في مونديال 1990. منو أنا؟",
+   "q": "لقبي «السوبرمان» وما عندي رداء، وحرست مرمى الإمارات في مونديال 1990. منو أنا؟",
    "a": [
     "محسن مصبح",
     "علي خصيف",
     "خالد عيسى",
     "خالد إسماعيل"
    ],
-   "e": "محسن مصبح، «الإماراتي الطائر»، لعب كل مبارياتنا في مونديال 1990.",
+   "e": "محسن مصبح، «السوبرمان»، لعب كل مبارياتنا في مونديال 1990.",
    "d": 2,
    "src": [
+    "https://www.albayan.ae/sports/emirates/2018-11-16-1.3410532",
+    "https://www.alkhaleej.ae/2026-06-06/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D9%85%D8%AD%D8%B3%D9%86-%D9%85%D8%B5%D8%A8%D8%AD-%D9%85%D8%AA%D8%B9%D8%A9-%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%AD%D9%82%D9%8A%D9%82%D9%8A%D8%A9-%D8%AA%D8%A8%D8%AF%D8%A3-%D9%81%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%84-16",
+    "https://www.albayan.ae/five-senses/2006-06-26-1.931965",
     "https://www.thenationalnews.com/sport/uaes-top-25-greatest-football-players-ranked-part-3-1.88672"
    ]
   },
@@ -12995,9 +13007,12 @@
     "محسن مصبح",
     "محاولة ثانية"
    ],
-   "e": "محسن مصبح، لقبه «الإماراتي الطائر».",
+   "e": "محسن مصبح، لقبه «السوبرمان».",
    "d": 2,
    "src": [
+    "https://www.albayan.ae/sports/emirates/2018-11-16-1.3410532",
+    "https://www.alkhaleej.ae/2026-06-06/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D9%85%D8%AD%D8%B3%D9%86-%D9%85%D8%B5%D8%A8%D8%AD-%D9%85%D8%AA%D8%B9%D8%A9-%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%AD%D9%82%D9%8A%D9%82%D9%8A%D8%A9-%D8%AA%D8%A8%D8%AF%D8%A3-%D9%81%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%84-16",
+    "https://www.albayan.ae/five-senses/2006-06-26-1.931965",
     "https://www.thenationalnews.com/sport/uaes-top-25-greatest-football-players-ranked-part-3-1.88672"
    ]
   },
@@ -15294,11 +15309,12 @@
    "d": 3,
    "src": [
     "https://www.thenationalnews.com/sport/the-10-greatest-foreign-players-to-grace-uae-football-part-i-10-6-1.39794",
-    "https://uaeproleague.ae/en/news-and-gallery/adnoc-pro-league-560"
+    "https://uaeproleague.ae/en/news-and-gallery/adnoc-pro-league-560",
+    "https://www.thenationalnews.com/sport/brazilian-striker-grafite-leaves-al-ahli-for-qatar-s-al-sadd-1.26010"
    ],
    "kind": "guess",
    "clues": [
-    "لقبه عند الجمهور «الوحش»",
+    "لعب لفولفسبورغ الألماني لين 2011",
     "سجل 86 هدف في 112 مباراة",
     "سجل الهدف رقم 3000 في دوري المحترفين",
     "برازيلي لعب للأهلي في دبي"
@@ -15407,7 +15423,8 @@
    "e": "الجزيرة لقبه فخر أبوظبي.",
    "d": 1,
    "src": [
-    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026",
+    "https://www.alkhaleej.ae/2021-11-06/%D8%AA%D8%B9%D8%B1%D9%81-%D8%A5%D9%84%D9%89-%D8%A3%D9%84%D9%82%D8%A7%D8%A8-%D8%A3%D9%86%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D9%85%D8%AD%D9%84%D9%8A/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9"
    ],
    "club": "jazira"
   },
@@ -15423,7 +15440,8 @@
    "e": "الوحدة لقبه أصحاب السعادة، والعنابي بعد.",
    "d": 2,
    "src": [
-    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026",
+    "https://www.alkhaleej.ae/2021-11-06/%D8%AA%D8%B9%D8%B1%D9%81-%D8%A5%D9%84%D9%89-%D8%A3%D9%84%D9%82%D8%A7%D8%A8-%D8%A3%D9%86%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D9%85%D8%AD%D9%84%D9%8A/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9"
    ],
    "club": "wahda"
   },
@@ -15471,7 +15489,8 @@
    "e": "الوصل لقبه الفهود، والإمبراطور بعد.",
    "d": 1,
    "src": [
-    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026",
+    "https://www.alkhaleej.ae/2021-11-06/%D8%AA%D8%B9%D8%B1%D9%81-%D8%A5%D9%84%D9%89-%D8%A3%D9%84%D9%82%D8%A7%D8%A8-%D8%A3%D9%86%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D9%85%D8%AD%D9%84%D9%8A/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9"
    ],
    "club": "wasl"
   },
@@ -15502,7 +15521,8 @@
    "e": "وعقبها صار لقبه الفرسان.",
    "d": 3,
    "src": [
-    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026",
+    "https://www.alkhaleej.ae/2021-11-06/%D8%AA%D8%B9%D8%B1%D9%81-%D8%A5%D9%84%D9%89-%D8%A3%D9%84%D9%82%D8%A7%D8%A8-%D8%A3%D9%86%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D9%85%D8%AD%D9%84%D9%8A/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9"
    ],
    "club": "shabab"
   },
@@ -15518,7 +15538,8 @@
    "e": "العين، قبل ما ينعرف بالزعيم.",
    "d": 1,
    "src": [
-    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026",
+    "https://www.alkhaleej.ae/2021-11-06/%D8%AA%D8%B9%D8%B1%D9%81-%D8%A5%D9%84%D9%89-%D8%A3%D9%84%D9%82%D8%A7%D8%A8-%D8%A3%D9%86%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D9%85%D8%AD%D9%84%D9%8A/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9"
    ],
    "club": "ain"
   },
@@ -15534,7 +15555,8 @@
    "e": "الجزيرة، وعقبها صار فخر أبوظبي.",
    "d": 2,
    "src": [
-    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026",
+    "https://www.dubaisports.ae/content/dubaisports/football/arab/uae.2014-07-03_1_24558.html"
    ],
    "club": "jazira"
   },
@@ -17162,7 +17184,8 @@
    "e": "العين كان لقبه البنفسج.",
    "d": 1,
    "src": [
-    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026",
+    "https://www.alkhaleej.ae/2021-11-06/%D8%AA%D8%B9%D8%B1%D9%81-%D8%A5%D9%84%D9%89-%D8%A3%D9%84%D9%82%D8%A7%D8%A8-%D8%A3%D9%86%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D9%85%D8%AD%D9%84%D9%8A/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9"
    ]
   },
   {
@@ -17177,7 +17200,8 @@
    "e": "الجزيرة كان لقبه العنكبوت، وعقبها فخر أبوظبي.",
    "d": 1,
    "src": [
-    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026",
+    "https://www.dubaisports.ae/content/dubaisports/football/arab/uae.2014-07-03_1_24558.html"
    ]
   },
   {
@@ -17272,7 +17296,7 @@
   },
   {
    "c": "riddles",
-   "q": "لقبي «الوحش» وما أخوف، وسجلت الهدف رقم 3000 في دوري المحترفين. منو أنا؟",
+   "q": "اسمي على فن الرسم على الجدران، وسجلت الهدف رقم 3000 في دوري المحترفين. منو أنا؟",
    "a": [
     "جرافيتي",
     "أسامواه جيان",
@@ -17414,7 +17438,8 @@
    "e": "العين كان لقبه البنفسج.",
    "d": 2,
    "src": [
-    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026"
+    "https://www.albayan.ae/sports/emirates/2017-03-01-1.2873026",
+    "https://www.alkhaleej.ae/2021-11-06/%D8%AA%D8%B9%D8%B1%D9%81-%D8%A5%D9%84%D9%89-%D8%A3%D9%84%D9%82%D8%A7%D8%A8-%D8%A3%D9%86%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D9%85%D8%AD%D9%84%D9%8A/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9"
    ],
    "kind": "word"
   },
@@ -19148,7 +19173,8 @@
    "e": "علي كريمي سجل 45 هدف في 69 مباراة.",
    "d": 2,
    "src": [
-    "https://www.thenationalnews.com/sport/the-10-greatest-foreign-players-to-grace-uae-football-part-ii-5-1-1.79192"
+    "https://www.thenationalnews.com/sport/the-10-greatest-foreign-players-to-grace-uae-football-part-ii-5-1-1.79192",
+    "https://24.ae/article/181766/"
    ],
    "kind": "guess",
    "clues": [
