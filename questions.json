@@ -1,5 +1,5 @@
 {
- "version": 28,
+ "version": 29,
  "updated": "2026-12-30",
  "source_file": "كل الأسئلة لها مصدر من مواقع رسمية أو صحف معروفة (مراجعة 22 ديسمبر 2026)، ما عدا أسئلة الشعارات",
  "questions": [
@@ -9627,10 +9627,11 @@
     "الشباب",
     "عجمان"
    ],
-   "e": "جلس أشهر قليلة ولعب مباراتين في الدوري.",
+   "e": "جلس أشهر قليلة، والعقد انفسخ في نوفمبر 2011 بسبب الإصابة.",
    "club": "baniyas",
    "src": [
-    "https://www.thenationalnews.com/sport/football/maradona-parreira-cannavaro-the-world-cup-winners-with-uae-connections-in-pictures-1.737404"
+    "https://www.thenationalnews.com/sport/football/maradona-parreira-cannavaro-the-world-cup-winners-with-uae-connections-in-pictures-1.737404",
+    "https://en.wikipedia.org/wiki/David_Trezeguet"
    ]
   },
   {
@@ -10342,18 +10343,20 @@
   },
   {
    "c": "asia",
-   "q": "منو نجم ساحل العاج اللي سجل 43 هدف في 54 مباراة دوري ويا العين، وفاز وياه بآسيا 2003؟",
+   "q": "منو نجم ساحل العاج اللي لعب للعين من 2002 وفاز وياه بآسيا 2003؟",
    "a": [
     "بوبكر سانوغو",
     "أسامواه جيان",
     "جويل تيهي",
     "عبيدي بيليه"
    ],
-   "e": "سانوغو لعب للعين ثلاث مواسم من 2002.",
+   "e": "سانوغو كان من نجوم هجوم العين.",
    "club": "ain",
    "src": [
-    "https://www.thenationalnews.com/sport/the-10-greatest-foreign-players-to-grace-uae-football-part-ii-5-1-1.79192"
-   ]
+    "https://www.thenationalnews.com/sport/the-10-greatest-foreign-players-to-grace-uae-football-part-ii-5-1-1.79192",
+    "https://en.wikipedia.org/wiki/Boubacar_Sanogo"
+   ],
+   "d": 3
   },
   {
    "c": "national",
@@ -15321,12 +15324,13 @@
    "src": [
     "https://www.thenationalnews.com/sport/the-10-greatest-foreign-players-to-grace-uae-football-part-i-10-6-1.39794",
     "https://uaeproleague.ae/en/news-and-gallery/adnoc-pro-league-560",
-    "https://www.thenationalnews.com/sport/brazilian-striker-grafite-leaves-al-ahli-for-qatar-s-al-sadd-1.26010"
+    "https://www.thenationalnews.com/sport/brazilian-striker-grafite-leaves-al-ahli-for-qatar-s-al-sadd-1.26010",
+    "https://en.wikipedia.org/wiki/Grafite"
    ],
    "kind": "guess",
    "clues": [
     "لعب لفولفسبورغ الألماني لين 2011",
-    "سجل 86 هدف في 112 مباراة",
+    "سجل 86 هدف ويا فريقه الإماراتي",
     "سجل الهدف رقم 3000 في دوري المحترفين",
     "برازيلي لعب للأهلي في دبي"
    ],
@@ -15621,7 +15625,7 @@
   },
   {
    "c": "clubs",
-   "q": "أي استاد انفتح سنة 1980 باسم «ملعب الجزيرة»؟",
+   "q": "أي استاد كان اسمه في البداية «ملعب الجزيرة»؟",
    "a": [
     "استاد محمد بن زايد",
     "استاد آل نهيان",
@@ -15660,26 +15664,28 @@
     "استاد مدينة زايد",
     "استاد آل نهيان"
    ],
-   "e": "ملعب العين فاز من بين 31 استاد.",
+   "e": "ملعب العين فاز بالجائزة في نفس السنة اللي انفتح فيها.",
    "d": 1,
    "src": [
-    "https://www.albayan.ae/uae/golden-jubilee/2021-01-31-1.4079545"
+    "https://www.albayan.ae/uae/golden-jubilee/2021-01-31-1.4079545",
+    "https://en.wikipedia.org/wiki/Hazza_bin_Zayed_Stadium"
    ],
    "club": "ain"
   },
   {
    "c": "clubs",
-   "q": "استاد مدينة زايد في أبوظبي انفتح ويا أي بطولة؟",
+   "q": "كأس الخليج 1982 في أبوظبي انلعبت على أي استاد؟",
    "a": [
-    "كأس الخليج 1982",
-    "كأس آسيا 1996",
-    "كأس العالم للشباب 2003",
-    "كأس الخليج 1994"
+    "استاد مدينة زايد",
+    "استاد محمد بن زايد",
+    "استاد هزاع بن زايد",
+    "استاد آل مكتوم"
    ],
-   "e": "انفتح ويا كأس الخليج السادسة.",
+   "e": "كانت النسخة السادسة من كأس الخليج.",
    "d": 2,
    "src": [
-    "https://www.albayan.ae/uae/golden-jubilee/2021-01-31-1.4079545"
+    "https://www.albayan.ae/uae/golden-jubilee/2021-01-31-1.4079545",
+    "https://en.wikipedia.org/wiki/Zayed_Sports_City_Stadium"
    ]
   },
   {
@@ -17610,15 +17616,16 @@
   },
   {
    "c": "words",
-   "q": "نادي فرنسي لعب له حمدان الكمالي",
+   "q": "نادي فرنسي انضم له حمدان الكمالي",
    "a": [
     "ليون",
     "محاولة ثانية"
    ],
-   "e": "لعب له في 2012 معار من الوحدة.",
+   "e": "انضم له في 2012 معار من الوحدة.",
    "d": 2,
    "src": [
-    "https://www.thenationalnews.com/sport/uaes-top-25-greatest-football-players-ranked-part-2-1.74230"
+    "https://www.thenationalnews.com/sport/uaes-top-25-greatest-football-players-ranked-part-2-1.74230",
+    "https://en.wikipedia.org/wiki/Hamdan_Al-Kamali"
    ],
    "kind": "word"
   },
@@ -18411,23 +18418,23 @@
   },
   {
    "c": "history",
-   "q": "كم لقب فاز فيه كوزمين أولاريو ويا أندية الإمارات لين صيف 2023؟",
+   "q": "كم بطولة فاز فيها كوزمين أولاريو ويا العين؟",
    "a": [
-    "15",
-    "5",
-    "25"
+    "3",
+    "0",
+    "8"
    ],
-   "e": "8 ويا شباب الأهلي (الأهلي قبل)، و4 ويا الشارقة، و3 ويا العين.",
+   "e": "الدوري مرتين في 2012 و2013، وكأس السوبر 2012.",
    "d": 3,
    "src": [
-    "https://www.aletihad.ae/news/الرياضي/4383560/كوزمين-أفضل-مدرب-في-تاريخ-كرة-الإمارات"
+    "https://www.aletihad.ae/news/الرياضي/4383560/كوزمين-أفضل-مدرب-في-تاريخ-كرة-الإمارات",
+    "https://en.wikipedia.org/wiki/Cosmin_Ol%C4%83roiu"
    ],
    "kind": "num",
-   "n": 15,
-   "min": 5,
-   "max": 25,
-   "unit": "لقب",
-   "tol": 1
+   "n": 3,
+   "min": 0,
+   "max": 8,
+   "unit": "بطولات"
   },
   {
    "c": "history",
@@ -18791,22 +18798,19 @@
   },
   {
    "c": "stars",
-   "q": "كم مرة فاز عموري بجائزة أفضل لاعب إماراتي في الدوري لين 2017-2018؟",
+   "q": "عموري فاز بجائزة أفضل لاعب إماراتي في الدوري موسم 2017-2018. كان يلعب لأي نادي؟",
    "a": [
-    "3",
-    "0",
-    "8"
+    "العين",
+    "الجزيرة",
+    "الوحدة",
+    "النصر"
    ],
-   "e": "جائزة 2017-2018 كانت الثالثة له.",
+   "e": "وفي نفس الموسم العين فاز بالدوري، وعقبها عموري راح للهلال السعودي.",
    "d": 3,
    "src": [
-    "https://www.thenationalnews.com/sport/football/omar-abdulrahman-extremely-pleased-to-win-player-of-the-year-as-al-ain-dominate-arabian-gulf-league-awards-night-1.729353"
+    "https://www.thenationalnews.com/sport/football/omar-abdulrahman-extremely-pleased-to-win-player-of-the-year-as-al-ain-dominate-arabian-gulf-league-awards-night-1.729353",
+    "https://en.wikipedia.org/wiki/Omar_Abdulrahman"
    ],
-   "kind": "num",
-   "n": 3,
-   "min": 0,
-   "max": 8,
-   "unit": "مرات",
    "club": "ain"
   },
   {
@@ -19038,7 +19042,7 @@
   },
   {
    "c": "stars",
-   "q": "أي بطل عالم لعب ويا بني ياس مباراتين بس في الدوري؟",
+   "q": "أي بطل عالم لعب فترة قصيرة ويا بني ياس سنة 2011؟",
    "a": [
     "دافيد تريزيغيه",
     "لوكا توني",
@@ -19049,7 +19053,8 @@
    "d": 2,
    "src": [
     "https://www.thenationalnews.com/sport/football/maradona-parreira-cannavaro-the-world-cup-winners-with-uae-connections-in-pictures-1.737404",
-    "https://www.thenationalnews.com/fifa-world-cup-2022/2022/09/30/from-diego-maradona-to-fabio-cannavaro-the-uaes-world-cup-connections"
+    "https://www.thenationalnews.com/fifa-world-cup-2022/2022/09/30/from-diego-maradona-to-fabio-cannavaro-the-uaes-world-cup-connections",
+    "https://en.wikipedia.org/wiki/David_Trezeguet"
    ],
    "club": "baniyas"
   },
@@ -19072,17 +19077,18 @@
   },
   {
    "c": "stars",
-   "q": "جورج ويا سجل كم هدف ويا الجزيرة في موسمين؟",
+   "q": "جورج ويا، نجم الجزيرة السابق، فاز بالكرة الذهبية في أي سنة؟",
    "a": [
-    "35 هدف",
-    "12 هدف",
-    "20 هدف",
-    "50 هدف"
+    "1995",
+    "1991",
+    "1998",
+    "2001"
    ],
-   "e": "جورج ويا فاز بالكرة الذهبية سنة 1995، وانضم للجزيرة في 2001.",
+   "e": "وانضم للجزيرة في 2001.",
    "d": 3,
    "src": [
-    "https://www.thenationalnews.com/sport/from-bobby-charlton-to-lionel-messi-11-ballon-d-or-winners-to-grace-the-uae-1.96983"
+    "https://www.thenationalnews.com/sport/from-bobby-charlton-to-lionel-messi-11-ballon-d-or-winners-to-grace-the-uae-1.96983",
+    "https://en.wikipedia.org/wiki/George_Weah"
    ],
    "club": "jazira"
   },
@@ -19168,10 +19174,11 @@
     "ألمانيا الغربية",
     "إيطاليا"
    ],
-   "e": "ولعب للشارقة من 1988 لين 1998.",
+   "e": "وكان لاعب الشارقة.",
    "d": 2,
    "src": [
-    "https://www.thenationalnews.com/sport/uaes-top-25-greatest-football-players-ranked-part-2-1.74230"
+    "https://www.thenationalnews.com/sport/uaes-top-25-greatest-football-players-ranked-part-2-1.74230",
+    "https://en.wikipedia.org/wiki/Ali_Thani_Jumaa"
    ]
   },
   {
@@ -19209,11 +19216,12 @@
    "e": "هلال سعيد، نجم وسط العين.",
    "d": 3,
    "src": [
-    "https://www.thenationalnews.com/sport/uaes-top-25-greatest-football-players-ranked-part-2-1.74230"
+    "https://www.thenationalnews.com/sport/uaes-top-25-greatest-football-players-ranked-part-2-1.74230",
+    "https://en.wikipedia.org/wiki/Helal_Saeed"
    ],
    "kind": "guess",
    "clues": [
-    "فاز بالدوري ست مرات ويا العين",
+    "فاز بالدوري أكثر من خمس مرات ويا العين",
     "فاز بآسيا 2003",
     "فاز بكأس الخليج 2007",
     "فاز بثنائية 2011 ويا الجزيرة"
