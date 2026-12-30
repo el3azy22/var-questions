@@ -1,5 +1,5 @@
 {
- "version": 27,
+ "version": 28,
  "updated": "2026-12-30",
  "source_file": "كل الأسئلة لها مصدر من مواقع رسمية أو صحف معروفة (مراجعة 22 ديسمبر 2026)، ما عدا أسئلة الشعارات",
  "questions": [
@@ -19331,6 +19331,74 @@
     "https://www.thenationalnews.com/sport/football/2022/09/09/miralem-pjanics-arrival-a-major-coup-for-sharjah-and-proof-of-uae-footballs-pull/"
    ],
    "kind": "word"
+  },
+  {
+   "c": "clubs",
+   "q": "نادي خورفكان شو كان اسمه قبل سنة 2017؟",
+   "a": [
+    "الخليج",
+    "العروبة",
+    "الشعب",
+    "الاتحاد"
+   ],
+   "e": "كان اسمه نادي الخليج، وتغير لخورفكان سنة 2017.",
+   "d": 2,
+   "club": "khorfakkan",
+   "src": [
+    "https://www.khorfakkansc.ae/حول-النادي",
+    "https://www.aletihad.ae/article/35569/2017/%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC-%D8%AA%D9%82%D8%B1%D8%B1-%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1-%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A5%D9%84%D9%89-%D8%AE%D9%88%D8%B1%D9%81%D9%83%D8%A7%D9%86"
+   ]
+  },
+  {
+   "c": "clubs",
+   "q": "نادي خورفكان طلع من دمج نادي خورفكان القديم ويا أي نادي؟",
+   "a": [
+    "اليرموك",
+    "الشعب",
+    "العروبة",
+    "دبا"
+   ],
+   "e": "اندمج ويا اليرموك، وصار اسمه نادي الخليج.",
+   "d": 3,
+   "club": "khorfakkan",
+   "src": [
+    "https://www.khorfakkansc.ae/حول-النادي",
+    "https://www.aletihad.ae/article/35569/2017/%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC-%D8%AA%D9%82%D8%B1%D8%B1-%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1-%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A5%D9%84%D9%89-%D8%AE%D9%88%D8%B1%D9%81%D9%83%D8%A7%D9%86"
+   ]
+  },
+  {
+   "c": "clubs",
+   "q": "«النسور» لقب أي نادي؟",
+   "a": [
+    "خورفكان",
+    "حتا",
+    "الظفرة",
+    "عجمان"
+   ],
+   "e": "خورفكان لقبه النسور.",
+   "d": 2,
+   "club": "khorfakkan",
+   "src": [
+    "https://www.khorfakkansc.ae/حول-النادي",
+    "https://www.alkhaleej.ae/2021-11-06/%D8%AA%D8%B9%D8%B1%D9%81-%D8%A5%D9%84%D9%89-%D8%A3%D9%84%D9%82%D8%A7%D8%A8-%D8%A3%D9%86%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D9%85%D8%AD%D9%84%D9%8A/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9"
+   ]
+  },
+  {
+   "c": "cups",
+   "q": "الوصل فاز بكأس رئيس الدولة 1986-1987. منو كان الوصيف؟",
+   "a": [
+    "الخليج (خورفكان الحين)",
+    "الشارقة",
+    "الشعب",
+    "النصر"
+   ],
+   "e": "الوصل فاز 2‑0 على الخليج، اللي صار اسمه خورفكان سنة 2017.",
+   "d": 3,
+   "club": "khorfakkan",
+   "src": [
+    "https://www.khorfakkansc.ae/حول-النادي",
+    "https://rsssf.org/tablesu/uaecuphist.html"
+   ]
   }
  ]
 }
