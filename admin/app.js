@@ -53,7 +53,7 @@ function ask({ title, body = "", ok = "تمام", danger = false, cancel = "إل
 const isAdmin = (u) => !!u && u.emailVerified && mailHash(String(u.email || "").toLowerCase()) === ADMIN_HASH;
 
 /* ---------- الحالة ---------- */
-const S = { user: null, tab: "q", pub: null, draft: null, history: {}, reports: {}, ureports: {}, messages: {}, fxo: {}, fixtures: null, ghVersion: 0, filter: { s: "", c: "", st: "" }, round: null, unsub: [] };
+const S = { user: null, tab: "q", pub: null, draft: null, history: {}, reports: {}, ureports: {}, ban: {}, messages: {}, fxo: {}, fixtures: null, ghVersion: 0, filter: { s: "", c: "", st: "" }, round: null, unsub: [] };
 const ready = { pub: false, draft: false };
 
 /* ---------- الدخول ---------- */
@@ -100,6 +100,7 @@ function start() {
   // آخر 300 بس، عشان لو حد غرّقها بلاغات ورسايل الصفحة تظل تفتح
   on("reports", (v) => { S.reports = v || {}; render(); });
   on("ureports", (v) => { S.ureports = v || {}; render(); });
+  on("ban", (v) => { S.ban = v || {}; render(); });
   on("messages", (v) => { S.messages = v || {}; render(); });
   on("fxo", (v) => { S.fxo = v || {}; render(); });
   fetch(GH_QUESTIONS + "?t=" + Date.now()).then((r) => r.json()).then((d) => { S.gh = d; S.ghVersion = Number(d.version) || 0; boot(); }).catch(() => { S.gh = null; boot(); });
@@ -572,26 +573,55 @@ async function hideName(target) {
   }
   await D.remove(R("runs/" + target));
 }
+/** الحظر في قواعد Firebase: المحظور ما يقدر يدخل غرفة أو يقابل لاعب أو يحفظ نتيجة، ولعبه بروحه ما يتغير. نحظره أول، عشان اسمه ما يرجع عقب ما نغيره */
+async function banPlayer(target, name) {
+  if (!/^[-\w]{1,128}$/.test(String(target))) throw new Error("رقم اللاعب في البلاغ مب صحيح");
+  await D.set(R("ban/" + target), { n: String(name || "لاعب").slice(0, 30), at: D.serverTimestamp() });
+  await hideName(target);
+}
+/** لو على اللاعب أكثر من بلاغ: كم، وبأي أسماء ثانية */
+function moreOn(r, ul) {
+  const same = ul.filter((x) => x.kind !== "league" && x.target === r.target);
+  if (same.length < 2) return "";
+  const names = [...new Set(same.map((x) => x.name))].filter((n) => n !== r.name);
+  return `<div class="muted">على هاللاعب ${same.length === 2 ? "بلاغين" : same.length < 11 ? same.length + " بلاغات" : same.length + " بلاغ"}${names.length ? `، وطلع باسم ${names.map((n) => `«${esc(n)}»`).join(" و")}` : ""}</div>`;
+}
 function paneReports(pane) {
   const ul = Object.entries(S.ureports).map(([k, v]) => ({ k, ...v })).sort((a, b) => (b.at || 0) - (a.at || 0));
   const uhtml = ul.length ? `<div class="glasscard"><b>بلاغات عن لاعبين ودوريات (${ul.length})</b><div class="muted" style="color:rgba(255,255,255,.75)">أبل تطلب نرد على البلاغ خلال 24 ساعة</div></div>` + ul.map((r) => `<div class="card">
     <div class="row" style="justify-content:space-between"><span class="st del">${esc(r.why)}</span><span class="muted">${fmtDate(r.at)}</span></div>
     <div style="font-weight:700;margin-top:8px">${r.kind === "league" ? "دوري" : "لاعب"}: «${esc(r.name)}»</div>
-    <div class="muted">وين: ${esc(r.where)}</div>
+    <div class="muted">وين: ${esc(r.where)}</div>${r.kind === "league" ? "" : moreOn(r, ul)}
     ${r.note ? `<div style="background:var(--soft);border-radius:12px;padding:10px;margin-top:8px">«${esc(r.note)}»</div>` : ""}
     <div class="row" style="margin-top:10px">${r.kind === "league"
       ? `<button class="btn r sm" data-udelleague="${esc(r.k)}">احذف الدوري</button>`
-      : `<button class="btn r sm" data-urename="${esc(r.k)}">غيّر اسمه إلى «لاعب»</button>`}<button class="btn g sm" data-udone="${esc(r.k)}">ما فيه شي ✓</button></div></div>`).join("") : "";
+      : `<button class="btn r sm" data-uban="${esc(r.k)}">احظره</button><button class="btn w sm" data-urename="${esc(r.k)}">غيّر اسمه</button>`}<button class="btn g sm" data-udone="${esc(r.k)}">ما فيه شي ✓</button></div></div>`).join("") : "";
   const list = Object.entries(S.reports).map(([k, v]) => ({ k, ...v })).sort((a, b) => (b.at || 0) - (a.at || 0));
+  const bl = Object.entries(S.ban).map(([k, v]) => ({ k, ...v })).sort((a, b) => (b.at || 0) - (a.at || 0));
+  const bhtml = bl.length ? `<div class="glasscard"><b>المحظورين من الأونلاين (${bl.length})</b></div><div class="card">` + bl.map((x) => `<div class="row" style="justify-content:space-between;padding:6px 0"><div><b>${esc(x.n)}</b><div class="muted">${fmtDate(x.at)}</div></div><button class="btn w sm" data-unban="${esc(x.k)}">فك الحظر</button></div>`).join("") + `</div>` : "";
   pane.innerHTML = uhtml + (list.length || ul.length ? (list.length ? `<div class="glasscard"><b>بلاغات عن الأسئلة (${list.length})</b></div>` : "") + list.map((r) => `<div class="card">
     <div class="row" style="justify-content:space-between"><span class="st del">${esc(r.why)}</span><span class="muted">${fmtDate(r.at)}</span></div>
     <div style="font-weight:700;margin-top:8px;line-height:1.7">${esc(r.q)}</div>
     ${r.ans ? `<div class="muted">الجواب في اللعبة: ${esc(r.ans)}</div>` : ""}
     ${r.note ? `<div style="background:var(--soft);border-radius:12px;padding:10px;margin-top:8px">«${esc(r.note)}»</div>` : ""}
     <div class="row" style="margin-top:10px"><button class="btn sm" data-open="${esc(r.k)}">افتح السؤال وعدّله</button><button class="btn g sm" data-done="${esc(r.k)}">تم ✓</button></div></div>`).join("")
-    : `<div class="glasscard center">ما في بلاغات 👌</div>`);
+    : `<div class="glasscard center">ما في بلاغات 👌</div>`) + bhtml;
   const closeU = (k) => D.remove(R("ureports/" + k));
   pane.querySelectorAll("[data-udone]").forEach((b) => (b.onclick = () => closeU(b.dataset.udone).then(() => toast("انقفل البلاغ")).catch((e) => toast("ما انقفل: " + (e?.code || e)))));
+  pane.querySelectorAll("[data-uban]").forEach((b) => (b.onclick = async () => {
+    const r = S.ureports[b.dataset.uban];
+    if (!(await ask({ title: "تحظره من الأونلاين؟", body: `«${esc(r.name)}» ما بيقدر يدخل الغرف أو يلعب ضد اللاعبين أو يطلع في الترتيب. لعبه بروحه ما يتغير، وتقدر تفك الحظر متى ما تبغي.`, ok: "احظره", danger: true }))) return;
+    try {
+      await banPlayer(r.target, r.name);
+      await Promise.all(Object.entries(S.ureports).filter(([, x]) => x.kind !== "league" && x.target === r.target).map(([k]) => closeU(k)));
+      toast("انحظر، وانقفلت البلاغات عليه ✅");
+    } catch (e) { toast("ما كمل الحظر، جرب مرة ثانية: " + (e?.code || e)); }
+  }));
+  pane.querySelectorAll("[data-unban]").forEach((b) => (b.onclick = async () => {
+    const x = S.ban[b.dataset.unban];
+    if (!(await ask({ title: "تفك الحظر؟", body: `«${esc(x.n)}» بيرجع يلعب أونلاين مثل قبل.`, ok: "فك الحظر" }))) return;
+    D.remove(R("ban/" + b.dataset.unban)).then(() => toast("انفك الحظر ✅")).catch((e) => toast("ما انفك: " + (e?.code || e)));
+  }));
   pane.querySelectorAll("[data-urename]").forEach((b) => (b.onclick = async () => {
     const k = b.dataset.urename, r = S.ureports[k];
     if (!(await ask({ title: "تغيّر اسمه؟", body: `اسم «${esc(r.name)}» بيصير «لاعب» في دوري الجماهير وتحدي العازي هالأسبوع واللي قبله، وجولته المسجلة بتنمسح. (في غرف الأونلاين الاسم المسيء يتخفى أوتوماتيك)`, ok: "غيّر", danger: true }))) return;
