@@ -563,6 +563,35 @@ function paneMessages(pane) {
 }
 
 /* ---------- البلاغات ---------- */
+/** البلاغ فيه نص السؤال وجوابه بس، وفي أسئلة وايد لها نفس النص («منو اللاعب؟»). نطلع كل الأسئلة اللي ينطبق عليها البلاغ: المفروض واحد */
+function reported(r) {
+  const k = norm(r.q), ans = norm(r.ans);
+  const same = work().filter((x) => norm(x.q) === k);
+  if (!same.length) { const part = k.length >= 30 ? work().filter((x) => norm(x.q).includes(k.slice(0, 30))) : []; return part.length === 1 ? part : []; }
+  if (!ans) return same;
+  const first = (x) => norm(x.a?.[0]);
+  const exact = same.filter((x) => first(x) === ans);
+  if (exact.length) return exact;
+  // النسخ اليديدة ترسل الجواب وياه اسم النادي اللي في الصورة، وترتيب الأحداث كامل
+  const more = same.filter((x) => (x.kind === "order" ? norm((x.a || []).join("")) === ans : x.img && ans === first(x) + norm(CLUBS[x.img])));
+  return more.length ? more : same.length === 1 ? same : [];
+}
+/** اللي شافه اللاعب غير نص السؤال: تلميحات، مسيرة، شعار، تشكيلة، خيارات */
+function seen(q) {
+  const li = (t, a) => `<div style="margin-top:8px"><b>${t}</b>${a.map((x) => `<div>${x}</div>`).join("")}</div>`;
+  const no = (a) => a.filter(Boolean).map((x, i) => `${i + 1}. ${esc(x)}`);
+  let h = `<span class="chip" style="background:${CAT_COLOR[q.c] || "#999"}">${esc(CATS[q.c] || "")}</span>`;
+  if (q.img) h += `<div class="row" style="margin-top:8px"><img src="img/${q.kind === "mascot" || q.kind === "shade" ? "" : "crests/"}${esc(q.img)}.png" alt="" style="width:54px;height:54px;object-fit:contain"><b>الصورة: ${esc(CLUBS[q.img] || q.img)}</b></div>`;
+  if (q.clues?.length) h += li("التلميحات", no(q.clues));
+  if (q.career?.length) h += li("المسيرة", no(q.career.map((c) => `${c.name}${c.years ? ` (${c.years})` : ""}`)));
+  if (q.goal) h += li("الهدف", [esc([q.goal.m, q.goal.t && q.goal.s ? `${q.goal.t[0]} ${q.goal.s[0]} - ${q.goal.s[1]} ${q.goal.t[1]}` : "", q.goal.at].filter(Boolean).join(" · "))]);
+  if (q.xi?.length) h += li("التشكيلة", q.xi.map((l) => esc(l.join("، "))));
+  if (q.pairs?.length) h += li("التوصيل الصح", q.pairs.map((x) => esc(x.join(" ↔ "))));
+  else if (q.kind === "order") h += li("الترتيب الصح", no(q.a || []));
+  else if (!SPECIAL.includes(q.kind) && q.kind !== "word" && q.kind !== "tf") h += li("الخيارات", [(q.a || []).map((x, i) => (i ? esc(x) : `<b style="color:#168A57">${esc(x)} ✔</b>`)).join("، ")]);
+  if (q.e) h += li("الشرح", [esc(q.e)]);
+  return `<div style="background:var(--soft);border-radius:14px;padding:12px;margin-top:10px;font-size:14px;line-height:1.8">${h}</div>`;
+}
 /** مفتاح الأسبوع (السبت بتوقيت الإمارات)، نفس weekKey في التطبيق */
 const weekKey = (t) => { const d = new Date(t + 4 * 3600e3); return new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate() - ((d.getUTCDay() + 1) % 7))).toISOString().slice(0, 10); };
 /** يشيل اسم اللاعب من كل مكان يطلع فيه للاعبين الثانيين */
@@ -596,15 +625,17 @@ function paneReports(pane) {
     <div class="row" style="margin-top:10px">${r.kind === "league"
       ? `<button class="btn r sm" data-udelleague="${esc(r.k)}">احذف الدوري</button>`
       : `<button class="btn r sm" data-uban="${esc(r.k)}">احظره</button><button class="btn w sm" data-urename="${esc(r.k)}">غيّر اسمه</button>`}<button class="btn g sm" data-udone="${esc(r.k)}">ما فيه شي ✓</button></div></div>`).join("") : "";
-  const list = Object.entries(S.reports).map(([k, v]) => ({ k, ...v })).sort((a, b) => (b.at || 0) - (a.at || 0));
+  const list = Object.entries(S.reports).map(([k, v]) => ({ k, ...v, qs: reported(v) })).sort((a, b) => (b.at || 0) - (a.at || 0));
   const bl = Object.entries(S.ban).map(([k, v]) => ({ k, ...v })).sort((a, b) => (b.at || 0) - (a.at || 0));
   const bhtml = bl.length ? `<div class="glasscard"><b>المحظورين من الأونلاين (${bl.length})</b></div><div class="card">` + bl.map((x) => `<div class="row" style="justify-content:space-between;padding:6px 0"><div><b>${esc(x.n)}</b><div class="muted">${fmtDate(x.at)}</div></div><button class="btn w sm" data-unban="${esc(x.k)}">فك الحظر</button></div>`).join("") + `</div>` : "";
   pane.innerHTML = uhtml + (list.length || ul.length ? (list.length ? `<div class="glasscard"><b>بلاغات عن الأسئلة (${list.length})</b></div>` : "") + list.map((r) => `<div class="card">
     <div class="row" style="justify-content:space-between"><span class="st del">${esc(r.why)}</span><span class="muted">${fmtDate(r.at)}</span></div>
     <div style="font-weight:700;margin-top:8px;line-height:1.7">${esc(r.q)}</div>
     ${r.ans ? `<div class="muted">الجواب في اللعبة: ${esc(r.ans)}</div>` : ""}
-    ${r.note ? `<div style="background:var(--soft);border-radius:12px;padding:10px;margin-top:8px">«${esc(r.note)}»</div>` : ""}
-    <div class="row" style="margin-top:10px"><button class="btn sm" data-open="${esc(r.k)}">افتح السؤال وعدّله</button><button class="btn g sm" data-done="${esc(r.k)}">تم ✓</button></div></div>`).join("")
+    ${r.note ? `<div style="background:#FFF3D1;border-radius:12px;padding:10px;margin-top:8px"><b>كتب اللاعب:</b> «${esc(r.note)}»</div>` : ""}
+    ${r.qs.length === 1 ? seen(r.qs[0]) : r.qs.length > 1 ? `<div class="muted" style="margin-top:10px">${r.qs.length === 2 ? "سؤالين" : r.qs.length + (r.qs.length < 11 ? " أسئلة" : " سؤال")} لها نفس النص والجواب، والبلاغ على واحد منها. اضغط اللي تباه:</div>` + r.qs.map((q, i) => `<button class="btn w sm" style="margin:8px 0 0 8px" data-open="${esc(r.k)}" data-i="${i}">${esc(CLUBS[q.img] || (q.career || q.clues || q.a || []).map((x) => x.name || x).slice(0, 3).join("، "))}</button>`).join("")
+      : `<div class="muted" style="margin-top:10px">${norm(r.q) === norm("رتب الأحداث من الأقدم للأحدث") ? "هذا من «خط الزمن»، وأحداثه تتغير كل جولة." + (r.ans ? "" : " نسخة اللاعب ما ترسل الأحداث.") : "السؤال تعدل نصه أو جوابه عقب البلاغ، أو انحذف. ابحث عنه في تبويب الأسئلة."}</div>`}
+    <div class="row" style="margin-top:10px">${r.qs.length === 1 ? `<button class="btn sm" data-open="${esc(r.k)}" data-i="0">افتح السؤال وعدّله</button>` : ""}<button class="btn g sm" data-done="${esc(r.k)}">تم ✓</button></div></div>`).join("")
     : `<div class="glasscard center">ما في بلاغات 👌</div>`) + bhtml;
   const closeU = (k) => D.remove(R("ureports/" + k));
   pane.querySelectorAll("[data-udone]").forEach((b) => (b.onclick = () => closeU(b.dataset.udone).then(() => toast("انقفل البلاغ")).catch((e) => toast("ما انقفل: " + (e?.code || e)))));
@@ -634,9 +665,8 @@ function paneReports(pane) {
   }));
   pane.querySelectorAll("[data-done]").forEach((b) => (b.onclick = () => D.remove(R("reports/" + b.dataset.done)).then(() => toast("انقفل البلاغ")).catch((e) => toast("ما انقفل: " + (e?.code || e)))));
   pane.querySelectorAll("[data-open]").forEach((b) => (b.onclick = () => {
-    const r = S.reports[b.dataset.open]; const k = norm(r.q);
-    const q = work().find((x) => norm(x.q) === k) || work().find((x) => norm(x.q).includes(k.slice(0, 30)));
-    if (q) editor(q); else ask({ title: "ما لقينا السؤال", body: "يمكن انحذف أو تعدل نصه. ابحث عنه في تبويب الأسئلة.", ok: "تمام", cancel: "" });
+    const q = list.find((r) => r.k === b.dataset.open)?.qs[Number(b.dataset.i)];
+    if (q) editor(q);
   }));
 }
 
